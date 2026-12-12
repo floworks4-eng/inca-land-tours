@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia de Viaje — Inca Land Tours</title>
+  <meta name="description" content="Guia practica para tu aventura en Bolivia. Altura, clima, equipo y niveles de montana. Bolivia adventure guide by Inca Land Tours." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { negro: '#000000', crema: '#F7F4EC', amarillo: '#FFD200', rojo: '#E5231B', grisc: '#6B6558' },
+          fontFamily: { display: ['Fraunces', 'Georgia', 'serif'], body: ['"Public Sans"', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { font-size: 17px; }
+    :focus-visible { outline: 2px solid #FFD200; outline-offset: 3px; border-radius: 2px; }
+    .ribete { height: 3px; background: linear-gradient(to bottom, #FFD200 0, #FFD200 2px, #E5231B 2px, #E5231B 3px); }
+    .foto { position: absolute; inset: 0; background-color: #0a0a0a; background-size: cover; background-position: center; }
+    .falta {
+      display: none; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      white-space: nowrap; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase;
+      color: rgba(255,255,255,0.4); border: 1px solid rgba(255,255,255,0.15);
+      padding: 4px 12px; border-radius: 999px; z-index: 1;
+    }
+    .sin-foto .falta { display: block; }
+
+    .drop { visibility: hidden; opacity: 0; transform: translateY(8px); transition: visibility 0.2s, opacity 0.2s var(--ease-sitio, ease), transform 0.2s var(--ease-sitio, ease); }
+    .group:hover .drop,
+    .group:focus-within .drop { visibility: visible; opacity: 1; transform: translateY(0); }
+
+    #barra-util { height: 36px; overflow: hidden; transition: height 0.25s ease; }
+    header.compacto #barra-util { height: 0; }
+
+    .sin-scrollbar { scrollbar-width: none; }
+    .sin-scrollbar::-webkit-scrollbar { display: none; }
+
+    /* Nivel medidor (barras de dificultad) */
+    .nivel-medidor { display: inline-flex; gap: 3px; align-items: flex-end; }
+    .nivel-medidor i { width: 9px; background: rgba(0,0,0,.15); display: inline-block; }
+    .nivel-medidor i:nth-child(1) { height: 7px; } .nivel-medidor i:nth-child(2) { height: 10px; }
+    .nivel-medidor i:nth-child(3) { height: 13px; } .nivel-medidor i:nth-child(4) { height: 16px; }
+    .nivel-medidor i:nth-child(5) { height: 19px; }
+    .nivel-medidor i.lleno { background: #FFD200; }
+    .nivel-medidor.extremo i.lleno { background: #E5231B; }
+
+    /* Nivel medidor grande (para seccion de niveles) */
+    .nivel-medidor-lg { display: flex; gap: 5px; align-items: flex-end; }
+    .nivel-medidor-lg i { width: 14px; background: rgba(255,255,255,.15); display: inline-block; border-radius: 2px; }
+    .nivel-medidor-lg i:nth-child(1) { height: 10px; } .nivel-medidor-lg i:nth-child(2) { height: 16px; }
+    .nivel-medidor-lg i:nth-child(3) { height: 22px; } .nivel-medidor-lg i:nth-child(4) { height: 28px; }
+    .nivel-medidor-lg i:nth-child(5) { height: 34px; }
+    .nivel-medidor-lg i.lleno { background: #FFD200; }
+    .nivel-medidor-lg.extremo i.lleno { background: #E5231B; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .drop { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-crema font-body text-negro antialiased">
+
+  <!-- ============ 1. BARRA UTILITARIA + 2. NAV ============ -->
+  <header id="cabecera" class="fixed inset-x-0 top-0 z-50">
+
+    <div id="barra-util" class="bg-negro text-white/70">
+      <div class="mx-auto flex h-9 max-w-7xl items-center justify-between px-4 text-xs sm:px-6 lg:px-8">
+        <a href="tel:+59122316760" class="flex items-center gap-1.5 hover:text-amarillo">
+          <svg class="h-3 w-3" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.2 2.2Z"/></svg>
+          (591-2) 231-6760
+        </a>
+        <div class="flex items-center gap-5">
+          <a href="index.html#faqs" class="hidden hover:text-amarillo sm:block" data-i18n="util.faqs">Preguntas Frecuentes</a>
+          <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="flex items-center gap-1.5 hover:text-amarillo">
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a14 14 0 0 1-1.5-.5c-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
+            WhatsApp
+          </a>
+          <span data-selector-idioma></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="nav" class="border-b border-white/10 bg-negro transition-all duration-300">
+      <div class="mx-auto flex h-[88px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+
+        <a href="index.html" class="flex shrink-0 items-center gap-3 text-white">
+          <img src="/public/imagenes/logo.jpeg" alt="Inca Land Tours" class="h-12 w-12 rounded-full ring-2 ring-amarillo/40 sm:h-20 sm:w-20" width="80" height="80" />
+          <span class="font-display text-lg font-semibold tracking-wide sm:text-3xl">INCA LAND TOURS</span>
+        </a>
+
+        <nav class="hidden items-center gap-2 lg:flex" aria-label="Principal">
+          <div class="group relative">
+            <button class="flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-white/90 hover:text-amarillo" aria-haspopup="true">
+              <span data-i18n="nav.tours">Tours</span>
+              <svg class="h-3 w-3 opacity-60" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </button>
+            <div class="drop absolute left-0 top-full w-[520px] border border-white/10 bg-negro p-3 shadow-2xl" data-menu-tours></div>
+          </div>
+          <a href="planifica.html" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.planifica">Planifica tu viaje</a>
+          <a href="nosotros.html" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.nosotros">Nosotros</a>
+          <a href="guia.html" class="px-4 py-2 text-[15px] font-medium text-amarillo" data-i18n="nav.guia">Guia de viaje</a>
+          <a href="index.html#contacto" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.contacto">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-1">
+          <button id="btn-armador" class="relative p-2 text-white/90 hover:text-amarillo" data-i18n-aria="nav.miviaje" aria-label="Mi viaje">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V5a4 4 0 0 1 8 0v1"/><path d="M6 8a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Z"/><path d="M8 11v6M16 11v6M8 14h8"/></svg>
+            <span id="armador-badge" class="armador-badge">0</span>
+          </button>
+          <a href="index.html#buscador" class="p-2 text-white/90 hover:text-amarillo" data-i18n-aria="nav.buscar" aria-label="Buscar tour">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </a>
+          <button id="btn-menu" class="p-2 text-white lg:hidden" data-i18n-aria="nav.menu.abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+            <svg id="ico-abrir" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            <svg id="ico-cerrar" class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="menu-mobile" class="hidden max-h-[75vh] overflow-y-auto border-t border-white/10 bg-negro lg:hidden">
+        <nav class="space-y-1 px-4 py-5" aria-label="Principal movil">
+          <div data-menu-tours-mobile></div>
+          <div class="my-3 border-t border-white/10"></div>
+          <a href="planifica.html" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.planifica">Planifica tu viaje</a>
+          <a href="nosotros.html" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.nosotros">Nosotros</a>
+          <a href="guia.html" class="block px-3 py-2 text-base font-medium text-amarillo" data-i18n="nav.guia">Guia de viaje</a>
+          <a href="index.html#contacto" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.contacto">Contacto</a>
+          <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="mt-4 flex items-center justify-center gap-2 bg-amarillo px-5 py-3 text-sm font-bold text-negro transition hover:bg-white" data-i18n="nav.whatsapp.cta">Escribinos por WhatsApp</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 3. HERO ============ -->
+  <section class="relative overflow-hidden bg-negro py-32 text-white" data-img="/public/imagenes/hero-sajama-1600.webp">
+    <div class="foto opacity-40"></div>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-negro/70 via-negro/30 to-negro/80"></div>
+
+    <div class="relative z-10 mx-auto max-w-4xl px-4 pt-20 text-center sm:px-6">
+      <p class="mb-5 text-[11px] font-semibold uppercase tracking-[0.35em] text-amarillo" data-i18n="guia.eyebrow">Guia practica de viaje</p>
+      <h1 class="font-display text-5xl font-medium leading-[1.05] sm:text-7xl" data-i18n="guia.titulo">Preparate para Bolivia</h1>
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-white/75 sm:text-xl" data-i18n="guia.subtitulo">Todo lo que necesitas saber antes de tu aventura en los Andes bolivianos: altura, equipo, clima y niveles de dificultad.</p>
+    </div>
+
+    <div class="ribete absolute inset-x-0 bottom-0 z-10"></div>
+  </section>
+
+  <!-- ============ 4. SOBRE LA ALTURA ============ -->
+  <section class="bg-crema py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-start gap-12 lg:grid-cols-[auto_1fr] lg:gap-16">
+        <div class="flex justify-center lg:justify-start">
+          <div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-amarillo/40 bg-white">
+            <svg class="h-8 w-8 text-negro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 4 14H3L8 3z"/></svg>
+          </div>
+        </div>
+        <div>
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc" data-reveal><span class="text-amarillo">--</span> <span data-i18n="guia.altura.eyebrow">Aclimatacion</span></p>
+          <h2 class="font-display text-3xl font-medium leading-[1.08] sm:text-5xl" data-reveal data-i18n="guia.altura.titulo">Sobre la Altura</h2>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-grisc" data-reveal data-i18n="guia.altura.texto">La Paz se encuentra a 3,640 metros sobre el nivel del mar, y muchos de nuestros tours alcanzan altitudes superiores a los 4,000 metros. Es completamente normal sentir los efectos de la altura las primeras horas: leve dolor de cabeza, cansancio o falta de aire. La clave esta en hidratarte bien, evitar esfuerzos intensos el primer dia y tomarte el tiempo para aclimatarte.</p>
+
+          <div class="mt-6 max-w-2xl space-y-4 text-sm leading-relaxed text-grisc" data-reveal>
+            <p data-i18n="guia.altura.tip1"><strong class="text-negro">Mate de coca:</strong> La hoja de coca es un remedio ancestral que ayuda con la aclimatacion. Pedilo en cualquier hotel o restaurante. Es legal, natural y muy efectivo.</p>
+            <p data-i18n="guia.altura.tip2"><strong class="text-negro">Hidratacion:</strong> Toma al menos 3 litros de agua por dia. Evita el alcohol las primeras 24 horas.</p>
+            <p data-i18n="guia.altura.tip3"><strong class="text-negro">Alimentacion liviana:</strong> Come porciones moderadas y ricas en carbohidratos. Evita comidas pesadas hasta que te sientas adaptado.</p>
+          </div>
+
+          <div class="mt-8 max-w-2xl border-l-4 border-amarillo bg-amarillo/10 p-6" data-reveal>
+            <p class="text-sm font-medium leading-relaxed text-negro" data-i18n="guia.altura.callout">La mayoria de los viajeros se adaptan en 24-48 horas. No te preocupes, nuestros guias estan capacitados para asistirte y tienen oxigeno disponible en cada expedicion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. QUE LLEVAR ============ -->
+  <section class="bg-white py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-start gap-12 lg:grid-cols-[auto_1fr] lg:gap-16">
+        <div class="flex justify-center lg:justify-start">
+          <div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-amarillo/40 bg-crema">
+            <svg class="h-8 w-8 text-negro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+        </div>
+        <div>
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc" data-reveal><span class="text-amarillo">--</span> <span data-i18n="guia.equipo.eyebrow">Equipamiento</span></p>
+          <h2 class="font-display text-3xl font-medium leading-[1.08] sm:text-5xl" data-reveal data-i18n="guia.equipo.titulo">Que Llevar</h2>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-grisc" data-reveal data-i18n="guia.equipo.texto">Bolivia tiene climas extremos: sol intenso durante el dia y frio de noche, especialmente en altitud. Te recomendamos preparar tu equipaje en capas y no olvidar la proteccion solar. Aqui va lo esencial:</p>
+
+          <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4" data-reveal>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2v6a6 6 0 0 0 12 0V2"/><path d="M6 8c0 4 3 11 6 13 3-2 6-9 6-13"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item1">Ropa en capas</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item2">Protector solar SPF50+</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M9 4c-1.5 3-2 6-2 8s.5 5 2 8M15 4c1.5 3 2 6 2 8s-.5 5-2 8"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item3">Lentes de sol</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 2H9l-2 8h2l-3 12 11-14h-4l3-6z"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item4">Botella de agua</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 16v-3a8 8 0 0 1 16 0v3"/><path d="M16 16v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item5">Zapatillas de trekking</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item6">Mochila</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a5 5 0 0 0-5 5v3H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2V7a5 5 0 0 0-5-5z"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item7">Gorro / buff</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-5 text-center transition-colors hover:border-amarillo">
+              <svg class="h-7 w-7 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+              <p class="text-sm font-medium" data-i18n="guia.equipo.item8">Linterna frontal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. CLIMA Y TEMPORADAS ============ -->
+  <section class="bg-crema py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-start gap-12 lg:grid-cols-[auto_1fr] lg:gap-16">
+        <div class="flex justify-center lg:justify-start">
+          <div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-amarillo/40 bg-white">
+            <svg class="h-8 w-8 text-negro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </div>
+        </div>
+        <div>
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc" data-reveal><span class="text-amarillo">--</span> <span data-i18n="guia.clima.eyebrow">Cuando viajar</span></p>
+          <h2 class="font-display text-3xl font-medium leading-[1.08] sm:text-5xl" data-reveal data-i18n="guia.clima.titulo">Clima y Temporadas</h2>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-grisc" data-reveal data-i18n="guia.clima.texto">Bolivia tiene dos estaciones bien marcadas. Ambas tienen su encanto, pero es importante que elijas segun el tipo de actividad que quieras hacer.</p>
+
+          <div class="mt-10 grid gap-6 sm:grid-cols-2" data-reveal>
+            <!-- Temporada seca -->
+            <div class="border border-negro/15 bg-white p-7">
+              <div class="flex items-center gap-2">
+                <svg class="h-5 w-5 text-amarillo" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg>
+                <h3 class="text-[11px] font-bold uppercase tracking-[0.3em] text-negro" data-i18n="guia.clima.seca.titulo">Temporada Seca</h3>
+              </div>
+              <p class="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-amarillo" data-i18n="guia.clima.seca.meses">Mayo - Octubre</p>
+              <div class="mt-4 space-y-3 text-sm text-grisc">
+                <p data-i18n="guia.clima.seca.temp"><strong class="text-negro">Temperatura:</strong> 5C a 20C (altiplano), noches bajo 0C en altura</p>
+                <p data-i18n="guia.clima.seca.cielo"><strong class="text-negro">Cielo:</strong> Despejado, ideal para fotografiar estrellas y el Salar</p>
+                <p data-i18n="guia.clima.seca.actividades"><strong class="text-negro">Mejor para:</strong> Trekking, climbing, Salar de Uyuni (efecto espejo en transicion), ciclismo</p>
+              </div>
+              <p class="mt-4 inline-block border border-amarillo/40 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.15em] text-amarillo" data-i18n="guia.clima.seca.badge">Temporada alta</p>
+            </div>
+
+            <!-- Temporada humeda -->
+            <div class="border border-negro/15 bg-white p-7">
+              <div class="flex items-center gap-2">
+                <svg class="h-5 w-5 text-grisc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/><path d="M8 16h.01M8 20h.01M12 18h.01M12 22h.01M16 16h.01M16 20h.01"/></svg>
+                <h3 class="text-[11px] font-bold uppercase tracking-[0.3em] text-negro" data-i18n="guia.clima.humeda.titulo">Temporada Humeda</h3>
+              </div>
+              <p class="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-grisc" data-i18n="guia.clima.humeda.meses">Noviembre - Abril</p>
+              <div class="mt-4 space-y-3 text-sm text-grisc">
+                <p data-i18n="guia.clima.humeda.temp"><strong class="text-negro">Temperatura:</strong> 10C a 22C, lluvias frecuentes por la tarde</p>
+                <p data-i18n="guia.clima.humeda.cielo"><strong class="text-negro">Cielo:</strong> Nubes dramaticas, vegetacion verde, el Salar se convierte en espejo</p>
+                <p data-i18n="guia.clima.humeda.actividades"><strong class="text-negro">Mejor para:</strong> Amazonia, cultura, Salar de Uyuni (efecto espejo pleno), fotografia</p>
+              </div>
+              <p class="mt-4 inline-block border border-negro/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.15em] text-grisc" data-i18n="guia.clima.humeda.badge">Menos turistas</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. SEGURIDAD Y SALUD ============ -->
+  <section class="bg-white py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-start gap-12 lg:grid-cols-[auto_1fr] lg:gap-16">
+        <div class="flex justify-center lg:justify-start">
+          <div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-amarillo/40 bg-crema">
+            <svg class="h-8 w-8 text-negro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+        </div>
+        <div>
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc" data-reveal><span class="text-amarillo">--</span> <span data-i18n="guia.seguridad.eyebrow">Tu bienestar</span></p>
+          <h2 class="font-display text-3xl font-medium leading-[1.08] sm:text-5xl" data-reveal data-i18n="guia.seguridad.titulo">Seguridad y Salud</h2>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-grisc" data-reveal data-i18n="guia.seguridad.texto">Tu seguridad es nuestra prioridad absoluta. Todos nuestros tours cuentan con protocolos de emergencia y equipamiento profesional.</p>
+
+          <div class="mt-10 grid gap-6 sm:grid-cols-3" data-reveal>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-6 text-center">
+              <svg class="h-8 w-8 text-amarillo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.5-3 9-7.5 9-12V5l-9-3-9 3v5c0 4.5 3.5 9 9 12z"/><path d="M12 8v4M12 16h.01"/></svg>
+              <h3 class="text-sm font-bold text-negro" data-i18n="guia.seguridad.oxigeno.titulo">Oxigeno de emergencia</h3>
+              <p class="text-xs text-grisc" data-i18n="guia.seguridad.oxigeno.texto">Cada expedicion lleva tanques de oxigeno suplementario para altitudes extremas.</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-6 text-center">
+              <svg class="h-8 w-8 text-amarillo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><path d="M22 10h-4.5"/><path d="M7 5h4"/><path d="M7 8h4"/></svg>
+              <h3 class="text-sm font-bold text-negro" data-i18n="guia.seguridad.botiquin.titulo">Botiquin de primeros auxilios</h3>
+              <p class="text-xs text-grisc" data-i18n="guia.seguridad.botiquin.texto">Botiquin profesional completo y guias con capacitacion en primeros auxilios de montana.</p>
+            </div>
+            <div class="flex flex-col items-center gap-3 border border-negro/10 bg-crema/60 p-6 text-center">
+              <svg class="h-8 w-8 text-amarillo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <h3 class="text-sm font-bold text-negro" data-i18n="guia.seguridad.radio.titulo">Comunicacion por radio</h3>
+              <p class="text-xs text-grisc" data-i18n="guia.seguridad.radio.texto">Radios de comunicacion y telefonos satelitales en zonas sin cobertura celular.</p>
+            </div>
+          </div>
+
+          <div class="mt-8 max-w-2xl border-l-4 border-amarillo bg-amarillo/10 p-6" data-reveal>
+            <p class="text-sm font-medium leading-relaxed text-negro" data-i18n="guia.seguridad.callout">Recomendamos contratar un seguro de viaje con cobertura de alta montana (sobre 4,000 m). Podemos ayudarte con recomendaciones de aseguradoras que cubren actividades de aventura en Bolivia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8. NIVELES DE MONTANA ============ -->
+  <div class="ribete"></div>
+  <section class="bg-negro py-16 text-white sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-white/50" data-reveal><span class="text-amarillo">--</span> <span data-i18n="guia.montanas.eyebrow">Dificultad</span></p>
+        <h2 class="font-display text-3xl font-medium leading-[1.08] sm:text-5xl" data-reveal data-i18n="guia.montanas.titulo">Niveles de Montana</h2>
+        <p class="mt-4 text-sm text-white/60" data-reveal data-i18n="guia.montanas.subtitulo">Cada tour tiene un nivel de dificultad asignado. Encuentra el que mejor se adapte a tu experiencia y condicion fisica.</p>
+      </div>
+
+      <div class="sin-scrollbar mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 sm:grid sm:grid-cols-2 sm:overflow-visible lg:grid-cols-5">
+
+        <!-- Nivel 1: Principiante -->
+        <div class="w-72 shrink-0 snap-start border border-white/10 bg-white/[0.04] p-6 sm:w-auto" data-reveal>
+          <div class="flex items-center justify-between">
+            <span class="font-display text-4xl font-semibold text-amarillo">1</span>
+            <div class="nivel-medidor-lg" aria-hidden="true">
+              <i class="lleno"></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <h3 class="mt-4 font-display text-xl font-medium" data-i18n="guia.montanas.1.nombre">Principiante</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/60" data-i18n="guia.montanas.1.desc">Sin experiencia previa necesaria. Caminatas suaves, paseos culturales y recorridos en vehiculo. Ideal para familias y viajeros que buscan conocer Bolivia sin esfuerzo fisico.</p>
+          <div class="mt-4 border-t border-white/10 pt-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40" data-i18n="guia.montanas.ejemplo">Ejemplo de tours</p>
+            <p class="mt-1 text-xs text-amarillo" data-i18n="guia.montanas.1.tours">Salar de Uyuni, Tiwanaku, City Tour La Paz</p>
+          </div>
+        </div>
+
+        <!-- Nivel 2: Explorador -->
+        <div class="w-72 shrink-0 snap-start border border-white/10 bg-white/[0.04] p-6 sm:w-auto" data-reveal>
+          <div class="flex items-center justify-between">
+            <span class="font-display text-4xl font-semibold text-amarillo">2</span>
+            <div class="nivel-medidor-lg" aria-hidden="true">
+              <i class="lleno"></i><i class="lleno"></i><i></i><i></i><i></i>
+            </div>
+          </div>
+          <h3 class="mt-4 font-display text-xl font-medium" data-i18n="guia.montanas.2.nombre">Explorador</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/60" data-i18n="guia.montanas.2.desc">Actividad moderada con caminatas de 3-5 horas en terreno irregular. Buena condicion fisica general. Perfecto para quienes disfrutan del aire libre y quieren un desafio accesible.</p>
+          <div class="mt-4 border-t border-white/10 pt-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40" data-i18n="guia.montanas.ejemplo">Ejemplo de tours</p>
+            <p class="mt-1 text-xs text-amarillo" data-i18n="guia.montanas.2.tours">Death Road Biking, Copacabana, Pampas Amazonia</p>
+          </div>
+        </div>
+
+        <!-- Nivel 3: Aventurero -->
+        <div class="w-72 shrink-0 snap-start border border-white/10 bg-white/[0.04] p-6 sm:w-auto" data-reveal>
+          <div class="flex items-center justify-between">
+            <span class="font-display text-4xl font-semibold text-amarillo">3</span>
+            <div class="nivel-medidor-lg" aria-hidden="true">
+              <i class="lleno"></i><i class="lleno"></i><i class="lleno"></i><i></i><i></i>
+            </div>
+          </div>
+          <h3 class="mt-4 font-display text-xl font-medium" data-i18n="guia.montanas.3.nombre">Aventurero</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/60" data-i18n="guia.montanas.3.desc">Trekking de varios dias con desniveles significativos y altitudes sobre 4,000 m. Se requiere buena condicion fisica y experiencia basica en senderismo.</p>
+          <div class="mt-4 border-t border-white/10 pt-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40" data-i18n="guia.montanas.ejemplo">Ejemplo de tours</p>
+            <p class="mt-1 text-xs text-amarillo" data-i18n="guia.montanas.3.tours">Choro Trek, Takesi, Cordillera Real</p>
+          </div>
+        </div>
+
+        <!-- Nivel 4: Montanista -->
+        <div class="w-72 shrink-0 snap-start border border-white/10 bg-white/[0.04] p-6 sm:w-auto" data-reveal>
+          <div class="flex items-center justify-between">
+            <span class="font-display text-4xl font-semibold text-amarillo">4</span>
+            <div class="nivel-medidor-lg" aria-hidden="true">
+              <i class="lleno"></i><i class="lleno"></i><i class="lleno"></i><i class="lleno"></i><i></i>
+            </div>
+          </div>
+          <h3 class="mt-4 font-display text-xl font-medium" data-i18n="guia.montanas.4.nombre">Montanista</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/60" data-i18n="guia.montanas.4.desc">Ascensos a cumbres sobre 5,500 m con uso de crampones y piolet. Se requiere experiencia previa en alta montana y excelente condicion fisica.</p>
+          <div class="mt-4 border-t border-white/10 pt-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40" data-i18n="guia.montanas.ejemplo">Ejemplo de tours</p>
+            <p class="mt-1 text-xs text-amarillo" data-i18n="guia.montanas.4.tours">Huayna Potosi, Pequeno Alpamayo</p>
+          </div>
+        </div>
+
+        <!-- Nivel 5: Profesional -->
+        <div class="w-72 shrink-0 snap-start border border-white/10 bg-white/[0.04] p-6 sm:w-auto" data-reveal>
+          <div class="flex items-center justify-between">
+            <span class="font-display text-4xl font-semibold text-rojo">5</span>
+            <div class="nivel-medidor-lg extremo" aria-hidden="true">
+              <i class="lleno"></i><i class="lleno"></i><i class="lleno"></i><i class="lleno"></i><i class="lleno"></i>
+            </div>
+          </div>
+          <h3 class="mt-4 font-display text-xl font-medium" data-i18n="guia.montanas.5.nombre">Profesional</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/60" data-i18n="guia.montanas.5.desc">Expediciones tecnicas a cumbres sobre 6,000 m. Requiere experiencia comprobada en alpinismo, excelente aclimatacion y preparacion fisica de alto nivel.</p>
+          <div class="mt-4 border-t border-white/10 pt-4">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/40" data-i18n="guia.montanas.ejemplo">Ejemplo de tours</p>
+            <p class="mt-1 text-xs text-rojo" data-i18n="guia.montanas.5.tours">Illimani (6,438 m), Sajama (6,542 m)</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <div class="ribete"></div>
+
+  <!-- ============ 9. VISA Y ENTRADA ============ -->
+  <section class="bg-crema py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-start gap-12 lg:grid-cols-[auto_1fr] lg:gap-16">
+        <div class="flex justify-center lg:justify-start">
+          <div class="flex h-16 w-16 items-center justify-center rounded-full border-2 border-amarillo/40 bg-white">
+            <svg class="h-8 w-8 text-negro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 8h20"/><circle cx="12" cy="15" r="2"/><path d="M7 12h.01M17 12h.01"/></svg>
+          </div>
+        </div>
+        <div>
+          <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc" data-reveal><span class="text-amarillo">--</span> <span data-i18n="guia.visa.eyebrow">Documentacion</span></p>
+          <h2 class="font-display text-3xl font-medium leading-[1.08] sm:text-5xl" data-reveal data-i18n="guia.visa.titulo">Visa y Entrada</h2>
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-grisc" data-reveal data-i18n="guia.visa.texto">La mayoria de los ciudadanos de Sudamerica, Europa y muchos otros paises no necesitan visa para ingresar a Bolivia por turismo (estadia de hasta 90 dias). Sin embargo, algunos paises como Estados Unidos, Canada y Australia si la requieren.</p>
+
+          <div class="mt-6 max-w-2xl space-y-4 text-sm leading-relaxed text-grisc" data-reveal>
+            <p data-i18n="guia.visa.pasaporte"><strong class="text-negro">Pasaporte:</strong> Debe tener al menos 6 meses de vigencia al momento de ingresar al pais.</p>
+            <p data-i18n="guia.visa.vacunas"><strong class="text-negro">Vacunas:</strong> Se recomienda la vacuna contra la fiebre amarilla si vas a visitar zonas tropicales (Amazonia, Yungas). Lleva el certificado internacional de vacunacion.</p>
+            <p data-i18n="guia.visa.moneda"><strong class="text-negro">Moneda:</strong> El boliviano (BOB). Dolares estadounidenses son faciles de cambiar en casas de cambio en La Paz. Cajeros automaticos disponibles en ciudades principales.</p>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4" data-reveal>
+            <a href="https://www.cancilleria.gob.bo" target="_blank" rel="noopener" class="border border-negro/20 px-6 py-3 text-sm font-bold text-negro transition-colors hover:border-negro hover:bg-negro hover:text-amarillo" data-i18n="guia.visa.link">Cancilleria de Bolivia (info oficial)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10. CTA FINAL ============ -->
+  <section class="relative overflow-hidden bg-negro py-24 text-white sm:py-32" data-img="/public/imagenes/hero-sajama-1600.webp">
+    <div class="foto opacity-40"></div>
+    <span class="falta">falta: hero-sajama-1600.webp</span>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-negro/60 via-transparent to-negro/60"></div>
+
+    <div class="relative z-10 mx-auto max-w-2xl px-4 text-center sm:px-6">
+      <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-amarillo" data-i18n="guia.cta.eyebrow">Listo para la aventura?</p>
+      <h2 class="font-display text-4xl font-medium leading-[1.08] sm:text-5xl" data-i18n="guia.cta.titulo">Planifica tu Viaje</h2>
+      <p class="mx-auto mt-5 max-w-lg text-base text-white/75" data-i18n="guia.cta.texto">Ya tenes toda la informacion. Ahora es momento de elegir tu aventura y vivir los Andes bolivianos con guias que los conocen como la palma de su mano.</p>
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <a href="planifica.html" class="bg-amarillo px-8 py-4 text-sm font-bold text-negro transition-colors hover:bg-white" data-i18n="guia.cta.planificar">Planifica tu viaje</a>
+        <a href="catalogo.html" class="border border-white/30 px-8 py-4 text-sm font-bold text-white transition-colors hover:border-amarillo hover:text-amarillo" data-i18n="guia.cta.catalogo">Ver todos los tours</a>
+      </div>
+      <span class="mt-4 inline-flex items-center gap-2 text-xs text-white/50">
+        <svg class="h-3 w-3 text-green-400" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5"/></svg>
+        <span data-i18n="respuesta.badge">Respondemos en menos de 6 horas</span>
+      </span>
+    </div>
+  </section>
+
+  <!-- ============ 11. FOOTER ============ -->
+  <footer id="contacto" class="border-t border-white/10 bg-negro pt-16 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-12 pb-14 lg:grid-cols-[1.4fr_2fr_1.4fr]">
+        <div>
+          <a href="index.html" class="flex items-center gap-3">
+            <img src="/public/imagenes/logo.jpeg" alt="Inca Land Tours" class="h-12 w-12 rounded-full ring-2 ring-amarillo/40 sm:h-20 sm:w-20" width="80" height="80" loading="lazy" />
+            <span class="font-display text-lg font-semibold sm:text-3xl">INCA LAND TOURS</span>
+          </a>
+          <address class="mt-6 space-y-2 text-sm not-italic leading-relaxed text-white/60">
+            <p data-i18n="footer.direccion">Sagarnaga Street #233, Office 3, La Paz -- Bolivia</p>
+            <p><a href="tel:+59122316760" class="hover:text-amarillo">(591-2) 231-6760</a></p>
+            <p><a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="hover:text-amarillo">WhatsApp +591 77544481</a></p>
+            <p><a href="mailto:incalandbolivia@hotmail.com" class="hover:text-amarillo">incalandbolivia@hotmail.com</a></p>
+          </address>
+          <div class="mt-6 flex gap-4">
+            <a href="#" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/70 transition hover:border-amarillo hover:text-amarillo">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.4H7.8V13h2.7v8h3Z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/70 transition hover:border-amarillo hover:text-amarillo">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.tripadvisor.com/" target="_blank" rel="noopener" aria-label="TripAdvisor" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/70 transition hover:border-amarillo hover:text-amarillo">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7.5" cy="13" r="3"/><circle cx="16.5" cy="13" r="3"/><path d="M2 9c3-2 6.5-3 10-3s7 1 10 3M12 6l1.5 2M12 6l-1.5 2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.empresa">Empresa</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="index.html#nosotros" class="hover:text-amarillo" data-i18n="footer.nosotros">Nosotros</a></li>
+              <li><a href="index.html#servicio" class="hover:text-amarillo" data-i18n="footer.equipo">Equipo</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.recursos">Recursos</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="#" class="hover:text-amarillo" data-i18n="footer.blog">Blog</a></li>
+              <li><a href="index.html#faqs" class="hover:text-amarillo" data-i18n="footer.faqs">Preguntas Frecuentes</a></li>
+              <li><a href="guia.html" class="font-semibold text-amarillo hover:text-white" data-i18n="nav.guia">Guia de viaje</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.tours">Tours</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="catalogo.html?cat=Trekking" class="hover:text-amarillo">Trekking</a></li>
+              <li><a href="catalogo.html?cat=Climbing" class="hover:text-amarillo">Climbing</a></li>
+              <li><a href="catalogo.html?cat=Adventure" class="hover:text-amarillo">Adventure</a></li>
+              <li><a href="catalogo.html?cat=Culture" class="hover:text-amarillo">Culture</a></li>
+              <li><a href="catalogo.html?cat=Amazonia" class="hover:text-amarillo">Amazonia</a></li>
+              <li><a href="catalogo.html" class="font-semibold text-amarillo hover:text-white" data-i18n="nav.catalogo">Ver catalogo completo</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.news">Newsletter</p>
+          <p class="mt-4 text-sm text-white/60" data-i18n="footer.news.texto"></p>
+          <form class="mt-5 space-y-3" action="#">
+            <label class="block"><span class="sr-only" data-i18n="footer.news.nombre">Nombre</span>
+              <input type="text" name="nombre" data-i18n-ph="footer.news.nombre" placeholder="Nombre" class="w-full border border-white/15 bg-transparent px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-amarillo" />
+            </label>
+            <label class="block"><span class="sr-only">Email</span>
+              <input type="email" name="email" placeholder="Email" required class="w-full border border-white/15 bg-transparent px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-amarillo" />
+            </label>
+            <button type="submit" class="w-full bg-amarillo px-6 py-3 text-sm font-bold text-negro transition-colors hover:bg-white" data-i18n="footer.news.boton">Suscribirse</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row">
+        <p data-i18n="footer.legal">&copy; 2026 Inca Land Tours S.R.L. -- La Paz, Bolivia.</p>
+        <p><a href="#" class="hover:text-amarillo" data-i18n="footer.terminos">Terminos</a> &middot; <a href="#" class="hover:text-amarillo" data-i18n="footer.privacidad">Privacidad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reviews-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/sitio.js?v=3" defer></script>
+  <script>
+    // ===== Header: colapsa barra utilitaria y solidifica nav =====
+    const cabecera = document.getElementById('cabecera');
+    const actualizarNav = () => cabecera.classList.toggle('compacto', window.scrollY > 60);
+    window.addEventListener('scroll', actualizarNav, { passive: true });
+    actualizarNav();
+
+    // ===== Menu mobile =====
+    document.getElementById('btn-menu').addEventListener('click', () => {
+      const menu = document.getElementById('menu-mobile');
+      const abierto = menu.classList.toggle('hidden') === false;
+      document.getElementById('ico-abrir').classList.toggle('hidden', abierto);
+      document.getElementById('ico-cerrar').classList.toggle('hidden', !abierto);
+      document.getElementById('btn-menu').setAttribute('aria-expanded', String(abierto));
+    });
+
+    // ===== Cargador de imagenes [data-img] =====
+    document.querySelectorAll('[data-img]').forEach(el => {
+      const src = el.dataset.img;
+      const img = new Image();
+      img.onload = () => {
+        const foto = el.querySelector('.foto');
+        if (foto) foto.style.backgroundImage = `url('${src}')`;
+        el.classList.remove('sin-foto');
+      };
+      img.onerror = () => el.classList.add('sin-foto');
+      img.src = src;
+    });
+
+    // ===== Sitio.listo: reveal animations =====
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.Sitio && window.Sitio.listo) {
+        window.Sitio.listo.then(() => {
+          Sitio.reveal();
+
+          // GSAP: entrada del hero
+          const reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (window.gsap && window.ScrollTrigger && !reducirMovimiento) {
+            gsap.registerPlugin(ScrollTrigger);
+            gsap.timeline({ defaults: { ease: 'power3.out' } })
+              .from('[data-i18n="guia.eyebrow"]', { y: 26, opacity: 0, duration: 0.8, delay: 0.15 })
+              .from('[data-i18n="guia.titulo"]', { y: 44, opacity: 0, duration: 1.1 }, '-=0.5')
+              .from('[data-i18n="guia.subtitulo"]', { y: 30, opacity: 0, duration: 0.9 }, '-=0.7');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,5780 @@
+{
+ "tours": [
+  {
+   "slug": "acotango",
+   "categoria": "Climbing",
+   "precio": 290,
+   "dias": 3,
+   "nivel": 4,
+   "altitud": 6052,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Acotango 6,052 m",
+    "en": "Acotango 6052m"
+   },
+   "resumen": {
+    "es": "Volcán fronterizo de acceso rápido, la cumbre de 6,000 m más directa del país.",
+    "en": "The Acotango (6052m) is a volcano located in the border between Chile and Bolivia in the Western Mountain Range."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": {
+    "es": "May–Dic",
+    "en": "May–Dec"
+   },
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado ida y vuelta a la montaña",
+     "Guía de montaña certificado (español)",
+     "Equipo de campamento: carpa, colchoneta y cocina",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Comidas y bebidas en el campamento",
+     "Animales de carga y porteadores donde corresponde"
+    ],
+    "en": [
+     "Private transportation to and from the climb",
+     "Qualified Mountain Guide , Spanish speaking",
+     "Camping equipment – tent, mattress, cooking equipment",
+     "Equipment – Climbing Boots, Crampons, Ice Axe, Mountain jacket and Trousers, harness, ropes, gloves etc",
+     "Meals including drinks at camp meals",
+     "Pack animals add porters where indicated"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir (required to at least -10) – you can rent a bolsa de dormir -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Mochila de 50–60 litros para equipo personal",
+     "Agua (botella de 2 litros — hay recargas)",
+     "Chocolate o snacks de alta energía"
+    ],
+    "en": [
+     "Sleeping Bag (required to at least -10) – you can rent a sleeping bag -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Backpack 50 to 60 liters for carrying personal equipment",
+     "Water (2 liters bottle required – refills available)",
+     "Chocolate or high calorie sweets /snacks",
+     "arm gloves for wearing inside Mountain Gloves, Warm Hat"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz- Sajama National Park (4270 m)",
+      "en": "La Paz- Sajama National Park (4270 m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "We leave La Paz by private vehicle to reach after four hours the Sajama National Park – We spend the night in a shelter."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Sajama town – Chachacomani – Acotango (6052m) – Sajama town",
+      "en": "Sajama town – Chachacomani – Acotango (6052m) – Sajama town"
+     },
+     "detalle": {
+      "es": "6–7 h de marcha · día de cumbre",
+      "en": "From Sajama town we make our way by vehicle to Chachacomani; little town near the base of the Acotango, immediately we take the mining route on the “Quebrada del Cóndor Iquiña” (4800m), from there we climb to the summit of the Acotango mountain in approximately 6 or 7 hours. Return to Sajama town af"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Sajama National Park – La Paz",
+      "en": "Sajama National Park – La Paz"
+     },
+     "detalle": {
+      "es": "regreso a La Paz",
+      "en": "Before going back to La Paz, we take a bath in the thermal fountains."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/acotango",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "alpamayo",
+    "ancohuma",
+    "chacaltaya"
+   ]
+  },
+  {
+   "slug": "alpamayo",
+   "categoria": "Climbing",
+   "precio": 360,
+   "dias": 3,
+   "nivel": 3,
+   "altitud": 5370,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Pequeño Alpamayo 5,370 m",
+    "en": "The Little Alpamayo 5370m"
+   },
+   "resumen": {
+    "es": "Cumbre estética y accesible del macizo del Condoriri, ideal como preparación.",
+    "en": "The Little Alpamayo (Alpamayo Chico, or Fab) is a 5370 meter (17618 feet) mountain that is part of the Condoriri Massif, named for its resemblance to the less well-known face of Alpamayo Peru, is a su"
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado ida y vuelta a la montaña",
+     "Guía de montaña certificado (español)",
+     "Equipo de campamento: carpa, colchoneta y cocina",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Comidas y bebidas en el campamento",
+     "Animales de carga y porteadores donde corresponde"
+    ],
+    "en": [
+     "Private transportation to and from the climb",
+     "Qualified Mountain Guide , Spanish speaking",
+     "Camping equipment – tent, mattress, cooking equipment",
+     "Equipment – Climbing Boots, Crampons, Ice Axe, Mountain jacket and Trousers, harness, ropes, gloves etc",
+     "Meals including drinks at camp meals",
+     "Pack animals add porters where indicated"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir (required to at least -10) – you can rent a bolsa de dormir -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Mochila de 50–60 litros para equipo personal",
+     "Agua (botella de 2 litros — hay recargas)",
+     "Chocolate o snacks de alta energía"
+    ],
+    "en": [
+     "Sleeping Bag (required to at least -10) – you can rent a sleeping bag -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Backpack 50 to 60 liters for carrying personal equipment",
+     "Water (2 liters bottle required – refills available)",
+     "Chocolate or high calorie sweets /snacks",
+     "arm gloves for wearing inside Mountain Gloves, Warm Hat"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz to Village Rinconada",
+      "en": "La Paz to Village Rinconada"
+     },
+     "detalle": {
+      "es": "Inicio ~2:00 · 2 h de marcha · noche en campamento",
+      "en": "We leave La Paz in the morning to drive towards the village of Rinconada (around 2 hours) where we will load the pack animals that will carry our gear to the base camp. The trek to the base camp is through a valley of llama pasture that passes by a couple of lakes as we walk towards the Condoriri Ma"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Ascent to Pico Tarija 5300m",
+      "en": "Ascent to Pico Tarija 5300m"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00 · 1 h de marcha · hasta 5300 m · incluye desayuno",
+      "en": "We awake early around 4 am and have breakfast and a warming coca tea before setting off on a short trek towards the glacier (approx 1 hour) where we will put on our crampons and rope up. Our first ascent is of Pico Tarija (5300 meters – 17388 feet) which we must first climb and then descend some 70 "
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz",
+      "en": "Return to La Paz"
+     },
+     "detalle": {
+      "es": "incluye desayuno · regreso a La Paz · noche en campamento",
+      "en": "We will pack up camp after breakfast and return through the valley again to meet with our transport back to La Paz arriving around midday."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/alpamayo",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "ancohuma",
+    "chacaltaya"
+   ]
+  },
+  {
+   "slug": "ancohuma",
+   "categoria": "Climbing",
+   "precio": 850,
+   "dias": 6,
+   "nivel": 5,
+   "altitud": 6427,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Ancohuma 6,427 m",
+    "en": "Ancohuma 6.427m"
+   },
+   "resumen": {
+    "es": "Expedición de seis días a uno de los gigantes menos visitados de la Cordillera Real.",
+    "en": "The Ancohuma, is Nevado pertaining to the Real mountain range or Central of the Andes in Bolivia."
+   },
+   "duracion": {
+    "es": "6 días",
+    "en": "6 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Carp carpa equipo and mat",
+     "Mountain guía",
+     "Equipo de montaña",
+     "Mulas y arriero",
+     "Carpa comedor",
+     "almuerzo, cena and desayuno"
+    ],
+    "en": [
+     "Private Transport",
+     "Carp tent equipment and mat",
+     "Mountain Guide",
+     "Mountain equipment",
+     "Mulas and his muleteer",
+     "Dining tent",
+     "Lunch, dinner and breakfast",
+     "Kitchen equipment"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Ropa abrigada",
+     "Sunscreen",
+     "Entrada al parque nacional",
+     "Lentes de sol",
+     "Mochila de 60 litros"
+    ],
+    "en": [
+     "Sleeping bag",
+     "Warm clothing",
+     "Sunscreen",
+     "National Park",
+     "Sunglasses",
+     "Backpack 60 liters",
+     "Headlamp"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – SORATA",
+      "en": "LA PAZ – SORATA"
+     },
+     "detalle": {
+      "es": "Inicio ~9:00",
+      "en": "At 09:00 am we leave La Paz, we pass the beautiful landscape of the Cordillera Real, passing near Lake Titicaca, then pass through the town of Achacachi, Warisata from where you can see the imposing snowy Illampu and Ancohuma, To the step where you can see the beautiful population of Sorata 2,700m, "
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "SORATA – LAGUNA CHILATA",
+      "en": "SORATA – LAGUNA CHILATA"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In the morning we leave towards the Laguna Chilata 4.200m passing through the beautiful landscape of the high valleys of Sorata, passing through the corn fields and other food and the Andean fauna and thus we arrive until the lagoon Chilata where we camped."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "CHILATA LAGUNA – LAGUNA GLACIAR.",
+      "en": "CHILATA LAGUNA – LAGUNA GLACIAR."
+     },
+     "detalle": {
+      "es": "",
+      "en": "On this very early day we set off towards the Glacier Lagoon 5.030m up through abandoned mines, spectacular views of the mountains and the high valleys of the area and thus reach the glacier lagoon, impressive mountain landscape with a huge glacier of The mountain, then return by the same route to t"
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "LAGUNA GLACIAR – CAMPO ALTO",
+      "en": "LAGUNA GLACIAR – CAMPO ALTO"
+     },
+     "detalle": {
+      "es": "4 h de marcha · incluye desayuno",
+      "en": "After breakfast we continue with direction to high field 5.750m in 4 hours we prepare the camping on the glacier where we spent the night."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "CUMBRE – LAGUNA CHILATA",
+      "en": "CUMBRE – LAGUNA CHILATA"
+     },
+     "detalle": {
+      "es": "Inicio ~1:00 · 6–7 h de marcha · día de cumbre",
+      "en": "At 01:00 a.m. we start climbing the Ancohuma Mountain 6.427m in 6 to 7 hours we reach the summit and then return to high field we continue returning to Laguna Chilata where we spent the last night."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "CHILATA LAGUNA – SORATA – LA PAZ",
+      "en": "CHILATA LAGUNA – SORATA – LA PAZ"
+     },
+     "detalle": {
+      "es": "incluye desayuno",
+      "en": "After breakfast we continue to the village of Sorata where we take the transport and then return to the city of La Paz in the afternoon."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/ancohuma",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "chacaltaya"
+   ]
+  },
+  {
+   "slug": "chacaltaya",
+   "categoria": "Climbing",
+   "precio": 35,
+   "dias": 1,
+   "nivel": 2,
+   "altitud": 5421,
+   "minPersonas": 2,
+   "nombre": {
+    "es": "Chacaltaya 5,421 m",
+    "en": "Chacaltaya"
+   },
+   "resumen": {
+    "es": "La cumbre de 5,421 m más fácil de Bolivia: a una hora de La Paz, con caminata corta.",
+    "en": "This trek begins in Chacaltaya ideal for acclimatization; We will travel the mountain to have an impressive view of the city of La Paz"
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:15 AM · salida 7:30 AM",
+    "en": "Please arrive by 7:15 AM for a prompt departure at 7:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte privado by jeep",
+     "Mountain carpa quality(3 persons) + – Mountain carpa quality(3 persons) + . ",
+     "Personal technical equipo : Climbing boots, crampons, ice axe, harness, gaiters",
+     "Certified mountain guía with experience leading large expedition"
+    ],
+    "en": [
+     "Private Transport by jeep",
+     "Mountain tent quality(3 persons) + – Mountain tent quality(3 persons) + . .",
+     "Personal technical equipment : Climbing boots, crampons, ice axe, harness, gaiters.",
+     "Certified mountain Guide with experience leading large expedition."
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Botella de agua",
+     "entradas (15 Bs – subject to change)",
+     "Botella de agua",
+     "Good trekking shoes – recommended",
+     "Trekking poles (can be rented for about 30 bs – please write down in the Further Details section if you need them)",
+     "Waterproof poncho – recommended"
+    ],
+    "en": [
+     "Water bottle",
+     "Entrance fee (15 Bs – subject to change)",
+     "Water bottle",
+     "Good trekking shoes – recommended",
+     "Trekking poles (can be rented for about 30 bs – please write down in the Further Details section if you need them)",
+     "Waterproof poncho – recommended",
+     "Extra snacks"
+    ]
+   },
+   "itinerario": [],
+   "imagen": {
+    "base": "public/imagenes/tours/chacaltaya",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "chachacomani",
+   "categoria": "Climbing",
+   "precio": 680,
+   "dias": 4,
+   "nivel": 4,
+   "altitud": 6074,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Chachacomani 6,074 m",
+    "en": "Chachacomani 6074m"
+   },
+   "resumen": {
+    "es": "Glaciares vírgenes y aproximación remota: el seismil escondido de la cordillera.",
+    "en": "It is a summit of difficult access, but it is worth the effort to climb it because it is 6000m relatively not very technical one and it is a very short journey."
+   },
+   "duracion": {
+    "es": "4 días",
+    "en": "4 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte",
+     "Guía de alta montaña",
+     "porteadores and carrying animals",
+     "Cocinero de expedición",
+     "Carpas para dormir",
+     "Carpa comedor y carpa cocina",
+     "Utensilios de cocina"
+    ],
+    "en": [
+     "Transportation",
+     "High Mountain Guide",
+     "Porters and carrying animals.",
+     "Cook",
+     "Tents to sleep",
+     "Dining tent and kitchen tent",
+     "Kitchenware",
+     "Meals (3 meals per day- breakfast, lunch, dinner-), snacks and provisions for the mountain"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bebidas alcohólicas",
+     "Propinas (porteadores, cocinero, choferes)",
+     "Gastos personales",
+     "Seguros de viaje y repatriación",
+     "Technical Information",
+     "Region: Northern Royal Mountain Range"
+    ],
+    "en": [
+     "Alcoholic drinks",
+     "Tips (porters, cook, drivers, hotel)",
+     "Personal expenses (physician, hospital, research expenditures, taxicab, etc.)",
+     "Insurances (liability insurance, aid and repatriation insurance, insurance annulments).",
+     "Technical Information",
+     "Region: Northern Royal Mountain Range",
+     "Lenght: 4 days"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Lloco Loconi (4450m) – Leche Khota 4600m",
+      "en": "La Paz – Lloco Loconi (4450m) – Leche Khota 4600m"
+     },
+     "detalle": {
+      "es": "Inicio ~49:90",
+      "en": "We leave La Paz by private vehicle through the route that takes to the Titicaca Lake. We enter into the Royal Mountain Range, taking a road that passes before magnificent lagoons (Kara Khota, Khotia, Hanko Khota) and crosses a pass at 4990m. After four hours on the route, we arrive to Lloco Lloconi "
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Leche Khota – Campamento alto (5200m)",
+      "en": "Leche Khota – High Camp (5200m)"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00 · 5 h de marcha · noche en campamento",
+      "en": "The ascent to the high camp of Chachacomani (around 5 hours) begins with a relatively difficult slope to reach the glacier moraine and immediately continue on the glacier at the base of the Chachacomani where we set the high camp."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Campamento alto – Chachacomani (6074m) – Leche Khota (4600m)",
+      "en": "High Camp – Chachacomani (6074m) – Leche Khota (4600m)"
+     },
+     "detalle": {
+      "es": "7 h de marcha · noche en campamento · día de cumbre",
+      "en": "The Chachacomani summit is reached approximately in 6/7 hours from the high camp. The descent to the base camp is completed in 5/6 hours."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Leche Khota – Lloco Lloconi (4450m) – La Paz",
+      "en": "Leche Khota – Lloco Lloconi (4450m) – La Paz"
+     },
+     "detalle": {
+      "es": "regreso a La Paz",
+      "en": "From Leche Khota we descent to Lloco Loconi and from there we return to La Paz."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/chachacomani",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "chearoco",
+   "categoria": "Climbing",
+   "precio": 750,
+   "dias": 6,
+   "nivel": 4,
+   "altitud": 6127,
+   "minPersonas": 2,
+   "nombre": {
+    "es": "Chearoco 6,127 m",
+    "en": "Chearoco 6127m"
+   },
+   "resumen": {
+    "es": "Seis días de expedición a un seismil salvaje del corazón de la Cordillera Real.",
+    "en": "Chearoco is a big peak which looks a lot more impressive close up than from the altiplano, from where it is partly obscured by fore peaks."
+   },
+   "duracion": {
+    "es": "6 días",
+    "en": "6 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte",
+     "Guía de alta montaña",
+     "porteadores and pack animals",
+     "Cocinero de expedición",
+     "Carpas para dormir",
+     "Carpa comedor y carpa cocina",
+     "Utensilios de cocina"
+    ],
+    "en": [
+     "Transportation",
+     "High Mountain Guide",
+     "Porters and pack animals.",
+     "Cook",
+     "Tents to sleep",
+     "Dining tent and kitchen tent",
+     "Kitchenware",
+     "Meals (3 meals per day- breakfast, lunch, dinner-), snacks and provisions for the mountain"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bebidas alcohólicas",
+     "Propinas (porteadores, cocinero, choferes)",
+     "Gastos personales",
+     "Seguros de viaje y repatriación"
+    ],
+    "en": [
+     "Alcoholic drinks",
+     "Tips (porters, cook, drivers, hotel)",
+     "Personal expenses (physician, hospital, research expenditures, taxicab, etc.)",
+     "Insurances (liability insurance, aid and repatriation insurance, insurance annulments)"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz Lloco Lloconi (4450m) – Palca (4200m)",
+      "en": "La Paz Lloco Lloconi (4450m) – Palca (4200m)"
+     },
+     "detalle": {
+      "es": "Inicio ~49:90",
+      "en": "We leave La Paz through the mountains by private vehicle, initially taking the route that takes to the Titicaca Lake. We enter into the Royal Mountain Range taking a highway that goes along the edge of the three magnificent lagoons (Kara Khota, Khotia, Hanko Khota) and it crosses a pass at 4990m hig"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Palca – Chiquini – Campamento base of Chearoco (4700m)",
+      "en": "Palca – Chiquini – Base camp of Chearoco (4700m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "The approach march to the base camp of Chearoco follows at the banks of the river Chiquini. Installation of the Camp."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Campamento base – Campamento alto (5200m)",
+      "en": "Base camp – High camp (5200m)"
+     },
+     "detalle": {
+      "es": "5 h de marcha · noche en campamento",
+      "en": "The ascension to the high camp (5 hours) is made on a moraine, before arriving to the glacier of Chearoco – installation of the camp."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Campamento alto – Chearoco (6127m) – Campamento base",
+      "en": "High camp – Chearoco (6127m) – Base camp"
+     },
+     "detalle": {
+      "es": "7 h de marcha · noche en campamento",
+      "en": "The ascension to the Chearoco is completed in 6/7 hours and it has some little technical passages due to the numerous existent cracks. We descend to the base camp to spend the night."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Campamento base – Palca",
+      "en": "Base camp – Palca"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "We descend to the valley of Palca, where we install the camp."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "Palca – Lloco Lloconi – La Paz",
+      "en": "Palca – Lloco Lloconi – La Paz"
+     },
+     "detalle": {
+      "es": "regreso a La Paz",
+      "en": "We leave Palca to Lloco Lloconi where it waits for us our vehicle to return to La Paz."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/chearoco",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "condor-head",
+   "categoria": "Climbing",
+   "precio": 450,
+   "dias": 3,
+   "nivel": 5,
+   "altitud": 5648,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Cabeza de Cóndor 5,648 m",
+    "en": "Condor’s Head 5648 m"
+   },
+   "resumen": {
+    "es": "La cumbre técnica del Condoriri: la cabeza del cóndor con sus alas de hielo.",
+    "en": "The Condor’s head is part of the Condoriri mass."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte",
+     "Guía de alta montaña",
+     "porteadores and pack animals",
+     "Cocinero de expedición",
+     "Carpas para dormir",
+     "Carpa comedor y carpa cocina",
+     "Utensilios de cocina"
+    ],
+    "en": [
+     "Transportation",
+     "High Mountain Guide",
+     "Porters and pack animals.",
+     "Cook",
+     "Tents to sleep",
+     "Dining tent and kitchen tent",
+     "Kitchenware",
+     "Meals (3 meals per day- breakfast, lunch, dinner-), snacks and provisions for the mountain"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bebidas alcohólicas",
+     "Propinas (porteadores, cocinero, choferes)",
+     "Gastos personales",
+     "Insurances (liability insurance, aid and repatriation",
+     "insurance, insurance annulments)",
+     "Technical Information"
+    ],
+    "en": [
+     "Alcoholic drinks",
+     "Tips (porters, cook, drivers, hotel)",
+     "Personal expenses (physician, hospital, research expenditures, taxicab, etc.)",
+     "Insurances (liability insurance, aid and repatriation",
+     "insurance, insurance annulments)",
+     "Technical Information",
+     "Region: Royal Mountain range – Condoriri’s massif"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Huatapampa (4300m) – Chiar Khota (4650m)",
+      "en": "La Paz – Huatapampa (4300m) – Chiar Khota (4650m)"
+     },
+     "detalle": {
+      "es": "Inicio ~46:50 · 3 h de marcha · noche en campamento",
+      "en": "Departure from La Paz by private vehicle to arrive in 3 hours to Huatapampa. From there the ascension to the base camp installed on the banks of the lagoon Chiar Khota at 4650m takes one hour."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Condor’s Head (5648m) – Chiar Khota (4650m)",
+      "en": "Condor’s Head (5648m) – Chiar Khota (4650m)"
+     },
+     "detalle": {
+      "es": "7 h de marcha · noche en campamento",
+      "en": "The ascension to the Condor’s Head is completed in 7 hours going up from the base camp. During the last 200m a very exposed edge is crossed to both sides. It will be necessary 3 hours to descent to the base camp."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Chiar Khota – La Paz",
+      "en": "Chiar Khota – La Paz"
+     },
+     "detalle": {
+      "es": "regreso a La Paz · día de cumbre",
+      "en": "We descend to Huatapampa where it waits for us our vehicle to return to La Paz. The possibility to add other summits in this mass is open."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/condor-head",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "condoriri-huayna-potosi",
+   "categoria": "Climbing",
+   "precio": 220,
+   "dias": 3,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 2,
+   "nombre": {
+    "es": "Condoriri + Huayna Potosí",
+    "en": "Condoriri – Huayna Potosí"
+   },
+   "resumen": {
+    "es": "Tres días que combinan el campamento del Condoriri con la cumbre del Huayna Potosí.",
+    "en": "Condoríri has recently become one of the places preferred by our visitors, located in the Eastern Andes of Bolivia, Cordillera Real is a group of mountains that are the passion of the climbers where w"
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:45 AM · salida 8:00 AM",
+    "en": "Please arrive by 7:45 AM for a prompt departure at 8:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte privado to and from the hike",
+     "Pick up from your hotel / hostel in downtown La Paz",
+     "Experienced local guía ((español))",
+     "Takeaway"
+    ],
+    "en": [
+     "Private transportation to and from the hike",
+     "Pick up from your hotel / hostel in downtown La Paz",
+     "Experienced local guide (Spanish speaking)",
+     "Takeaway"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Good Trekking Shoes – recommended",
+     "Waterproof poncho – recommended",
+     "Trekking batters (you can rent for 50 Bs the morning of the tour – please ask one when booking)",
+     "desayuno",
+     "Lentes de sol y protector solar",
+     "Hat – recommended"
+    ],
+    "en": [
+     "Good Trekking Shoes – recommended",
+     "Waterproof poncho – recommended",
+     "Trekking batters (you can rent for 50 Bs the morning of the tour – please ask one when booking)",
+     "Breakfast",
+     "Sunglasses and sun cream",
+     "Hat – recommended",
+     "Snacks and extra drinks – recommended"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Rinconada – Laguna Chiar Khota (4670m)",
+      "en": "La Paz – Rinconada – Laguna Chiar Khota (4670m)"
+     },
+     "detalle": {
+      "es": "Inicio ~8:00",
+      "en": "Departure of La Paz in private mobility at 08:00 towards the corner, starting point of our trek. We will start our trekking to the first lagoon to continue slightly through a beautiful valley until we reach Laguna Chiar Khota (another 3 hrs of trekking). We will make our tour recreated to the front "
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Laguna Chiar Khota – Santa Fe – Maria Lloco (4800m)",
+      "en": "Laguna Chiar Khota – Santa Fe – Maria Lloco (4800m)"
+     },
+     "detalle": {
+      "es": "noche en campamento · día de cumbre",
+      "en": "We will leave the surroundings of the Condoriri crossing in our way several lagoons, formed by the thawing of the summits of the surroundings. We will appreciate an extensive lagoon on our descent until we reach the abandoned mine of Santa Fe, to continue our trek to our camp at the foot of the peak"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Maria Lloco – Refuge Huayna Potosi (4700m) – La Paz",
+      "en": "Maria Lloco – Refuge Huayna Potosi (4700m) – La Paz"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In the morning we will start our tour of the Glacial Lagoon of Huayna Potosí, we will start by an old and dry channel located on the mountainside, which will serve as a viewpoint (2h30 round trip). Then we will continue our route towards Milluni (5000m), then we will border the Huayna Potosí massif "
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/condoriri-huayna-potosi",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "condoriri-pico-austria",
+   "categoria": "Climbing",
+   "precio": 80,
+   "dias": 1,
+   "nivel": 3,
+   "altitud": 5350,
+   "minPersonas": 2,
+   "nombre": {
+    "es": "Pico Austria — 1 Día",
+    "en": "Condoriri Trek – Pico Austria (One Day)"
+   },
+   "resumen": {
+    "es": "Cumbre de un día a 5,350 m frente a la Cabeza de Cóndor. Sin glaciar, puro trekking de altura.",
+    "en": "The Condoriri Trek – Pico Austria is Stunning scenery with amazing snowcapped peaks, beautiful Andean lakes, good altitude training before climbing or simply an easy way to go on a fantastic short tre"
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte privado to and from the trek",
+     "Recojo de tu hotel en el centro de La Paz",
+     "Experienced local guía ((español))",
+     "Packed almuerzo"
+    ],
+    "en": [
+     "Private transportation to and from the trek",
+     "Pickup from your hotel / hostel in central La Paz",
+     "Experienced local guide (Spanish-speaking)",
+     "Packed lunch"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Good trekking shoes – recommended",
+     "Waterproof poncho – recommended",
+     "Botella de agua",
+     "desayuno",
+     "Lentes de sol y protector solar",
+     "Hat – recommended"
+    ],
+    "en": [
+     "Good trekking shoes – recommended",
+     "Waterproof poncho – recommended",
+     "Water bottle",
+     "Breakfast",
+     "Sunglasses and sun cream",
+     "Hat – recommended",
+     "Extra snacks and beverages – recommended"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Day Trek -  Pico Austria and Condoriri",
+      "en": "Day Trek -  Pico Austria and Condoriri"
+     },
+     "detalle": {
+      "es": "Inicio ~7:00",
+      "en": "At around 7.00 am you will be picked up from your accommodation. The 2-hour-drive passes through El Alto and onto the Altiplano where you start to see the Andean landscape and mountain ranges. We arrive at a place called La Rinconada (4400 mts) and we prepare for the trek."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/condoriri-pico-austria",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "cuturuncu",
+   "categoria": "Climbing",
+   "precio": 580,
+   "dias": 7,
+   "nivel": 4,
+   "altitud": 6008,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Uturuncu 6,008 m",
+    "en": "Uturuncu 6008m"
+   },
+   "resumen": {
+    "es": "Un seismil remoto en Lípez, entre lagunas de colores y desierto de altura.",
+    "en": "Uturuncu (6008m) in Quechua language means “puma”."
+   },
+   "duracion": {
+    "es": "7 días",
+    "en": "7 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado ida y vuelta a la montaña",
+     "Guía de montaña certificado (español)",
+     "Equipo de campamento: carpa, colchoneta y cocina",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Comidas y bebidas en el campamento",
+     "Animales de carga y porteadores donde corresponde"
+    ],
+    "en": [
+     "Private transportation to and from the climb",
+     "Qualified Mountain Guide , Spanish speaking",
+     "Camping equipment – tent, mattress, cooking equipment",
+     "Equipment – Climbing Boots, Crampons, Ice Axe, Mountain jacket and Trousers, harness, ropes, gloves etc",
+     "Meals including drinks at camp meals",
+     "Pack animals add porters where indicated"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir (required to at least -10) – you can rent a bolsa de dormir -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Mochila de 50–60 litros para equipo personal",
+     "Agua (botella de 2 litros — hay recargas)",
+     "Chocolate o snacks de alta energía"
+    ],
+    "en": [
+     "Sleeping Bag (required to at least -10) – you can rent a sleeping bag -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Backpack 50 to 60 liters for carrying personal equipment",
+     "Water (2 liters bottle required – refills available)",
+     "Chocolate or high calorie sweets /snacks",
+     "arm gloves for wearing inside Mountain Gloves, Warm Hat"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Uyuni (3670m)",
+      "en": "La Paz – Uyuni (3670m)"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo",
+      "en": "Departure from La Paz toward Uyuni crossing the high plateau until the southern regions to arrive to Uyuni going by the mining city of Oruro. The trip is taken by train or by bus, this depends on the day of departure. Arrival to Uyuni at night. Installation in a simple hotel. Breakfast, lunch and di"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Beginning of the 4×4 Riding: Uyuni – Uyuni Salt Flat – Incahuasi Isla – San Juan (3900m)",
+      "en": "Beginning of the 4×4 Riding: Uyuni – Uyuni Salt Flat – Incahuasi Island – San Juan (3900m)"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00",
+      "en": "We leave by 4WD to cross the Uyuni Salt Flat – visit to the small “salt factory”. We take a walk in the Incahuasi island full of giant cactus, located at the middle of the Uyuni Salt Flat. Arrival to Jirira small town on the sides of the Salt Flat. We spend the night in lodging."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "San Juan – Silala Desert (4700m). Lagoons (Honda, Hedionda, Cañapa) – Stone Tree. Red Laguna (4272m)",
+      "en": "San Juan – Silala Desert (4700m). Lagoons (Honda, Hedionda, Cañapa) – Stone Tree. Red Lagoon (4272m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "During the whole day we pass near numerous lagoons inhabited by pink flamingos and other birds. The Silala desert is famous not only for its lagoons but also for the Stone Tree and the 7 Colors Mountain – Arrival to the Red Lagoon lodging just on time to admire the sunset."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Red Laguna – Géiseres of the Morning’s Sun – Green Laguna – Quetena (4200m)",
+      "en": "Red Lagoon – Geysers of the Morning’s Sun – Green lagoon – Quetena (4200m)"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00",
+      "en": "Setting out from the Red Lagoon, we go toward the place called Geysers of the Morning’s Sun, to immediately flank the famous Dali’s stones Valley and the Green Lagoon to the foot of the volcano Licancabur. We continue our voyage by 4WD until Quetena, town located at two hours from the volcano Uturun"
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Ascent to the Uturuncu (6008m) – Quetena – Villa Mar",
+      "en": "Ascent to the Uturuncu (6008m) – Quetena – Villa Mar"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00 · 2 h de marcha · hasta 5700 m · día de cumbre",
+      "en": "We leave by 4WD following a mining route until a pass at 5700 meters. from there we ascend toward the summit of the Uturuncu in approximately 2 hours. We return to Quetena. Departure toward Villa Mar."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "Villa Mar – San Cristobal – Uyuni",
+      "en": "Villa Mar – San Cristobal – Uyuni"
+     },
+     "detalle": {
+      "es": "",
+      "en": "Before retaking the route we visit the rupestrian paintings and the Valley of the Death, archaeological place made up of presumably funeral monuments belonging to the pre-incan civilization Mallku."
+     }
+    },
+    {
+     "dia": "7",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz",
+      "en": "Return to La Paz"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo y cena · regreso a La Paz",
+      "en": "The return to La Paz is completed according to the given possibilities, by bus or train. Breakfast, lunch and dinner on your account. Arrival to La Paz in the morning."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/cuturuncu",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "huayna-potosi",
+   "categoria": "Climbing",
+   "precio": 250,
+   "dias": 3,
+   "nivel": 4,
+   "altitud": 6088,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Huayna Potosí 6,088 m",
+    "en": "Huayna Potosi 6088m"
+   },
+   "resumen": {
+    "es": "El seismil más accesible del mundo: escuela de hielo, campamento alto y cumbre al amanecer sobre La Paz.",
+    "en": "This peak is impressive and justifiably popular."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Guía de montaña certificado (español)",
+     "Comidas y alojamiento en refugios (campo bajo y alto)"
+    ],
+    "en": [
+     "Private Transport",
+     "Equipment – climbing boots, crampons, ice axe, mountain jacket and trousers, harness, rope etc.",
+     "Qualified mountain guide, Spanish-speaking",
+     "Meals and accommodation in refuges – both low camp and high camp in refuges."
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Head torch (one can be provided if you supply batteries though)",
+     "Thermal under trousers (optional), fleece jacket and thermal upper body wear",
+     "bolsa de dormir (quality mountain sleeping bags can be rented from us – a basic one can be provided free upon request, whereas a -18c mountain bolsa de dormir can be rented from us for 10$ plus deposit for value of bag)",
+     "Warm gloves for wearing inside mountain gloves, warm hat",
+     "agua (2 to 4 liters – refills available in refuges), chocolate or high calorie sweets /snacks",
+     "Seguro de viaje (recomendado)"
+    ],
+    "en": [
+     "Head torch (one can be provided if you supply batteries though)",
+     "Thermal under trousers (optional), fleece jacket and thermal upper body wear",
+     "Sleeping bag (quality mountain sleeping bags can be rented from us – a basic one can be provided free upon request, whereas a -18c mountain sleeping bag can be rented from us for 10$ plus deposit for value of bag)",
+     "Warm gloves for wearing inside mountain gloves, warm hat",
+     "Water (2 to 4 liters – refills available in refuges), chocolate or high calorie sweets /snacks",
+     "Travel insurance – recommended",
+     "Sunglasses, sun cream and lip balm – essential"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Escuela de hielo y aclimatación",
+      "en": "Climbing school and acclimatization"
+     },
+     "detalle": {
+      "es": "Inicio ~9:00 · 2 h de marcha · incluye almuerzo",
+      "en": "Set off from La Paz around 9.00 am you will head off towards the mountain range but first with a stop off at the equipment store to try on boots, jackets and trousers etc. that you will need on the climb. Arrive after 2 hours or so driving to the refuge and have some lunch before heading off for som"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Campamento alto",
+      "en": "The High Camp"
+     },
+     "detalle": {
+      "es": "Inicio ~52:00 · 2–3 h de marcha · hasta 5200 m",
+      "en": "A simple day that involves a short trek of 2 or 3 hours up to the high camp at 5200 meters. You eat around 5 or 6 pm here and then sleep early before the early start for the climb."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "La cumbre",
+      "en": "The Ascent"
+     },
+     "detalle": {
+      "es": "Inicio ~1:00",
+      "en": "Wake up around 1am and start the climb. It is cold, dark and slow progress but you will experience some great moments along the way including seeing the night lights of El Alto and La Paz from above, climbing a 30 meter ice wall, jumping over a crevasse or two. The last 200 meters involve forcing yo"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/huayna-potosi",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "illampu",
+   "categoria": "Climbing",
+   "precio": 900,
+   "dias": 6,
+   "nivel": 5,
+   "altitud": 6328,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Illampu 6,328 m",
+    "en": "Illampu 6.328m"
+   },
+   "resumen": {
+    "es": "La cumbre más técnica de la zona de Sorata, para andinistas con experiencia.",
+    "en": "The Nevado Illampu, also known as Nevado de Sorata, because of its proximity to this town, is a mountain of the Andes, which together with the Ancohuma form a single massif."
+   },
+   "duracion": {
+    "es": "6 días",
+    "en": "6 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:15 AM · salida 7:30 AM",
+    "en": "Please arrive by 7:15 AM for a prompt departure at 7:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Mulas y arriero",
+     "Guía de alta montaña",
+     "Equipo de montaña",
+     "Camping carpa equipo and mat",
+     "almuerzo, cena and desayuno",
+     "Carpa comedor"
+    ],
+    "en": [
+     "Private Transport",
+     "Mulas and his muleteer",
+     "High Mountain Guide",
+     "Mountain equipment",
+     "Camping tent equipment and mat",
+     "Lunch, dinner and breakfast",
+     "Dining tent",
+     "Kitchen equipment"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Sunscreem",
+     "Headlamp",
+     "Lentes de sol",
+     "Ropa abrigada",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Sleeping bag",
+     "Sunscreem",
+     "Headlamp",
+     "Sunglasses",
+     "Warm clothing",
+     "National Park",
+     "Backpack 60 liters"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – SORATA – LACHATHIYA",
+      "en": "LA PAZ – SORATA – LACHATHIYA"
+     },
+     "detalle": {
+      "es": "Inicio ~7:30",
+      "en": "At 07:30 am we leave La Paz, we pass the beautiful landscape of the Cordillera Real, passing near Lake Titicaca, then pass through the town of Achacachi, Warisata from where you can see the imposing snowy Illampu and Ancohuma, To the step from where the beautiful population of Sorata 2.700m can be s"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "LACHATHIYA – AGUAS CALIENTES",
+      "en": "LACHATHIYA – AGUAS CALIENTES"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "Hike for four and a half hours to reach the camp of Aguas Calientes 4,600 m."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "AGUAS CALIENTES – GLACIAR",
+      "en": "AGUAS CALIENTES – GLACIAR"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00 · noche en campamento",
+      "en": "After five hours of walking through rocky parts and moraines of immense glacier we arrived at high camp at 5,600 m."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Cumbre – HOT WATERS",
+      "en": "SUMMIT – HOT WATERS"
+     },
+     "detalle": {
+      "es": "Inicio ~1:00 · día de cumbre",
+      "en": "This morning in the morning at 01:00 a.m. we start with climbing for six or seven hours by the ice wall, which is technically 60 to 75 degrees of inclination, and then we reach the edge of the mountain and then reach the summit ,"
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "AGUAS CALIENTES – SORATA",
+      "en": "AGUAS CALIENTES – SORATA"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00 · noche en campamento",
+      "en": "After five hours of walking through rocky parts and moraines of immense glacier we arrived at high camp at 5,600 m."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "SORATA – LA PAZ",
+      "en": "SORATA – LA PAZ"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00 · noche en campamento",
+      "en": "After five hours of walking through rocky parts and moraines of immense glacier we arrived at high camp at 5,600 m."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/illampu",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "illimani",
+   "categoria": "Climbing",
+   "precio": 560,
+   "dias": 3,
+   "nivel": 5,
+   "altitud": 6438,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Illimani 6,438 m",
+    "en": "Illimani 6.438m"
+   },
+   "resumen": {
+    "es": "El guardián de La Paz. Expedición exigente por la arista clásica hasta los 6,438 m.",
+    "en": "Its strategic position with respect to La Paz has permitted the city to demonstrate to the world that it is a city with exceptional characteristics; thus, Illimani is the “Symbol of La Paz”."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado ida y vuelta a la montaña",
+     "Guía de montaña certificado (español)",
+     "Equipo de campamento: carpa, colchoneta y cocina",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Comidas y bebidas en el campamento",
+     "Animales de carga y porteadores donde corresponde"
+    ],
+    "en": [
+     "Private transportation to and from the climb",
+     "Qualified Mountain Guide , Spanish speaking",
+     "Camping equipment – tent, mattress, cooking equipment",
+     "Equipment – Climbing Boots, Crampons, Ice Axe, Mountain jacket and Trousers, harness, ropes, gloves etc",
+     "Meals including drinks at camp meals",
+     "Pack animals add porters where indicated"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir (required to at least -10) – you can rent a bolsa de dormir -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Mochila de 50–60 litros para equipo personal",
+     "Agua (botella de 2 litros — hay recargas)",
+     "Chocolate o snacks de alta energía"
+    ],
+    "en": [
+     "Sleeping Bag (required to at least -10) – you can rent a sleeping bag -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Backpack 50 to 60 liters for carrying personal equipment",
+     "Water (2 liters bottle required – refills available)",
+     "Chocolate or high calorie sweets /snacks",
+     "arm gloves for wearing inside Mountain Gloves, Warm Hat"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz to Pinaya",
+      "en": "La Paz to Pinaya"
+     },
+     "detalle": {
+      "es": "Inicio ~3:00 · 3–4 h de marcha · noche en campamento",
+      "en": "We leave La Paz in the morning to start out journey to Pinaya which will take around 3 to 4 hours. From here we will load up the pack mules and walk to Puente Roto. This wil take a further 2 to 3 hours and here we will set up camp for the night and have a wonderful view of La Paz and El Alto at nigh"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Nido de Cóndores",
+      "en": "Nido de Cóndores"
+     },
+     "detalle": {
+      "es": "Inicio ~6:00 · 6–8 h de marcha · incluye desayuno · noche en campamento",
+      "en": "After breakfast we will leave Puente Roto and the trek up to the high camp of Nido de Cóndores (Condors Nest). The terraine will be scree and rock. This will take around 6 to 8 hours and when we arrive we will set up camp for the night. For this section we will have porters to help carry the equipme"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Ascent to the Cumbre",
+      "en": "Ascent to the summit"
+     },
+     "detalle": {
+      "es": "Inicio ~1:00 · día de cumbre",
+      "en": "We awake early around 1/2am to start our ascent to the summit. It will be very cold at this time and we will try to warm ourselves with coca tea before putting on the crampons and roping up. The ascent is heavily crevassed, a mixture of ice and snowy ridges and has a number of 50 degree sections, so"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz",
+      "en": "Return to La Paz"
+     },
+     "detalle": {
+      "es": "",
+      "en": "On this final day we have a short walk back down to Pinaya to meet up with our vehicle for the return drive to La Paz, arriving in the city around midday."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/illimani",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "laguna-glaciar-sorata",
+   "categoria": "Climbing",
+   "precio": 350,
+   "dias": 1,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Laguna Glaciar — Sorata",
+    "en": "Laguna Glaciar – Sorata"
+   },
+   "resumen": {
+    "es": "Caminata de altura a la laguna glaciar del Illampu, sobre los 5,000 m.",
+    "en": "The massive formed by llampu 6,368m (20,887ft) and Janko Uma 6,427m (21,080ft) is the biggest in Cordillera Real and with no doubt the most majestic of the Bolivian Andes."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "comidas mentioned in the itinerary",
+     "Full land transporte during the trip",
+     "Common camping equipo: 3 season carpa, dinning and kitchen carpa & tableware",
+     "Bilingual guía during the trip",
+     "Luggage transporte with porteadores and/or animals (15 kg/33 lb per person max weight)",
+     "Cook when camping",
+     "National parque entradas"
+    ],
+    "en": [
+     "Meals mentioned in the itinerary.",
+     "Full land transportation during the trip.",
+     "Common camping equipment: 3 season tents, dinning and kitchen tents & tableware.",
+     "Bilingual guide during the trip.",
+     "Luggage transportation with porters and/or animals (15 kg/33 lb per person max weight).",
+     "Cook when camping.",
+     "National Park entrance fees."
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Transfers IN/OUT to airports",
+     "International & local flight tickets & fees",
+     "comidas & alojamiento while in La Paz",
+     "Personal camping equipo: bolsa de dormir, mattress, headlamps, and clothing",
+     "Insurance of any kind",
+     "Any expense due to a rescue operation (rescuers fee, transporte, or medical cost)"
+    ],
+    "en": [
+     "Transfers IN/OUT to airports.",
+     "International & local flight tickets & fees.",
+     "Meals & accommodation while in La Paz.",
+     "Personal camping equipment: sleeping bag, mattress, headlamps, and clothing.",
+     "Insurance of any kind.",
+     "Any expense due to a rescue operation (rescuers fee, transportation, or medical cost).",
+     "1 Day"
+    ]
+   },
+   "itinerario": [],
+   "imagen": {
+    "base": "public/imagenes/tours/laguna-glaciar-sorata",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "licancabur",
+   "categoria": "Climbing",
+   "precio": 780,
+   "dias": 7,
+   "nivel": 4,
+   "altitud": 5918,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Licancabur 5,918 m",
+    "en": "Licancabur 5918m"
+   },
+   "resumen": {
+    "es": "Volcán perfecto sobre la Laguna Verde, combinado con el circuito de Uyuni.",
+    "en": "The Licancabur (5918m), that in Kunsa language means “The People’s Mountain”, is the volcano of the Lípez Mountain Range that dominates the famous Green Lagoon."
+   },
+   "duracion": {
+    "es": "7 días",
+    "en": "7 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado ida y vuelta a la montaña",
+     "Guía de montaña certificado (español)",
+     "Equipo de campamento: carpa, colchoneta y cocina",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Comidas y bebidas en el campamento",
+     "Animales de carga y porteadores donde corresponde"
+    ],
+    "en": [
+     "Private transportation to and from the climb",
+     "Qualified Mountain Guide , Spanish speaking",
+     "Camping equipment – tent, mattress, cooking equipment",
+     "Equipment – Climbing Boots, Crampons, Ice Axe, Mountain jacket and Trousers, harness, ropes, gloves etc",
+     "Meals including drinks at camp meals",
+     "Pack animals add porters where indicated"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir (required to at least -10) – you can rent a bolsa de dormir -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Mochila de 50–60 litros para equipo personal",
+     "Agua (botella de 2 litros — hay recargas)",
+     "Chocolate o snacks de alta energía"
+    ],
+    "en": [
+     "Sleeping Bag (required to at least -10) – you can rent a sleeping bag -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Backpack 50 to 60 liters for carrying personal equipment",
+     "Water (2 liters bottle required – refills available)",
+     "Chocolate or high calorie sweets /snacks",
+     "arm gloves for wearing inside Mountain Gloves, Warm Hat"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Uyuni (3670m)",
+      "en": "La Paz – Uyuni (3670m)"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo",
+      "en": "Departure from La Paz toward Uyuni going through the High Plateau (Altiplano) until the southern regions to arrive to Uyuni passing by the mining city of Oruro. The trip is done by bus or train. It depends on the departure day – arrival to Uyuni at night. Transfer to simple hotel. – Breakfast, lunch"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Beginning of the 4×4 Riding: Uyuni – Uyuni Salt Flat – Incahuasi Isla – San Juan (3900m)",
+      "en": "Beginning of the 4×4 Riding: Uyuni – Uyuni Salt Flat – Incahuasi Island – San Juan (3900m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "We leave in the morning to cross the Uyuni Salt Flat – visit to the small “salt factory” – A walk on the Incahuasi Island located at the middle of the Salt Flat, full of giant cactus. Arrival to San Juan del Rosario there it is possible to visit the Kausay Wasi chulpas, prehispanic tombs that still "
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "San Juan – Silala Desert (4700m) – Honda, Hedionda, Cañapa Lagoons – Stone Tree – Red Laguna (4272m)",
+      "en": "San Juan – Silala Desert (4700m) – Honda, Hedionda, Cañapa Lagoons – Stone Tree – Red Lagoon (4272m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "During the whole day we pass near numerous lagoons inhabited by pink flamingos and other birds. The Silala desert is famous not only for its lagoons but also for the Stone Tree and the 7 Colors Mountain – Arrival to the Red Lagoon lodging just on time to admire the sunset."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Red Laguna – Géiseres of the Morning’s Sun – Dali’s stones Valle – Green Laguna – Llegada a the Green Laguna lodging",
+      "en": "Red Lagoon – Geysers of the Morning’s Sun – Dali’s stones Valley – Green Lagoon – Arrival to the Green Lagoon lodging"
+     },
+     "detalle": {
+      "es": "",
+      "en": "Setting out from the Red Lagoon, we go toward the place called Geysers of the Morning’s Sun, to immediately flank the famous Dali’s stones Valley before arriving to the housing of the Green Lagoon."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Licancabur ascent (5918m) – Quetena (4200m)",
+      "en": "Licancabur ascent (5918m) – Quetena (4200m)"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00 · 6 h de marcha · día de cumbre",
+      "en": "We leave by 4WD to the Inca’s Step at 4800m and from there we ascend on foot over a stony place in 5/6 hours to reach the summit. The descent is completed in 2/3 hours. We take a bath in thermal waters at the base of the Licancabur and immediately we go towards Quetena (2 hours) where we spend the n"
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "Quetena – Malku Cuevas – San Cristóbal – Uyuni",
+      "en": "Quetena – Malku Cave – San Cristóbal – Uyuni"
+     },
+     "detalle": {
+      "es": "",
+      "en": "We leave in the morning to arrive at the town called Mallku Cave (Villa Mar) and to visit the rupestrian paintings and the Valley of the Death, archeological place made up of presumably funeral monuments belonging to the pre-incan civilization called Mallku. Arrival to Uyuni visit to the cemetery of"
+     }
+    },
+    {
+     "dia": "7",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz",
+      "en": "Return to La Paz"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo y cena · regreso a La Paz",
+      "en": "The return to La Paz is completed according to the given possibilities, by bus or train. Breakfast, lunch and dinner on your account. Arrival to La Paz in the morning."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/licancabur",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "mururata",
+   "categoria": "Climbing",
+   "precio": 750,
+   "dias": 3,
+   "nivel": 3,
+   "altitud": 5869,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Mururata 5,869 m",
+    "en": "MURURATA 5869m"
+   },
+   "resumen": {
+    "es": "La montaña “decapitada” de la leyenda aymara, vecina silenciosa del Illimani.",
+    "en": "The Mururata, which holds an altitude of 5,869 meters above sea level, is part of the Cordillera Real and the view from its western side, is flat and elongated."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte privado",
+     "Mountain guía",
+     "Mulas y arriero",
+     "almuerzo, cena and desayuno",
+     "Carp carpa equipo and mat",
+     "Equipo de montaña",
+     "Carpa comedor"
+    ],
+    "en": [
+     "Private transport.",
+     "Mountain guide.",
+     "Mulas and his muleteer.",
+     "Lunch, dinner and breakfast.",
+     "Carp tent equipment and mat.",
+     "Mountain equipment.",
+     "Dining tent.",
+     "Kitchen equipment."
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Salida from La Paz",
+      "en": "Departure from La Paz"
+     },
+     "detalle": {
+      "es": "Inicio ~4:60 · noche en campamento",
+      "en": "Departure from La Paz to Mina San Francisco (2.5 hrs.), on our way we take a deviation to a non transited road from here we walk for 2 hrs. until we reach the base of the glacier at 4.600 m . where we camp."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Begging the ascend",
+      "en": "Begging the ascend"
+     },
+     "detalle": {
+      "es": "noche en campamento · día de cumbre",
+      "en": "Begging the ascend to the summit (6 hrs.). Then descend to the Base Camp."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a la Paz",
+      "en": "Return to la Paz"
+     },
+     "detalle": {
+      "es": "",
+      "en": ""
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/mururata",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "parinacota",
+   "categoria": "Climbing",
+   "precio": 580,
+   "dias": 3,
+   "nivel": 5,
+   "altitud": 6333,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Parinacota 6,333 m",
+    "en": "Parinacota 6333m"
+   },
+   "resumen": {
+    "es": "Volcán gemelo del Pomerape: cráter perfecto y vista infinita del altiplano.",
+    "en": "The Payachatas (twins) are placed face to face."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": {
+    "es": "Abr–Oct",
+    "en": "Apr–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte",
+     "Lodging",
+     "Guía de alta montaña",
+     "porteadores and pack animals",
+     "Cocinero de expedición",
+     "Carpas para dormir",
+     "Carpa comedor y carpa cocina"
+    ],
+    "en": [
+     "Transportation",
+     "Lodging",
+     "High Mountain Guide",
+     "Porters and pack animals.",
+     "Cook",
+     "Tents to sleep",
+     "Dining tent and kitchen tent",
+     "Kitchenware"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Already mentioned comidas (on your own account.)",
+     "Bebidas alcohólicas",
+     "Propinas (porteadores, cocinero, choferes)",
+     "Gastos personales",
+     "Seguros de viaje y repatriación",
+     "Technical Information"
+    ],
+    "en": [
+     "Already mentioned meals (on your own account.)",
+     "Alcoholic drinks",
+     "Tips (porters, cook, drivers, hotel)",
+     "Personal expenses (physician, hospital, research expenditures, taxicab, etc.)",
+     "Insurances (liability insurance, aid and repatriation insurance, insurance annulments)",
+     "Technical Information",
+     "Region: Western Mountain Range"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – National Park Sajama – Campamento base (5100m)",
+      "en": "La Paz – National Park Sajama – Base camp (5100m)"
+     },
+     "detalle": {
+      "es": "Inicio ~48:00 · 2 h de marcha · noche en campamento",
+      "en": "Departure from La Paz by private vehicle on a good highway to arrive in 5 and half hours to the base of the Parinacota and of the Pomerape at 4800m in the National Park Sajama. From there, they will be necessary around 2 hours on foot to reach the base camp located between the two Payachatas at 5100"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Campamento base – Parinacota (6330m) – Sajama town 4270m",
+      "en": "Base camp – Parinacota (6330m) – Sajama town 4270m"
+     },
+     "detalle": {
+      "es": "8 h de marcha · noche en campamento · día de cumbre",
+      "en": "We leave the base camp to complete the ascension of the Parinacota directly. The round trip from the base camp to the summit and back requires 7/8 hours."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Town of Sajama – La Paz",
+      "en": "Town of Sajama – La Paz"
+     },
+     "detalle": {
+      "es": "regreso a La Paz",
+      "en": "Before going back to La Paz we take some baths in the thermal waters."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/parinacota",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "piramide-white",
+   "categoria": "Climbing",
+   "precio": 350,
+   "dias": 2,
+   "nivel": 3,
+   "altitud": 5230,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Pirámide Blanca 5,230 m",
+    "en": "Piramide White 5.230m"
+   },
+   "resumen": {
+    "es": "Ascensión corta y clásica de dos días en el Condoriri, perfecta primera cumbre.",
+    "en": "The White Pyramid owes its name to the similarity with a pyramid, it is one of the several mountains that are part of the group Condoríri, currently and due to global warming has more rock than snow."
+   },
+   "duracion": {
+    "es": "2 días",
+    "en": "2 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte privado",
+     "Guía de alta montaña",
+     "Mulas y arriero",
+     "almuerzo, cena and desayuno",
+     "Camping carpa equipo and mat",
+     "Equipo de montaña",
+     "Carpa comedor"
+    ],
+    "en": [
+     "Private transport",
+     "High Mountain Guide",
+     "Mulas and his muleteer",
+     "Lunch, dinner and breakfast",
+     "Camping tent equipment and mat",
+     "Mountain equipment",
+     "Dining tent"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Lentes de sol",
+     "Headlamp",
+     "Sunscreem",
+     "Ropa abrigada",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Sleeping bag",
+     "Sunglasses",
+     "Headlamp",
+     "Sunscreem",
+     "Warm clothing",
+     "National Park",
+     "Backpack 60 liters"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – CAMPO BASE – CONDORIRI",
+      "en": "LA PAZ – CAMPO BASE – CONDORIRI"
+     },
+     "detalle": {
+      "es": "3 h de marcha · noche en campamento",
+      "en": "Departure from La Paz to hrs. 08:00 a.m. after two and a half hours of travel we arrive at the town of La Rinconada where we leave the vehicle. After some preparations, we begin the 3 hour trek to the base camp of Laguna Ch’iyara Quta – Condoriri 4.700m."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "LA CUMBRE – TUNI – LA PAZ",
+      "en": "LA CUMBRE – TUNI – LA PAZ"
+     },
+     "detalle": {
+      "es": "5–6 h de marcha · incluye desayuno · noche en campamento",
+      "en": "A Hrs. 01:00 a.m. we prepare the mountain equipment and the respective breakfast, we leave towards the Pyramid White 5.230 m. / 17.159 ft. Ascension of 5 to 6 hours. Later we continue with the descent of three hours to the base camp and continue until Rinconada to take the vehicle back to the city o"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/piramide-white",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "sajama",
+   "categoria": "Climbing",
+   "precio": 550,
+   "dias": 4,
+   "nivel": 5,
+   "altitud": 6549,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Sajama 6,549 m",
+    "en": "Sajama 6549m"
+   },
+   "resumen": {
+    "es": "La montaña más alta de Bolivia, entre géiseres y bofedales del parque nacional.",
+    "en": "This is the highest mountain in Bolivia standing at an impressive 6549 meters (21486 feet)."
+   },
+   "duracion": {
+    "es": "4 días",
+    "en": "4 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": {
+    "es": "May–Oct",
+    "en": "May–Oct"
+   },
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado ida y vuelta a la montaña",
+     "Guía de montaña certificado (español)",
+     "Equipo de campamento: carpa, colchoneta y cocina",
+     "Equipo técnico: botas, crampones, piolet, arnés, cuerdas, casaca y pantalón de montaña",
+     "Comidas y bebidas en el campamento",
+     "Animales de carga y porteadores donde corresponde"
+    ],
+    "en": [
+     "Private transportation to and from the climb",
+     "Qualified Mountain Guide , Spanish speaking",
+     "Camping equipment – tent, mattress, cooking equipment",
+     "Equipment – Climbing Boots, Crampons, Ice Axe, Mountain jacket and Trousers, harness, ropes, gloves etc",
+     "Meals including drinks at camp meals",
+     "Pack animals add porters where indicated"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir (required to at least -10) – you can rent a bolsa de dormir -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Mochila de 50–60 litros para equipo personal",
+     "Agua (botella de 2 litros — hay recargas)",
+     "Chocolate o snacks de alta energía"
+    ],
+    "en": [
+     "Sleeping Bag (required to at least -10) – you can rent a sleeping bag -18 from us if required (deposit required)",
+     "Head torch – if you dont have your own we can supply this – you supply batteries",
+     "Thermal under trousers , fleece jacket and thermal upper body wear, fleece hat, perosnal gloves for inside mountain gloves",
+     "Backpack 50 to 60 liters for carrying personal equipment",
+     "Water (2 liters bottle required – refills available)",
+     "Chocolate or high calorie sweets /snacks",
+     "arm gloves for wearing inside Mountain Gloves, Warm Hat"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Go to Sajama Village",
+      "en": "Go to Sajama Village"
+     },
+     "detalle": {
+      "es": "5 h de marcha",
+      "en": "We leave La Paz early in the morning to drive to Sajama village (5 hours approx) where we will sign in to the visitors office and pay the national park fee (30bs – subject to change)."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Caminata a highland plain",
+      "en": "Trek to highland plain"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00 · 4–5 h de marcha · hasta 5500 m",
+      "en": "Today we have a trek of around 4 to 5 hours to get to the high camp at an altitude of 5500 meters (18044 feet). The terrain is rock and moraine and we will camp on a ridge with great views of the highland plain. Obviously at this height it will be cold at night and the openess of Sajama can also mea"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "The Ascent to Cumbre",
+      "en": "The Ascent to summit"
+     },
+     "detalle": {
+      "es": "Inicio ~1:00 · día de cumbre",
+      "en": "We wake up early (around 1am) and start to climb on the snow line so will need our crampons and be roped up. We will be steadily walking up the ridge on snow until we reach the summit."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz",
+      "en": "Return to La Paz"
+     },
+     "detalle": {
+      "es": "incluye desayuno · noche en campamento",
+      "en": "We will pack up camp after breakfast and return down the same trail (with the porters carrying the equipment) until we reach low camp and then we will decend to meet our vehicle once again for the return journey to La Paz."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/sajama",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "acotango",
+    "alpamayo",
+    "ancohuma"
+   ]
+  },
+  {
+   "slug": "apolobamba",
+   "categoria": "Trekking",
+   "precio": 650,
+   "dias": 7,
+   "nivel": 4,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Apolobamba — Ruta de los Kallawayas",
+    "en": "Apolobamba – The Kallawaya’s Trail"
+   },
+   "resumen": {
+    "es": "Siete días por la ruta de los médicos Kallawayas, la cordillera más remota.",
+    "en": "This trekking is called in this way because the Apolobamba Mountain Range – and particularly the village of Curva – is the domain of the Kallawaya, healers, experts of the plants and the natural medicine."
+   },
+   "duracion": {
+    "es": "7 días",
+    "en": "7 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte",
+     "guía",
+     "porteadores and pack animals",
+     "Cocinero de expedición",
+     "Carpas para dormir",
+     "Carpa comedor y carpa cocina",
+     "Utensilios de cocina"
+    ],
+    "en": [
+     "Transportation",
+     "Guide",
+     "Porters and pack animals",
+     "Cook",
+     "Tents to sleep",
+     "Dining tent and kitchen tent",
+     "Kitchenware",
+     "Lodgings in Pelechuco and Curva"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bebidas alcohólicas",
+     "Propinas (porteadores, cocinero, choferes)",
+     "Gastos personales",
+     "Seguros de viaje y repatriación"
+    ],
+    "en": [
+     "Alcoholic drinks",
+     "Tips (porters, cook, drivers, hotel)",
+     "Personal expenses (physician, hospital, research expenditures, taxicab, etc.)",
+     "Insurances (liability insurance, aid and repatriation insurance, insurance annulments)"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Pelechuco (3600 m)",
+      "en": "La Paz – Pelechuco (3600 m)"
+     },
+     "detalle": {
+      "es": "10 h de marcha",
+      "en": "Depart from La Paz for Pelechuco in a private 4WD vehicle. We take the La Paz/Copacabana road and after a while we take the way to the north of the Titicaca Lake which will lead us to the Natural Reserve of Ulla Ulla (8/10 hours over a sometimes bumpy road) – We will spend the night in a little host"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Pelechuco – Keansani (4200 m)",
+      "en": "Pelechuco – Keansani (4200 m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "Beginning of the trek: depart from Pelechuco walking on a trail that partially follows one of the numerous inca paths in the region – the pavement which consists of big flat stones typical of the trails incas is still visible. Trekking through the pass of Keansani (4730 m) and downhill until Keansan"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Keansani – Piedra Grande (4280 m)",
+      "en": "Keansani – Piedra Grande (4280 m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "From Keansani we pass by Palka (4200 m) while following the meanders of the uphill and downhill path to arrive in the afternoon to Piedra Grande – camp set up."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Piedra Grande – Sunchulli (4600 m)",
+      "en": "Piedra Grande – Sunchulli (4600 m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "From Piedra Grande we go up to the Sunchulli pass (5100 m) where the magnificent view of the surroundings rewards all our efforts – from here the trail slopes down to the Sunchulli’s village – installation of the camp."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Sunchulli – Viscachani Incacancha (4200 m)",
+      "en": "Sunchulli – Viscachani Incacancha (4200 m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "This stage departs from Sunchulli and leads us to the pass of Mil Curvas and to come down again until Viscachani, place of our camp."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "Incacancha – Curva (3700 m)",
+      "en": "Incacancha – Curva (3700 m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "This stage leads us to the village of Curva, village dominated by the Akamani mountain- the Kallawayas’ sacred mountain, installation in village’s lodging."
+     }
+    },
+    {
+     "dia": "7",
+     "lugar": false,
+     "titulo": {
+      "es": "Curva - La Paz",
+      "en": "Curva - La Paz"
+     },
+     "detalle": {
+      "es": "8 h de marcha",
+      "en": "After a last visit to the streets of this small village, we go back to The Paz in a private vehicle in 7/8 hours."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/apolobamba",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "choro",
+    "cordillera-real",
+    "cordillera-real-illampu"
+   ]
+  },
+  {
+   "slug": "choro",
+   "categoria": "Trekking",
+   "precio": 135,
+   "dias": 3,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 2,
+   "nombre": {
+    "es": "Choro Trek",
+    "en": "The Choro"
+   },
+   "resumen": {
+    "es": "El trek precolombino más famoso: de la puna a los Yungas por empedrado inca.",
+    "en": "The El Choro trek is the most popular trek with tourists due to its easy accessibility from La Paz, stunning views and varied scenery."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:15 AM · salida 7:30 AM",
+    "en": "Please arrive by 7:15 AM for a prompt departure at 7:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado al inicio del trek",
+     "Transporte de Chairo a Coroico",
+     "Tasas de campamento",
+     "Recojo de tu hotel en el centro de La Paz",
+     "Camping equipo, carpa, mattress",
+     "comidas during trek",
+     "(español) trekking guía (English-speaking for an additional cost, see below – not always available)"
+    ],
+    "en": [
+     "Private transportation to beginning of trek",
+     "Transport from Chairo to Coroico",
+     "Camping fees",
+     "Pickup from your hotel / hostel in central La Paz",
+     "Camping equipment, tent, mattress",
+     "Meals during trek",
+     "Spanish-speaking trekking guide (English-speaking for an additional cost, see below – not always available)"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Poles – can also be rented for 50 Bs",
+     "seguro de viaje – recommended",
+     "Lentes de sol",
+     "protector solar",
+     "Return bus back to La Paz 15-20bs",
+     "entradas Chucura Viallage on route 10bs"
+    ],
+    "en": [
+     "Poles – can also be rented for 50 Bs",
+     "Travel Insurance – recommended",
+     "Sunglasses",
+     "Sun cream",
+     "Return bus back to La Paz 15-20bs",
+     "Entrance fee Chucura Viallage on route 10bs",
+     "Sleeping bag – can be rented for 50 Bs (pay on first morning but let us know in advance)"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz to Challapampa – Montañas y empedrado inca",
+      "en": "La Paz to Challapampa – Mountains and Inca Paving"
+     },
+     "detalle": {
+      "es": "Inicio ~8:30 · 1 h de marcha",
+      "en": "You will be picked up from the hotel at around 08:30 am. in private transport for the 45 min to 1 hour drive to La Cumbre (4.700 m.a.s.l.) which is the starting point for the trek. Here it can be very cold in the mornings and it is not uncommon to find snow and ice on the ground so you will need war"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Challapampa to San Francisco – Bosque nublado",
+      "en": "Challapampa to San Francisco – Cloud Forest Views"
+     },
+     "detalle": {
+      "es": "Inicio ~6:00",
+      "en": "Today is a harder walking day and involves several up and down sections . As the day goes on the vegetation becomes denser and the climate more tropical. The views are stunning and very typical of the “Yungas” cloud forest area. After around 6.5- hours walk we will arrive to San Francisco where we e"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "San Francisco to Coroico – Semi Tropical Selva Trails",
+      "en": "San Francisco to Coroico – Semi Tropical Jungle Trails"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00 · 5–6 h de marcha",
+      "en": "The last day involves around 5 or 6 hours walking and is mostly very hot so you will need plenty of water and it is advisable to use insect repellent. The trek ends at the village of Chairo and from there we will take a transfer to Coroico where our trek will come to an end."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/choro",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "cordillera-real",
+    "cordillera-real-illampu"
+   ]
+  },
+  {
+   "slug": "cordillera-real",
+   "categoria": "Trekking",
+   "precio": 499,
+   "dias": 6,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Cordillera Real — Kacha a Kotia",
+    "en": "Cordillera real – Laguna Kacha to Kotia"
+   },
+   "resumen": {
+    "es": "Seis días de lagunas y pasos de altura entre Kacha y Kotia, la travesía clásica.",
+    "en": "This hike is designed for people who do not have much time to finish the transcordillera mountain range, we will make a trip through footsteps in the mountains where we will be able to observe beautif"
+   },
+   "duracion": {
+    "es": "6 días",
+    "en": "6 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Trekking guía",
+     "Lunches, dinners and breakfasts",
+     "Mules and Muleteer",
+     "Camping equipo, carpa and sleeping mat",
+     "Kitchen equipo & carpa"
+    ],
+    "en": [
+     "Private Transport",
+     "Trekking Guide",
+     "Lunches, dinners and breakfasts",
+     "Mules and Muleteer",
+     "Camping equipment, tent and sleeping mat",
+     "Kitchen equipment & tent"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Head-torch",
+     "Warm clothes",
+     "National parque entradas",
+     "Backpack, 60 liters",
+     "Backpack, 5 liters"
+    ],
+    "en": [
+     "Sleeping bag",
+     "Head-torch",
+     "Warm clothes",
+     "National Park Entrance Fees",
+     "Backpack, 60 liters",
+     "Backpack, 5 liters",
+     "Snacks, chocolate etc."
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – LAGUNA KACHA",
+      "en": "LA PAZ – LAGUNA KACHA"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In 9 a.m. we leave La Paz, passing through the beautiful landscape of the Cordillera Real, near Lake Titicaca, and then through the locality of Achacachi, Warisata Imposition Where to see Illampu and Ancohuma. Then through the highlands of the Andes,"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "KACHA LAGUNA – RIO CH’AJOLPAYA",
+      "en": "KACHA LAGUNA – RIO CH’AJOLPAYA"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In the morning, we prepare the equipment and start the trek of the day with a two hour climb to the Calzada pass, 4,900 m above sea level, very close to the mountains of Calzada and Kasiri. Then descends to the river Ch’ajolpaya, May where we see a great variety of wildlife, Andean birds and forests"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "RIO CH’AJOLPAYA – Negruni",
+      "en": "RIO CH’AJOLPAYA – Negruni"
+     },
+     "detalle": {
+      "es": "3 h de marcha · incluye desayuno · noche en campamento",
+      "en": "After breakfast, we continue the 3 hour hike to the Warawarani pass, 4,900 m above sea level, near the glaciers of these mountains, overlooking Chajowara, then down to the campsite near a lake at altitude 4100 M, where we rest for the third night."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Negruni - Palca",
+      "en": "Negruni - Palca"
+     },
+     "detalle": {
+      "es": "4–5 h de marcha",
+      "en": "An easy day of walking takes us further down the valley and beyond the small community of Palca. From the church, we will go up for an hour to reach the beginning of the next step for the next day. 4 – 5 hours."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Palca – Jancokota",
+      "en": "Palca – Jancokota"
+     },
+     "detalle": {
+      "es": "6–7 h de marcha · noche en campamento · día de cumbre",
+      "en": "We have a climbing step early in the morning to reach the top of the step. When we turn around on the lake we have an incredible view of Nevada Chachumani (6000m). We continue on the other side of the pass to meet the road and camp just before the next step. 6 – 7 hours."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "Jancokota – Kotia – LA PAZ",
+      "en": "Jancokota – Kotia – LA PAZ"
+     },
+     "detalle": {
+      "es": "incluye desayuno · noche en campamento",
+      "en": "After breakfast we drive to Mollo pass, 4,900 m above sea level, and from there we descend to the valley of Janq’u Quta, passing lakes and glaciers, and the mines and so on to the camp at Quta Thiya, altitude 4650 M, where transportation awaits us to return from Kotia to the city of Peace in the aft"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/cordillera-real",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real-illampu"
+   ]
+  },
+  {
+   "slug": "cordillera-real-illampu",
+   "categoria": "Trekking",
+   "precio": 780,
+   "dias": 7,
+   "nivel": 4,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Circuito Illampu — Cordillera Real",
+    "en": "Cordillera Real Illampu Circuit"
+   },
+   "resumen": {
+    "es": "El circuito completo alrededor del macizo Illampu–Ancohuma, siete días de puna y quebradas.",
+    "en": "We passing along the beautiful landscape of the Cordillera Real, close to Lake Titicaca."
+   },
+   "duracion": {
+    "es": "7 días",
+    "en": "7 days"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Trekking guía",
+     "Food 7 lunches, 6 dinners and 6 breakfasts",
+     "Mules and mule driver",
+     "Camping equipo, carpa and sleeping",
+     "Cooking equipo & Dining carpa"
+    ],
+    "en": [
+     "Private Transport",
+     "Trekking Guide",
+     "Food 7 lunches, 6 dinners and 6 breakfasts",
+     "Mules and mule driver",
+     "Camping equipment, tent and sleeping",
+     "Cooking equipment & Dining Tent"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Lentes de sol",
+     "Head-torch",
+     "Sunscreem",
+     "Warm clothes",
+     "National parque entradas"
+    ],
+    "en": [
+     "Sleeping bag",
+     "Sunglasses",
+     "Head-torch",
+     "Sunscreem",
+     "Warm clothes",
+     "National Park Entrance Fees",
+     "Backpack, 60 liters"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – SORATA – LACHATHIYA",
+      "en": "LA PAZ – SORATA – LACHATHIYA"
+     },
+     "detalle": {
+      "es": "Inicio ~7:00",
+      "en": "At 07:00 am we leave La Paz, passing along the beautiful landscape of the Cordillera Real, close to Lake Titicaca. Then through the towns of Achacachi and Warisata, from where the imposing nevadas of Ancohuma and Illampu can be seen. Then we reach the beautiful mountain town of Sorata, altitude 2,70"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "LACHATHIYA – JANQ’U UMA",
+      "en": "LACHATHIYA – JANQ’U UMA"
+     },
+     "detalle": {
+      "es": "",
+      "en": "We leave in the morning and continue climbing up to the Ancohuma pass, altitude 4,749m, from where the scenery of the high valleys of Sorata, a lot of Andean flora and fauna can be seen. Then we descend to 3,900m, camping at Janq’u uma."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "JANQ’U UMA – COCOYO",
+      "en": "JANQ’U UMA – COCOYO"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "A two-hour walk takes us to the Kurahuasi pass, altitude 4,479 m, before we descend to the river, and pass through the village of Cocoyo, continuing to the campsite at altitude 3,850m, a total six hours of trekking."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "COCOYO – CHAJOLPAYA",
+      "en": "COCOYO – CHAJOLPAYA"
+     },
+     "detalle": {
+      "es": "",
+      "en": "With a 2-hour ascent to 4,500m, we reach the Sarani pass. From where we can see the nevadas of Warani Wara (Negruni) and also the river Chajolpaya. From there we can see the nevado Calzada, and a variety of flora and fauna of the area."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "CHAJOLPAYA – LAGUNA CHUJÑA QUTA",
+      "en": "CHAJOLPAYA – LAGUNA CHUJÑA QUTA"
+     },
+     "detalle": {
+      "es": "3 h de marcha · incluye desayuno · noche en campamento",
+      "en": "After breakfast, we continue the 3 hour trek to the Sarani pass, altitude 4,900m, near the glaciers of Kasiri and Calzada. Then then we continue down to the campsite at laguna Chujna Quta, altitude 4,100m and make camp close to the mountains."
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "CHUJÑA QUTA LAGUNA – WARA WARANI",
+      "en": "CHUJÑA QUTA LAGUNA – WARA WARANI"
+     },
+     "detalle": {
+      "es": "Inicio ~6:00 · 6 h de marcha · incluye desayuno y almuerzo · noche en campamento",
+      "en": "After breakfast we start the trek to the beautiful laguna San Francisco, where we have lunch near the hot springs before continuing to the other camp site at Wara Warani, a walk of around 6 hours."
+     }
+    },
+    {
+     "dia": "7",
+     "lugar": false,
+     "titulo": {
+      "es": "WARA WARANI – MILLIPAYA – LA PAZ",
+      "en": "WARA WARANI – MILLIPAYA – LA PAZ"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In this last day of trekking, we prepare all the camping gear and begin to descend towards the village of Millipaya, passing by abandoned mines, and small mining towns that are dedicated to agriculture and livestock. Thus we reach the small village of Milliapaya where transport awaits us for the ret"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/cordillera-real-illampu",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "kotia-condoriri",
+   "categoria": "Trekking",
+   "precio": 550,
+   "dias": 4,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Kotia — Condoriri",
+    "en": "Kotia – Condoriri"
+   },
+   "resumen": {
+    "es": "Cuatro días de travesía por lagunas alpinas hasta el campamento del Condoriri.",
+    "en": "Kotia It is one of the trek that allows us to visualize different lagoons, besides being a walk in which our eyes observed to fullness the cordillera excellent for acclimatization."
+   },
+   "duracion": {
+    "es": "4 días",
+    "en": "4 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Trekking guía",
+     "almuerzo 6 lunches, 5 dinners and 5 breakfasts",
+     "Chef & Kitchen carpa",
+     "Camping carpa equipo and mat",
+     "Kitchen equipo"
+    ],
+    "en": [
+     "Private Transport",
+     "Trekking Guide",
+     "Lunch 6 lunches, 5 dinners and 5 breakfasts",
+     "Chef & Kitchen tent",
+     "Camping tent equipment and mat",
+     "Kitchen equipment"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Ropa abrigada",
+     "Entrada al parque nacional",
+     "snacks chocolates and others",
+     "Mochila de 60 litros",
+     "Mochila chica de ataque"
+    ],
+    "en": [
+     "Sleeping bag",
+     "Warm clothing",
+     "National Park",
+     "Snack chocolates and others",
+     "Backpack 60 liters",
+     "Backpack 5 liters",
+     "Backpack, 60 liters"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – QUTA THIYA",
+      "en": "LA PAZ – QUTA THIYA"
+     },
+     "detalle": {
+      "es": "Inicio ~9:00 · 4 h de marcha",
+      "en": "We leave La Paz at 09:00 am and after 4 hours we arrive at the camping site near Lake Quta Thiya at 4.650 m, beautiful landscape of the area with lots of fauna and vegetation, hiking on the lake and afternoon rest."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "QUTA THIYA – AJWANI",
+      "en": "QUTA THIYA – AJWANI"
+     },
+     "detalle": {
+      "es": "incluye desayuno · noche en campamento",
+      "en": "After breakfast we start with the trekking to the step 4,850m, we go around the Chacapa mountain, where there are abandoned gold mines, descend to the area’s pajonales and then climb to the other campsite in Ajwani 4,670 m in six hours Of trekking."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "AJWANI – JURI QUTA",
+      "en": "AJWANI – JURI QUTA"
+     },
+     "detalle": {
+      "es": "Inicio ~4:69 · 6 h de marcha · noche en campamento",
+      "en": "In 6 hours of Trekking we have the passage 5,100 m landscape of the beautiful highland area, then descend to the passage Juri Quta and thus reach the camp of the Juri Quta lagoon at 4.690 m a very quiet place to see the area sunset."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "JURI QUTA – CH’IYARA QUTA",
+      "en": "JURI QUTA – CH’IYARA QUTA"
+     },
+     "detalle": {
+      "es": "Inicio ~4:00 · noche en campamento",
+      "en": "We climb the Juri Quta Lagoon until we reach the glacier of the snowy Ventanani and continue climbing towards the 5,300 m peak of the trekking where we can see all of Lake Titicaca and the group of mountains of Condoriri we descend To the base camp of the Condoriri, the lagoon Ch’iyara Quta at 4,700"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/kotia-condoriri",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "palca-canyon",
+   "categoria": "Trekking",
+   "precio": 65,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Cañón de Palca",
+    "en": "Palca Canyon"
+   },
+   "resumen": {
+    "es": "Caminata de un día por el cañón de agujas de arcilla, con el Illimani de fondo.",
+    "en": "Take this day trip and explore two natural attractions in southern La Paz, only a few km away from the city."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:50 AM · salida 8:30 AM",
+    "en": "Please arrive by 7:50 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 16:00 PM",
+    "en": "Approximately 16:00 PM."
+   },
+   "incluye": {
+    "es": [
+     "alojamiento pickup and dropoff (only central accommodations)",
+     "transporte",
+     "English-speaking guía"
+    ],
+    "en": [
+     "Accommodation pickup and dropoff (only central accommodations)",
+     "Transport",
+     "English-speaking guide"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Food and beverages",
+     "seguro de viaje",
+     "Lentes de sol y protector solar",
+     "This tour might not be available during rainy season if the Palca canyon is flooded. If you book far in advance for a date between December and March we will confirm it but still reserve the right to cancel it in case of unfavorable weather conditions (which we will only find out closer to the date). A full refund would be issued in that case",
+     "The price for this tour depends on your group size. Please check the booking form below for exact prices. The option you choose must match the number of the travelers in the quantity box at the bottom of the page",
+     "This tour can pick you up only if you are staying in central La Paz or Sopocachi. Pickups are not possible at all if you are staying at AirBnbs or outside of the pickup area (Obrajes, Calacoto, San Miguel, Mallasa, Achumani etc. and in general the whole Zona Sur are not in the pickup area). If you are staying outside of the city centre you will be redirected to a central meeting point"
+    ],
+    "en": [
+     "Food and beverages",
+     "Travel insurance",
+     "Sunglasses and sun cream",
+     "This tour might not be available during rainy season if the Palca canyon is flooded. If you book far in advance for a date between December and March we will confirm it but still reserve the right to cancel it in case of unfavorable weather conditions (which we will only find out closer to the date). A full refund would be issued in that case.",
+     "The price for this tour depends on your group size. Please check the booking form below for exact prices. The option you choose must match the number of the travelers in the quantity box at the bottom of the page.",
+     "This tour can pick you up only if you are staying in central La Paz or Sopocachi. Pickups are not possible at all if you are staying at AirBnbs or outside of the pickup area (Obrajes, Calacoto, San Miguel, Mallasa, Achumani etc. and in general the whole Zona Sur are not in the pickup area). If you are staying outside of the city centre you will be redirected to a central meeting point.",
+     "Food is not included in the price so make sure you have some with you, together with a bottle of water (recommended at least 1.5 liters). Sun can be very strong so do not forget your sun cream and a good hat. This tour should not be seen as a proper long “trek”, but good hiking shoes are highly recommended as it does include some hiking (about 3/4 hours in total)."
+    ]
+   },
+   "itinerario": [],
+   "imagen": {
+    "base": "public/imagenes/tours/palca-canyon",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "takesi",
+   "categoria": "Trekking",
+   "precio": 130,
+   "dias": 3,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 2,
+   "nombre": {
+    "es": "Takesi Trek",
+    "en": "Takesi Trek"
+   },
+   "resumen": {
+    "es": "Camino prehispánico mejor conservado de Bolivia, de la cordillera a la selva.",
+    "en": "The Takesi trek is a popular trek from La Paz with some of the best Inca paving in the Andes."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 6:50 AM · salida 7:00 AM",
+    "en": "Please arrive by 6:50 AM for a prompt departure at 7:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Pickup from your hotel / hostel in central La Paz 7am aprox",
+     "transporte privado to beginning of trek (Ventilla) from La Paz",
+     "Shared transporte from end of Trek back to La Paz",
+     "Tasas de campamento",
+     "Trekking guía – (español)",
+     "comidas during trek",
+     "Camping equipo – carpa, mattress"
+    ],
+    "en": [
+     "Pickup from your hotel / hostel in central La Paz 7am aprox",
+     "Private transportation to beginning of trek (Ventilla) from La Paz",
+     "Shared transportation from end of Trek back to La Paz",
+     "Camping fees",
+     "Trekking Guide – Spanish speaking",
+     "Meals during trek",
+     "Camping Equipment – tent, mattress"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "bolsa de dormir – can be rented for 30Bs for 2 days or 50Bs for 3 days (pay on first morning but let us know in advance)",
+     "Poles – can also be rented for 50 Bs",
+     "seguro de viaje – recommended",
+     "Lentes de sol",
+     "protector solar",
+     "English-Speaking guía Option"
+    ],
+    "en": [
+     "Sleeping bag – can be rented for 30Bs for 2 days or 50Bs for 3 days (pay on first morning but let us know in advance)",
+     "Poles – can also be rented for 50 Bs",
+     "Travel Insurance – recommended",
+     "Sunglasses",
+     "Sun cream",
+     "English-Speaking Guide Option",
+     "If you wish to hire an English-speaking guide there is an additional cost – please see below."
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz to Challapampa – Montañas y empedrado inca",
+      "en": "La Paz to Challapampa – Mountains and Inca Paving"
+     },
+     "detalle": {
+      "es": "Inicio ~7:00",
+      "en": "We pick you up around 7am from your central La Paz hotel or hostel and we drive to the village of Ventilla, passing by wonderful views of Illimani mountain along the way, then we will go up to the place known as San Francisco mine From here we start our trek with a steep uphill walk that takes 1 to "
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Challapampa to San Francisco – Bosque nublado",
+      "en": "Challapampa to San Francisco – Cloud Forest Views"
+     },
+     "detalle": {
+      "es": "incluye desayuno",
+      "en": "Today is a long day so we get up early and have breakfast before setting off on our trek again. We are continuing mostly downhill and as we descend the valleys become more tropical and lush , we pass and cross rivers and have some amazing views in the lower valleys. It will take all day to reach the"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "San Francisco to Coroico – Semi Tropical Selva Trails",
+      "en": "San Francisco to Coroico – Semi Tropical Jungle Trails"
+     },
+     "detalle": {
+      "es": "1 h de marcha",
+      "en": "If you choose to do this trek over three days the route will be the same but with shorter days and we finish at Yanacachi instead of Chollija. Yanacachi is a charming little village with an old church and much nicer than Chollija, although a little further along the road about 1 hour more walking."
+     }
+    },
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "– Ventilla to Takesi",
+      "en": "– Ventilla to Takesi"
+     },
+     "detalle": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "– Takesi to Kakapi",
+      "en": "– Takesi to Kakapi"
+     },
+     "detalle": {
+      "es": "",
+      "en": ""
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "– Kakapi to Yanacachi",
+      "en": "– Kakapi to Yanacachi"
+     },
+     "detalle": {
+      "es": "",
+      "en": "If you wish to do the 3 day route choose the option “3 Day Trek” in the number of days drop down option box in the booking form below this product information page"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/takesi",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "trans-cordillera",
+   "categoria": "Trekking",
+   "precio": 1500,
+   "dias": 13,
+   "nivel": 5,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Trans Cordillera",
+    "en": "Trans Cordillera"
+   },
+   "resumen": {
+    "es": "Trece días cruzando la Cordillera Real completa, de Sorata al Illimani.",
+    "en": "A walk that begins in the town of Sorata, a beautiful place that is known as the “South American Alps”, because of the view very similar to the mountains in Europe."
+   },
+   "duracion": {
+    "es": "13 días",
+    "en": "13 days"
+   },
+   "nivelLabel": {
+    "es": "Extremo",
+    "en": "Extreme"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:45 AM · salida 8:00 AM",
+    "en": "Please arrive by 7:45 AM for a prompt departure at 8:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Professional English speaking guía",
+     "comidas as mentioned, (B – desayuno, L – almuerzo, D – cena)",
+     "Drinks included at camp comidas and restaurant comidas",
+     "All transporte privado",
+     "1 night Hostel in Sorata",
+     "Mules and llamas",
+     "Full camp, includes carpa, kitchen, mess carpa for eating and cooking"
+    ],
+    "en": [
+     "Professional English speaking guide",
+     "Meals as mentioned, (B – breakfast, L – lunch, D – dinner)",
+     "Drinks included at camp meals and restaurant meals",
+     "All private transport",
+     "1 night Hostel in Sorata",
+     "Mules and llamas",
+     "Full camp, includes tents, kitchen, mess tent for eating and cooking.",
+     "Cook"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Personal gear for trekking",
+     "Personal insurance",
+     "propinas",
+     "Extra services not mentioned in the program"
+    ],
+    "en": [
+     "Personal gear for trekking",
+     "Personal insurance",
+     "Tips",
+     "Extra services not mentioned in the program."
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz (3600m) – Sorata (2700m)",
+      "en": "La Paz (3600m) – Sorata (2700m)"
+     },
+     "detalle": {
+      "es": "2 h de marcha",
+      "en": "Our first day is the drive to Sorata. As we head out of La Paz into the city of El Alto, we get great views of La Paz city and the surrounding mountains. Later we cross the Altiplano where we see the peaks of Cordillera Real in the distance. After 2 hours we cross over a high pass which takes us dow"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Sorata (2700m) – Lachathiya (4200m)",
+      "en": "Sorata (2700m) – Lachathiya (4200m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "We will start our trekking from Sorata. Following a small animal trail, we pass local campesinos (farmers) as they work in the fields herding llamas and cultivating potatoes and corn. On the way toward Lachathiya, we can see in the distance Illampu (6368m), Ancohuma (6472m) and Nevada Piramide (5097"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Lachathiya – Ecia Utana Pampa, Ancoma (3800m)",
+      "en": "Lachathiya – Ecia Utana Pampa, Ancoma (3800m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In the morning we will have a two hour climb up to the pass of Abra Illampu (4749m), from where we will have our last good views of the north face of Illampu. We then have a long walk down to the old village of Ecia Utana Pampa, where we can see the locals cultivating potatoes in small medieval-like"
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Ancoma – Cocoyo (3600m)",
+      "en": "Ancoma – Cocoyo (3600m)"
+     },
+     "detalle": {
+      "es": "4–6 h de marcha · noche en campamento",
+      "en": "First thing in the morning we have a steep climb up to the pass of Korahua (4480m). From here we can look down to the valley of Cocoyo. Then there will be a steep descent to the bottom of the valley, where we will set up camp, just before the village of Cocoyo. 4 – 6 hours (BLD) camping."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Cocoyo – Chajolpaya (4200m)",
+      "en": "Cocoyo – Chajolpaya (4200m)"
+     },
+     "detalle": {
+      "es": "incluye almuerzo",
+      "en": "We start the morning with a climb up to the pass of Sarani (4700m) passing the village of Cocoyo and some old houses and abandoned mines. Here we pass the start of a new road being built for the gold mining industry in this area. We break for lunch at the pass before heading down to the valley of Ch"
+     }
+    },
+    {
+     "dia": "6",
+     "lugar": false,
+     "titulo": {
+      "es": "Chajolpaya – Negruni (4400m)",
+      "en": "Chajolpaya – Negruni (4400m)"
+     },
+     "detalle": {
+      "es": "7–8 h de marcha · noche en campamento",
+      "en": "It’s a long climb up to the pass of Negruni (5000m), where there may be snow. After crossing the pass we walk down the valley, where occasionally we can see women from the villages weaving brightly coloured traditional textiles. We set up camp next to a small lake. 7 – 8 hours (BLD) camping."
+     }
+    },
+    {
+     "dia": "7",
+     "lugar": false,
+     "titulo": {
+      "es": "Negruni – Palca (3800m)",
+      "en": "Negruni – Palca (3800m)"
+     },
+     "detalle": {
+      "es": "4–5 h de marcha",
+      "en": "An easy day of walking takes us further down into the valley and past the small community of Palca. From the church, we will climb for an hour to get to the start of the next pass for the following day. 4 – 5 hours (BLD) camping."
+     }
+    },
+    {
+     "dia": "8",
+     "lugar": false,
+     "titulo": {
+      "es": "Palca – Jancokota (4500m)",
+      "en": "Palca – Jancokota (4500m)"
+     },
+     "detalle": {
+      "es": "6–7 h de marcha · noche en campamento · día de cumbre",
+      "en": "We have a step climb first thing in the morning to reach the top of the pass. When we turn around at the lake we get an amazing view of Nevada Chachumani (6000m). We continue down the other side of the pass to meet up with the road and make camp just before the next pass. 6 – 7 hours (BLD) camping."
+     }
+    },
+    {
+     "dia": "9",
+     "lugar": false,
+     "titulo": {
+      "es": "Jancokota – Lago Quta Qutia (4450m)",
+      "en": "Jancokota – Lake Quta Qutia (4450m)"
+     },
+     "detalle": {
+      "es": "",
+      "en": "This day is spent following the road, over the pass onto the Altiplano (4950m). We continue to follow the road, and later in the day meet with the driver, who will provide us with fresh food for the rest of the trip. NOTE at this point of the trip, if anyone is sick or injured etc. they can go back "
+     }
+    },
+    {
+     "dia": "10",
+     "lugar": false,
+     "titulo": {
+      "es": "Lago Quta Qutia – Laguna Ajwañi (4600m)",
+      "en": "Lake Quta Qutia – Laguna Ajwañi (4600m)"
+     },
+     "detalle": {
+      "es": "día de cumbre",
+      "en": "We leave the road in order to climb a pass where from the top we get our first views of Lake Titikaka (3810m) spreading out to the horizon. We continue walking across the Altiplano, an undulating, open and dry landscape with huge skies above us. We drop steeply down into a valley and then one last s"
+     }
+    },
+    {
+     "dia": "11",
+     "lugar": false,
+     "titulo": {
+      "es": "Laguna Ajwañi – Condoriri (4700m)",
+      "en": "Laguna Ajwañi – Condoriri (4700m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "Today we have to make an early start as we have three passes to cross and it’s a long trek. At the second pass we will get our first views of the Cabaza de Condor (5648m), known as the Matterhorn of Bolivia. Crossing the last pass we will get to the base camp of Condoriri. The camp is in beautiful s"
+     }
+    },
+    {
+     "dia": "12",
+     "lugar": false,
+     "titulo": {
+      "es": "Condoriri – Maria Lloco (4600m)",
+      "en": "Condoriri – Maria Lloco (4600m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "We have a climb first thing in the morning. From the pass looking back we have beautiful views of the Condoriri group while in front of us is the impressive west face of Huayna Potosi (1000m). Later in the day we meet up with an old road that leads to some abandoned mines. We make camp near Cerro Ma"
+     }
+    },
+    {
+     "dia": "13",
+     "lugar": false,
+     "titulo": {
+      "es": "Maria Lloco – Refugio Huayna Potosí (4700m) – La Paz (3600m)",
+      "en": "Maria Lloco – Refugio Huayna Potosí (4700m) – La Paz (3600m)"
+     },
+     "detalle": {
+      "es": "4–5 h de marcha · regreso a La Paz",
+      "en": "Today we pass the west face of Huayna Potosi which appears so close we can almost reach out and touch it. We skirt around the base of Huayna Potosi to our left and later meet up with the road and our transport. In the afternoon we drive back to La Paz 4 – 5 hours (BL) END of SERVICES."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/trans-cordillera",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "viloco-choquetanga",
+   "categoria": "Trekking",
+   "precio": 450,
+   "dias": 5,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Viloco — Choquetanga",
+    "en": "Viloco Choquetanga"
+   },
+   "resumen": {
+    "es": "Cinco días por pueblos mineros y pasos de la cordillera Quimsa Cruz.",
+    "en": "his trekking takes place on a pre-Columbian path in the Quimsa Cruz Mountain Range."
+   },
+   "duracion": {
+    "es": "5 días",
+    "en": "5 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 8:30 AM · salida 9:00 AM",
+    "en": "Please arrive by 8:30 AM for a prompt departure at 9:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte",
+     "guía",
+     "porteadores and pack animals",
+     "Collective climbing gear",
+     "Carpa comedor y carpa cocina",
+     "3 comidas diarias, snacks y provisiones de montaña",
+     "Carpas para dormir"
+    ],
+    "en": [
+     "Transportation",
+     "Guide",
+     "Porters and pack animals",
+     "Collective climbing gear",
+     "Dining tent and kitchen tent",
+     "Meals (3 meals per day- breakfast, lunch, dinner-), snacks and provisions for the mountain",
+     "Tents to sleep",
+     "Cook, Kitchenware"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bebidas alcohólicas",
+     "Propinas (porteadores, cocinero, choferes)",
+     "Gastos personales",
+     "Seguros de viaje y repatriación"
+    ],
+    "en": [
+     "Alcoholic drinks",
+     "Tips (porters, cook, drivers, hotel)",
+     "Personal expenses (physician, hospital, research expenditures, taxicab, etc.)",
+     "Insurances (liability insurance, aid and repatriation insurance, insurance annulments)"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz – Viloco – Cuchimocoya (4200m)",
+      "en": "La Paz – Viloco – Cuchimocoya (4200m)"
+     },
+     "detalle": {
+      "es": "6 h de marcha",
+      "en": "Departure from La Paz by private 4WD, we take the La Paz – Oruro direction to immediately take the road to Viloco (5/6 hours trip) – Viloco is an ancient mining center in the Quimsa Cruz Mountain Range. After having passed the mining center of Viloco, we continue to the valley of Cuchimocaya, were w"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Cuchimocoya – Laguna Negra (4500m)",
+      "en": "Cuchimocoya – Laguna Negra (4500m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "After leaving Cuchimocoya, we ascend through a narrow trail arriving at the base of the granite cliffs – the undiscovered paradise for climbers -. Crossing the collar of Torrini (4850 m) and coming downhill in the valley of Vaquerio until the Laguna Negra, place of camp."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Laguna Negra – Aguas Calientes (3400 m)",
+      "en": "Laguna Negra – Aguas Calientes (3400 m)"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "From the Laguna Negra, we go downhill into the valley where the Miguillas River flows. The vegetation already begins to change. We pass by the small village of Choquetango Chico to reach the hot springs of Aguas Calientes, we also set there the camp for the third night."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Aguas calientes – Choquetanga",
+      "en": "Aguas calientes – Choquetanga"
+     },
+     "detalle": {
+      "es": "noche en campamento",
+      "en": "After a last early bathing in the thermae, we continue our trekking passing by the village of San Juan and arriving in the valley of Choquetanga -a valley covered in dense vegetation – where the trek ends. There we will set camp."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Choquetanga – La Paz",
+      "en": "Choquetanga – La Paz"
+     },
+     "detalle": {
+      "es": "",
+      "en": ""
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/viloco-choquetanga",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "yunga-cruz",
+   "categoria": "Trekking",
+   "precio": 480,
+   "dias": 4,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Yunga Cruz",
+    "en": "Yunga Cruz"
+   },
+   "resumen": {
+    "es": "La ruta inca menos transitada: cuatro días descendiendo hacia Chulumani.",
+    "en": "The pre-Inca trail called the Yungas Cruz joins the temperate highlands and valleys of southern La Paz with the sub-tropical Yungas region, and ends in the town of Chulumani."
+   },
+   "duracion": {
+    "es": "4 días",
+    "en": "4 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:45 AM · salida 8:00 AM",
+    "en": "Please arrive by 7:45 AM for a prompt departure at 8:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Power almuerzo, cena and desayuno",
+     "Cocinero de expedición",
+     "porteadores",
+     "carpa, camping equipo and sleeping mat",
+     "Kitchen equipo"
+    ],
+    "en": [
+     "Private Transport.",
+     "Power Lunch, dinner and breakfast.",
+     "Cook",
+     "Porters",
+     "Tent, camping equipment and sleeping mat.",
+     "Kitchen equipment."
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Bolsa de dormir",
+     "Suncreem",
+     "Head-torch",
+     "Sunglases",
+     "Warm clothes",
+     "National parque entradas"
+    ],
+    "en": [
+     "Sleeping bag.",
+     "Suncreem",
+     "Head-torch",
+     "Sunglases",
+     "Warm clothes.",
+     "National Park Entrance Fees.",
+     "Backpack, 60 liters."
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "LA PAZ – KHALA CIUDAD",
+      "en": "LA PAZ – KHALA CIUDAD"
+     },
+     "detalle": {
+      "es": "Inicio ~7:30 · 5 h de marcha",
+      "en": "We leave La Paz at 07:30 am by road, passing through the region of the Animas Valley, to reach Chuñawi, where the landscape and natural erosion create spectacular rock formations. From there we continue on towards the north-eastern flank of Illimani, where we start the 5 hour trek to reach our first"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "KHALA CIUDAD – PUNTA SOLAKA",
+      "en": "KHALA CIUDAD – PUNTA SOLAKA"
+     },
+     "detalle": {
+      "es": "Inicio ~6:00 · 6 h de marcha",
+      "en": "After passing over the Yungas Cruz Hill, altitude 3,921 m, from where we have spectacular views of Illimani, we descend into the high valleys of the Yungas, and after around 6 hours we reach the Punta Solaka Campground."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "PUNTA SOLAKA – SIKILINI",
+      "en": "PUNTA SOLAKA – SIKILINI"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00 · 5 h de marcha · noche en campamento",
+      "en": "We continue descending through lush vegetation and trees, to the last camping camp at Sikilini Ranch, which reach in around 5 hours."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "SIKILINI – CHULUMANI",
+      "en": "SIKILINI – CHULUMANI"
+     },
+     "detalle": {
+      "es": "",
+      "en": "After about four hours of trekking we reach Chulumani, a very quiet and charming village of the Bolivian Yungas, steeped in the mysteries and stories of the Aymara culture. From there we return by aod to the city of La Paz, arrivin."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/yunga-cruz",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "apolobamba",
+    "choro",
+    "cordillera-real"
+   ]
+  },
+  {
+   "slug": "biking-death-road",
+   "categoria": "Adventure",
+   "precio": 80,
+   "dias": 1,
+   "nivel": 4,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Biking Death Road",
+    "en": "Biking Death Road"
+   },
+   "resumen": {
+    "es": "El descenso en bicicleta más famoso del mundo: 63 km de La Cumbre a Yolosa.",
+    "en": "The Death Road or better known as the most dangerous route in the world, is one of the most popular places in the world to lose on mountain bike rides!"
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Avanzado",
+    "en": "Advanced"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 6:50 AM · salida 7:00 AM",
+    "en": "Please arrive by 6:50 AM for a prompt departure at 7:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 19:30 PM",
+    "en": "Approximately 19:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Guía profesional bilingüe (español – inglés)",
+     "Transporte ida y vuelta — el vehículo acompaña al grupo todo el día",
+     "Equipo completo: casco full face, pantalón, chaqueta, guantes, protectores",
+     "Desayuno, snacks y almuerzo buffet",
+     "Duchas y piscina natural en Yolosa",
+     "DVD gratis con tus fotos y videos del día",
+     "Remera Death Road de regalo"
+    ],
+    "en": [
+     "Professional bilingual guide (Spanish – English)",
+     "Round-trip transport — support vehicle follows the group all day",
+     "Full equipment: full face helmet, pants, jacket, gloves, protectors",
+     "Breakfast, snacks and buffet lunch",
+     "Showers and natural swimming pool in Yolosa",
+     "Free DVD with your photos and videos",
+     "Free Death Road T-shirt"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Entrada al camino — Bs 50 en efectivo (se paga en la ruta)"
+    ],
+    "en": [
+     "Trail entrance fee — Bs 50 in cash (paid on the road)"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Preparación y equipo en oficina",
+      "en": "Preparation and gear at the office"
+     },
+     "detalle": {
+      "es": "Llegá 6:50 · desayuno y charla de seguridad · traslado a La Cumbre (4,700 m)",
+      "en": "Arrive 6:50 am. Breakfast, safety briefing and gear check, then drive to La Cumbre (4,700 m)."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Bajada asfaltada desde La Cumbre",
+      "en": "Paved descent from La Cumbre"
+     },
+     "detalle": {
+      "es": "21 km · ~1 h · paradas para fotos · break con snacks",
+      "en": "21 km, about 1 hour, with photo stops and a 20-minute snack break."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "El Camino de la Muerte",
+      "en": "The Death Road itself"
+     },
+     "detalle": {
+      "es": "42 km de ripio · paradas cada 10–30 min · vehículo de apoyo detrás",
+      "en": "42 km of gravel with guided stops every 10–30 minutes; support vehicle behind the group."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": false,
+     "titulo": {
+      "es": "Yolosa — buffet, duchas y piscina",
+      "en": "Yolosa — buffet, showers and pool"
+     },
+     "detalle": {
+      "es": "Llegada ~14:00 a 1,100 m · almuerzo buffet · piscina natural",
+      "en": "Arrive ~2 pm at 1,100 m. Buffet lunch, showers and natural swimming pool."
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz",
+      "en": "Return to La Paz"
+     },
+     "detalle": {
+      "es": "Salida ~16:30 · llegada ~19:30 · DVD y remera de regalo",
+      "en": "Depart ~4:30 pm, arrive La Paz ~7:30 pm with your free DVD and T-shirt."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/biking-death-road",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "salar-uyuni",
+    "huayna-potosi",
+    "pampas3d"
+   ]
+  },
+  {
+   "slug": "salar-uyuni",
+   "categoria": "Adventure",
+   "precio": 295,
+   "dias": 3,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Salar de Uyuni — 3 Días",
+    "en": "Salar de Uyuni (3 days)"
+   },
+   "resumen": {
+    "es": "Tres días por el desierto de sal, lagunas de colores, géiseres y la Laguna Verde.",
+    "en": "Trips to the Salar de Uyuni are an unforgettable experience but unfortunately the general standard of facilities and services are not very high in this remote area."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 08:00 AM · salida 08:30 AM",
+    "en": "Please arrive by 08:00 AM for a prompt departure at 08:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en vehículo 4×4",
+     "Guía y chofer (inglés y español)",
+     "Bolsa de dormir y bolsas de agua caliente",
+     "Comidas durante el tour",
+     "1 night alojamiento in a salt hotel (double/triple/quadruple rooms, most of them with private bathroom, some with shared – depends on availability)",
+     "1 night alojamiento in basic hostel (shared dorm with shared bathroom)"
+    ],
+    "en": [
+     "Transportation in 4×4 vehicle",
+     "English-speaking guide and driver",
+     "Sleeping bag and hot water bottles",
+     "Meals during the tour (take extra snacks as food can be quite plain)",
+     "1 night accommodation in a salt hotel (double/triple/quadruple rooms, most of them with private bathroom, some with shared – depends on availability)",
+     "1 night accommodation in basic hostel (shared dorm with shared bathroom)"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "transporte to Uyuni",
+     "Transfer to San Pedro de Atacama at the end of the tour",
+     "entradas – 30 Bs + 150 Bs + 20 Bs + 6 Bs = 206 Bs total for the 3 days minimum (some itineraries visit some small attractions with small entradas)",
+     "agua – you recommend you purchase 2 liters per person, per day to take with you",
+     "desayuno on first day, cena on last day",
+     "Lentes de sol y protector solar"
+    ],
+    "en": [
+     "Transport to Uyuni",
+     "Transfer to San Pedro de Atacama at the end of the tour",
+     "Entrance fees – 30 Bs + 150 Bs + 20 Bs + 6 Bs = 206 Bs total for the 3 days minimum (some itineraries visit some small attractions with small entrance fees)",
+     "Water – you recommend you purchase 2 liters per person, per day to take with you",
+     "Breakfast on first day, dinner on last day",
+     "Sunglasses and sun cream",
+     "Additional snacks and beverages"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Uyuni – Colchani – Incahuasi Isla – Pia Pia Isla – Atardecer en el salar – Ajencha",
+      "en": "Uyuni – Colchani – Incahuasi Island – Pia Pia Island – Sunset on salar – Ajencha"
+     },
+     "detalle": {
+      "es": "Inicio ~10:00",
+      "en": "We will leave Uyuni in the morning around 10/10.30 am and first visit the train cemetery where you can see the old rusting trains from decades ago. After this we proceed to"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Ajencha – Galaxy and Devil’s Cuevas – Lagunas – Laguna Colorada",
+      "en": "Ajencha – Galaxy and Devil’s Caves – Lagunas – Laguna Colorada"
+     },
+     "detalle": {
+      "es": "Inicio ~7:00 · incluye desayuno",
+      "en": "We awake at 7am and have breakfast before leaving to travel further south. We will first stop at a viewpoint over the still active Ollague volcano before moving towards the"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Laguna Colorada – Géiseres – Laguna Verde – Uyuni",
+      "en": "Laguna Colorada – Geysers – Laguna Verde – Uyuni"
+     },
+     "detalle": {
+      "es": "Inicio ~5:00",
+      "en": "Today we have an early start at around 5am to visit “"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/salar-uyuni",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "biking-death-road",
+    "huayna-potosi",
+    "pampas3d"
+   ]
+  },
+  {
+   "slug": "copacabana",
+   "categoria": "Culture",
+   "precio": 60,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Copacabana",
+    "en": "Copacabana"
+   },
+   "resumen": {
+    "es": "Día completo en el santuario del lago Titicaca, con almuerzo de trucha.",
+    "en": "Take this 1 day tour to Copacabana and explore the southern part of the famous Sun Island."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 07:20 AM · salida 08:00 AM",
+    "en": "Please arrive by 07:20 AM for a prompt departure at 08:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 22:30 PM",
+    "en": "Approximately 22:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Shared tourist bus transporte La Paz to Copacabana to La Paz",
+     "Pickup from central La Paz hotels",
+     "alojamiento drop-off in La Paz",
+     "Shared bote to Island of the Sun",
+     "Entry ticket to Island of the Sun"
+    ],
+    "en": [
+     "Shared tourist bus transport La Paz to Copacabana to La Paz",
+     "Pickup from central La Paz hotels",
+     "Accommodation drop-off in La Paz",
+     "Shared boat to Island of the Sun",
+     "Entry ticket to Island of the Sun"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Food and beverages",
+     "Guided tour of the island (you will be given a map of the area to explore yourself)",
+     "Cancellations",
+     "These are the cancellation policies for this tour. Please note that we can only process cancellations during office hours",
+     "All cancellations incur a minimum cancellation of 20% of the ticket price (80% refundable)",
+     "Within 8 days of departure: 40% of the ticket price (60% refundable)"
+    ],
+    "en": [
+     "Food and beverages",
+     "Guided tour of the island (you will be given a map of the area to explore yourself)",
+     "Cancellations",
+     "These are the cancellation policies for this tour. Please note that we can only process cancellations during office hours.",
+     "All cancellations incur a minimum cancellation of 20% of the ticket price (80% refundable)",
+     "Within 8 days of departure: 40% of the ticket price (60% refundable)",
+     "Within 4 days of departure: 60% of the ticket price (40% refundable)"
+    ]
+   },
+   "itinerario": [],
+   "imagen": {
+    "base": "public/imagenes/tours/copacabana",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "copacabana-sun-island",
+    "la-paz-city-tour",
+    "potosi-bolivia"
+   ]
+  },
+  {
+   "slug": "copacabana-sun-island",
+   "categoria": "Culture",
+   "precio": 120,
+   "dias": 2,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Copacabana e Isla del Sol",
+    "en": "Copacabana and Sun Island"
+   },
+   "resumen": {
+    "es": "Dos días entre Copacabana y la Isla del Sol, cuna del imperio inca.",
+    "en": "Copacabana and Sun Island (Isla del Sol) from La Paz (2 Days) ."
+   },
+   "duracion": {
+    "es": "2 días",
+    "en": "2 days"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 07:00 AM · salida 07:00",
+    "en": "Please arrive by 07:00 AM for a prompt departure at 07:00 – 07:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 17:00 PM",
+    "en": "Approximately 17:00 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte La Paz to Copacabana by shared tourist bus (Pickup from central La Paz hotels)",
+     "transporte by tourist bote to Isla del Sol",
+     "Bilingual guía – inglés y español",
+     "comidas – 1 desayuno , 2 lunches only",
+     "1 Night hotel on Sun Island",
+     "Fees on Sun Island and Tiquina Straits Ferry Crossing",
+     "transporte back to La Paz or transfer to Puno from Copacabana"
+    ],
+    "en": [
+     "Transport La Paz to Copacabana by shared tourist bus (Pickup from central La Paz hotels)",
+     "Transport by tourist boat to Isla del Sol",
+     "Bilingual Guide – English and Spanish",
+     "Meals – 1 breakfast , 2 lunches only",
+     "1 Night hotel on Sun Island",
+     "Fees on Sun Island and Tiquina Straits Ferry Crossing",
+     "Transportation back to La Paz or transfer to Puno from Copacabana."
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Evening comidas – available to purchase on the island",
+     "Breaksfast 1st Day",
+     "Drinks / Beverages / extra snacks",
+     "propinas",
+     "Please ensure you provide us with the correct hotel / pickup point that you require. You must be ready and waiting for 7.00 / 7.45 am (we will let you know the exact time when we confirm your booking) – pickup is within half an hour from that time. Sometimes with certain hotels this time varies but we will let you know if this is the case when we confirm your booking. There is no ATM in Copacabana so please make sure you take enough money with you for your extra expenses during the tour",
+     "If you want to take the tour but are not with the pickup area you must make your way to the bus terminal directly (or to another hotel which is on the list)"
+    ],
+    "en": [
+     "Evening Meals – available to purchase on the island",
+     "Breaksfast 1st Day",
+     "Drinks / Beverages / extra snacks",
+     "Tips",
+     "Please ensure you provide us with the correct hotel / pickup point that you require. You must be ready and waiting for 7.00 / 7.45 am (we will let you know the exact time when we confirm your booking) – pickup is within half an hour from that time. Sometimes with certain hotels this time varies but we will let you know if this is the case when we confirm your booking. There is no ATM in Copacabana so please make sure you take enough money with you for your extra expenses during the tour.",
+     "If you want to take the tour but are not with the pickup area you must make your way to the bus terminal directly (or to another hotel which is on the list).",
+     "Important – Please be adviced that the Sun Island is host for the summer solstice and there will be activities programmed. For this reason prices might be subject to increase for tours taking place between the 19th and the 22nd of December. This can also happen during New Year’s and Christmas time. It doesn’t happen every year but it’s always good to e-mail us first if interested in this tour for these times of the year."
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "La Paz to Copacabana",
+      "en": "La Paz to Copacabana"
+     },
+     "detalle": {
+      "es": "",
+      "en": "07:00 – 07:30 pick up from central La Paz Hostel or Hotel"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Regreso a La Paz City",
+      "en": "Return to La Paz City"
+     },
+     "detalle": {
+      "es": "",
+      "en": "09:30 Departure by boat to Copacabana. Arrival in Copa / free time"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/copacabana-sun-island",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "copacabana",
+    "la-paz-city-tour",
+    "potosi-bolivia"
+   ]
+  },
+  {
+   "slug": "la-paz-city-tour",
+   "categoria": "Culture",
+   "precio": 50,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "La Paz City Tour",
+    "en": "La Paz City Tour"
+   },
+   "resumen": {
+    "es": "La ciudad maravilla de noche o de día: miradores, mercados y el casco histórico.",
+    "en": "A unique city tour that will not only show you the usual parts of the city such as the historic government and financial districts but also take you to parts other tours do not and mingle with the loc"
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": null,
+   "retorno": null,
+   "incluye": {
+    "es": [
+     "recojo del hotel (only from central accommodations)",
+     "Local guía – English and (español), ready to show you their city on foot",
+     "A local traditional Bolivian snacks",
+     "transporte on local transporte between locations – otherwise this is a walking tour",
+     "Unbiased advice and recommendations about what to do in La Paz"
+    ],
+    "en": [
+     "Hotel pickup (only from central accommodations)",
+     "Local guide – English and Spanish speaking, ready to show you their city on foot",
+     "A local traditional Bolivian snack",
+     "Transportation on local transport between locations – otherwise this is a walking tour.",
+     "Unbiased advice and recommendations about what to do in La Paz"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [],
+   "imagen": {
+    "base": "public/imagenes/tours/la-paz-city-tour",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "copacabana",
+    "copacabana-sun-island",
+    "potosi-bolivia"
+   ]
+  },
+  {
+   "slug": "potosi-bolivia",
+   "categoria": "Culture",
+   "precio": 250,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Potosí",
+    "en": "Potosí Bolivia"
+   },
+   "resumen": {
+    "es": "La Villa Imperial y las minas del Cerro Rico, historia viva de América.",
+    "en": "Potosí, located at 3826 meters above sea level, is one of the highest cities in the world."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": null,
+   "retorno": null,
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Guía especializado (inglés y español)",
+     "Entradas al circuito turístico"
+    ],
+    "en": [
+     "Transporte privado",
+     "Guía especializado (inglés y español)",
+     "Entradas al circuito turístico"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": true,
+     "titulo": {
+      "es": "Catedral de Potosí",
+      "en": "Potosí Cathedral"
+     },
+     "detalle": {
+      "es": "",
+      "en": "It was built in 1808 and used stones and bricks, has a central dome and two towers. The Cathedral of Potosí is one of the most characteristic temples of the Neoclassical architectural style. Inside there are important religious relics of gold and silver. Also an organ donated by Simon I. Patino. One"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": true,
+     "titulo": {
+      "es": "Torre de la Compañía",
+      "en": "Tower of the Company"
+     },
+     "detalle": {
+      "es": "día de cumbre",
+      "en": "One of the symbols of the city is the Tower of the Company, a religious convent of the eighteenth century, its construction was conceived as a triumphal arch with five openings, thirty-two salomonic columns and three domes of half orange. The Tower can be visited and from its summit you get a privil"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": true,
+     "titulo": {
+      "es": "Casa de la Moneda",
+      "en": "Mint house"
+     },
+     "detalle": {
+      "es": "",
+      "en": "It is the main museum of Potosí. The building was built in 1759 to function as a mint. Today it is a museum with different rooms devoted to painting and the arts, history, numismatics and machinery to coin coins. The building with its courtyards, cedar doors, ceilings and sales is an architectural a"
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": true,
+     "titulo": {
+      "es": "Iglesia y convento de San Francisco",
+      "en": "Church and Convent of San Francisco"
+     },
+     "detalle": {
+      "es": "",
+      "en": "The present building began to be built in 1707, The church of San Francisco has a tower of two bodies, a beautiful cover and an outer altarpiece for the cross, interiorly maintained its baroque style ornamentation, with architectural work in wood as The retablos and pulpit. In the temple we contempl"
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": true,
+     "titulo": {
+      "es": "Minas del Cerro Rico",
+      "en": "Visit to the Cerro Rico mines"
+     },
+     "detalle": {
+      "es": "",
+      "en": "An unforgettable tour is to visit the mines of Cerro Rico. In the hill there are different mining cooperatives that extract minerals such as zinc and lead in a rather primitive way. Many of these cooperatives receive tourists, so some travel agencies have a convention to bring visitors. The visit to"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/potosi-bolivia",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "copacabana",
+    "copacabana-sun-island",
+    "la-paz-city-tour"
+   ]
+  },
+  {
+   "slug": "sucre-bolivia",
+   "categoria": "Culture",
+   "precio": 200,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Sucre",
+    "en": "Sucre Bolivia"
+   },
+   "resumen": {
+    "es": "La capital constitucional: patios coloniales, dinosaurios y la ciudad blanca.",
+    "en": "Sucre is the constitutional and historical capital of Bolivia."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": null,
+   "retorno": null,
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Guía especializado (inglés y español)",
+     "Entradas al circuito turístico"
+    ],
+    "en": [
+     "Transporte privado",
+     "Guía especializado (inglés y español)",
+     "Entradas al circuito turístico"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": true,
+     "titulo": {
+      "es": "Liberty House",
+      "en": "Liberty House"
+     },
+     "detalle": {
+      "es": "",
+      "en": "The House of Liberty is an old building built in the year 1700 by the Jesuits, where a university where most of the protagonists of the independence revolutions of South America studied."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": true,
+     "titulo": {
+      "es": "Metropolitan Cathedral of Sucre",
+      "en": "Metropolitan Cathedral of Sucre"
+     },
+     "detalle": {
+      "es": "",
+      "en": "The Cathedral of Sucre is considered one of the beautiful cathedrals of Bolivia, began to be built in 1551 and finished almost a century later, after several reconstructions and extensions. The temple has a mix of architectural features of the Renaissance and Baroque styles. In one section of the Ca"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": true,
+     "titulo": {
+      "es": "Convent of San Felipe Neri",
+      "en": "Convent of San Felipe Neri"
+     },
+     "detalle": {
+      "es": "",
+      "en": "It is one of the most interesting religious works of Sucre. Its construction began in the year 1795. The work, colonial style, has roofs of tiles, towers and domes, bell towers and terraces. From its viewpoint you get a beautiful view of the city. Visiting hours: Monday to Friday from 16:30 to 18:00"
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": true,
+     "titulo": {
+      "es": "The Recoleta",
+      "en": "The Recoleta"
+     },
+     "detalle": {
+      "es": "",
+      "en": "Also known as the Monastery of Santa Ana de Montesión, and was created by the Franciscan fathers in 1601 on the slopes of Cerro Churuquella. The construction is very remarkable and stands out the patios and gardens. Along with the temple is located a square where it is said that the city of La Plata"
+     }
+    },
+    {
+     "dia": "5",
+     "lugar": true,
+     "titulo": {
+      "es": "Tarabuco Market",
+      "en": "Tarabuco Market"
+     },
+     "detalle": {
+      "es": "",
+      "en": "It is considered the most aunténtico market of Bolivia, takes place every Sunday."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/sucre-bolivia",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "copacabana",
+    "copacabana-sun-island",
+    "la-paz-city-tour"
+   ]
+  },
+  {
+   "slug": "tarija-bolivia",
+   "categoria": "Culture",
+   "precio": 300,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Tarija",
+    "en": "Tarija Bolivia"
+   },
+   "resumen": {
+    "es": "Valles, viñedos de altura y la ruta del vino boliviano.",
+    "en": "Tarija is the capital of the department that has the same name and is located on the banks of the river Guadalquivir and south of Bolivia and near the border with Argentina."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": null,
+   "retorno": null,
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Guía especializado (inglés y español)",
+     "Entradas al circuito turístico"
+    ],
+    "en": [
+     "Transporte privado",
+     "Guía especializado (inglés y español)",
+     "Entradas al circuito turístico"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": true,
+     "titulo": {
+      "es": "Wine and singani wine route",
+      "en": "Wine and singani wine route"
+     },
+     "detalle": {
+      "es": "",
+      "en": "Tarija is famous in Bolivia and the world for its wine and singani production. On the outskirts of the city there are large extensions of vineyards and wineries that can be visited by tourists. Most of them are in the Municipality of Uriondo."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": true,
+     "titulo": {
+      "es": "Spas Tomatitas y Tomatas Grande",
+      "en": "Spas Tomatitas y Tomatas Grande"
+     },
+     "detalle": {
+      "es": "",
+      "en": "A few kilometers from the city you will find different spas and areas to enjoy the outdoors. Among them you can visit the Tomatitas Spa which has services for visitors and is located very close to the National Park Las Barrancas. Also the spa Tomatas Grande is another of the places chosen to enjoy t"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": true,
+     "titulo": {
+      "es": "Sama Mountain Range, Tarijeño Altiplano",
+      "en": "Sama Mountain Range, Tarijeño Altiplano"
+     },
+     "detalle": {
+      "es": "",
+      "en": "In the nearby municipalities of Yunchará and El Puente is the Cordillera de Sama Ecological Reserve, inside it protects the flora and fauna of the region as well as the beautiful tourist attractions like lagoons, sand dunes, forests, etc.."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": true,
+     "titulo": {
+      "es": "Biological Reserves of Tariquía and Alarachi",
+      "en": "Biological Reserves of Tariquía and Alarachi"
+     },
+     "detalle": {
+      "es": "",
+      "en": "These ecological conservation zones are part of the greater Bolivian biodiversity. The mountain jungle can be traversed by pedestrian paths and discover the rich variety of animals and plants. Many of these animals are in serious danger of extinction, such as spectacled bears and jaguars."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/tarija-bolivia",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "copacabana",
+    "copacabana-sun-island",
+    "la-paz-city-tour"
+   ]
+  },
+  {
+   "slug": "tiwanaku",
+   "categoria": "Culture",
+   "precio": 35,
+   "dias": 1,
+   "nivel": 1,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Tiwanaku",
+    "en": "Tiwanaku"
+   },
+   "resumen": {
+    "es": "La capital del imperio pre-inca, Patrimonio de la Humanidad, a 72 km de La Paz.",
+    "en": "The Tiwanaku culture as to chronology refers, would be placed between 1.500 B.C in its beginnings and 1.200 A.C its extintion."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Suave",
+    "en": "Easy"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 07:20 AM · salida 08:00 AM",
+    "en": "Please arrive by 07:20 AM for a prompt departure at 08:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 22:30 PM",
+    "en": "Approximately 22:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte privado",
+     "Entrada al circuito turístico",
+     "Guía especializado (inglés y español)",
+     "Box lunch"
+    ],
+    "en": [
+     "Private Transport.",
+     "Income to the tourism circuit",
+     "Specialized guide English and Spanish-speaking.",
+     "Box lunch."
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Binoculares",
+     "hiking Shoes",
+     "Hat, lentes de sol, sunscreen",
+     "Rain coat",
+     "Botella de agua",
+     "entradas – 100 Bs total"
+    ],
+    "en": [
+     "Binoculares.",
+     "hiking Shoes.",
+     "Hat, sunglasses, sunscreen.",
+     "Rain coat",
+     "Water bottle.",
+     "Entrance fees – 100 Bs total",
+     "Travel insurance"
+    ]
+   },
+   "itinerario": [],
+   "imagen": {
+    "base": "public/imagenes/tours/tiwanaku",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "copacabana",
+    "copacabana-sun-island",
+    "la-paz-city-tour"
+   ]
+  },
+  {
+   "slug": "fishing-beni-river",
+   "categoria": "Amazonia",
+   "precio": 390,
+   "dias": 3,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Pesca deportiva — Río Beni",
+    "en": "Jungle Trek & Sport Fishing, Beni River"
+   },
+   "resumen": {
+    "es": "Trek de selva y pesca deportiva en el río Beni: dorados y pacúes.",
+    "en": "For about 6 hours to arrive to a community called Buena Vista which is the place where we will sleep in tents In the afternoon we will hike for about two hours getting into the Jungle where we can go"
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": {
+    "es": "May–Sep",
+    "en": "May–Sep"
+   },
+   "salida": {
+    "es": "Llegá 9:00 AM · salida 9:30 AM",
+    "en": "Please arrive by 9:00 AM for a prompt departure at 9:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Rurrenabaque – Buena Vista Community",
+      "en": "Rurrenabaque – Buena Vista Community"
+     },
+     "detalle": {
+      "es": "Inicio ~9:30 · 6 h de marcha",
+      "en": "We will leave rurrenabaque at 09:30am. by canoe with engine taking the beni river. for about 6 hours to arrive to a community called buena vista which is the place where we will sleep in tents in the afternoon we will hike for about two hours getting into the jungle where we can go fishing, finding "
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Buena vista community",
+      "en": "Buena vista community"
+     },
+     "detalle": {
+      "es": "incluye desayuno",
+      "en": "Puerto motor and puerto salinas communities after breakfast we will continue our trip trough beni river, arriving to puerto motor community. if we want we can walk around to know the surroundings or we can do piranha fishing, finding big piranhas. we will continue our trip toward puerto salinas comm"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Puerto salinas community – rurrenabaque",
+      "en": "Puerto salinas community – rurrenabaque"
+     },
+     "detalle": {
+      "es": "Inicio ~18:00 · incluye desayuno y almuerzo",
+      "en": "After breakfast we will take again our canoe and we will go fishing trying to fish our lunch. after lunch we will go back to rurrenabaque, arriving at 18:00 pm approximately."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/fishing-beni-river",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "guanay-rurrenabaque",
+    "jungle-classic",
+    "jungle-tour"
+   ]
+  },
+  {
+   "slug": "guanay-rurrenabaque",
+   "categoria": "Amazonia",
+   "precio": 390,
+   "dias": 3,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "En bote: Guanay — Rurrenabaque",
+    "en": "Boat Guanay – Rurrenabaque"
+   },
+   "resumen": {
+    "es": "Tres días bajando el río en bote, de los Yungas mineros a la Amazonía.",
+    "en": "This is the only Jungle Tour starting in La Paz or Coroico."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 08:00 AM · salida 08:30 AM",
+    "en": "Please arrive by 08:00 AM for a prompt departure at 08:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "transporte privado La Paz – guanay",
+     "Two nights camping in carpa",
+     "Motor bote mats",
+     "Mineral agua 2 liters x day x person",
+     "guía",
+     "Food on the tour"
+    ],
+    "en": [
+     "Private transportation La Paz – guanay",
+     "Two nights camping in tents",
+     "Motor boat mats",
+     "Mineral water 2 liters x day x person",
+     "Guide",
+     "Food on the tour"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Entrance to Madidi parque",
+     "Bolsa de dormir",
+     "snacks",
+     "agua of the 1st day",
+     "Drinks",
+     "Cigarettes"
+    ],
+    "en": [
+     "Entrance to Madidi Park",
+     "Sleeping bag",
+     "Snack",
+     "Water of the 1st day",
+     "Drinks",
+     "Cigarettes",
+     "and other personal exp"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Go to Guanay Town",
+      "en": "Go to Guanay Town"
+     },
+     "detalle": {
+      "es": "7 h de marcha · incluye almuerzo",
+      "en": "08:30 a.m. Pick up from the Hotel. We will travel for approximately 7 hours until we reach Guanay town where we will have lunch."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Walk in the Selva",
+      "en": "Walk in the Selva"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo",
+      "en": "08:00 am breakfast we will have a walk in Selva (3hrs) approximately During the walk the guide will explain to the group about the jungle and the uses of different types of trees, giants, edible and others. We will board the boat (lunch) on board Continuing the route downstream near 3 or more, We wi"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Watching animals",
+      "en": "Watching animals"
+     },
+     "detalle": {
+      "es": "2 h de marcha · incluye desayuno y almuerzo",
+      "en": "08:00 breakfast. Walk in the jungle in the morning for 2 hours approximately so that you enjoy the high and low jungle and watching animals in their habitat continuing the boat trip down the river (lunch) on board."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/guanay-rurrenabaque",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "jungle-classic",
+    "jungle-tour"
+   ]
+  },
+  {
+   "slug": "jungle-classic",
+   "categoria": "Amazonia",
+   "precio": 130,
+   "dias": 2,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Madidi — Jungle Clásico",
+    "en": "Jungle – Classic / National Park Madidi"
+   },
+   "resumen": {
+    "es": "Dos días de selva madidiana con guías locales tacana.",
+    "en": "We will leave Rurrenabaque at 09:30am. We will have a three hours trip taking the Beni River for about 1 hour and then the Tuichi River for two hours more until we arrive to the I.L.T lodge."
+   },
+   "duracion": {
+    "es": "2 días",
+    "en": "2 days"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": {
+    "es": "May–Sep",
+    "en": "May–Sep"
+   },
+   "salida": {
+    "es": "Llegá 7:45 AM · salida 8:00 AM",
+    "en": "Please arrive by 7:45 AM for a prompt departure at 8:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "RURRENABAQUE – LODGE. (MAPAJO TRAIL)",
+      "en": "RURRENABAQUE – LODGE. (MAPAJO TRAIL)"
+     },
+     "detalle": {
+      "es": "Inicio ~9:30 · 1 h de marcha · incluye almuerzo",
+      "en": "We will leave Rurrenabaque at 09:30am. We will have a three hours trip taking the Beni River for about 1 hour and then the Tuichi River for two hours more until we arrive to the I.L.T lodge. One we arrive there; the cook will make our delicious lunch, while we relax in the Dormitories or walk around"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "LODGE – AMBAYBAL – RURRENABAQUE",
+      "en": "LODGE – AMBAYBAL – RURRENABAQUE"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo",
+      "en": "After breakfast we will leave for a walk for about four hours taking the Ambaybal Trail crossing the Mapajo Trail then we will go back to the lodge to have lunch after our nap the guide will teach us how to make handicrafts using different kind of seeds that are in the jungle for about 1 ½ hours the"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/jungle-classic",
+    "anchos": [
+     480,
+     960
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "guanay-rurrenabaque",
+    "jungle-tour"
+   ]
+  },
+  {
+   "slug": "jungle-tour",
+   "categoria": "Amazonia",
+   "precio": 80,
+   "dias": 1,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Madidi — Jungle Tour 1 Día",
+    "en": "Jungle Tour – National Park Madidi"
+   },
+   "resumen": {
+    "es": "Un día dentro del parque más biodiverso del planeta, desde Rurrenabaque.",
+    "en": "To travel motor boat taking the Beni River, for about one and a half hour."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": {
+    "es": "May–Sep",
+    "en": "May–Sep"
+   },
+   "salida": {
+    "es": "Llegá 8:00 AM · salida 8:30 AM",
+    "en": "Please arrive by 8:00 AM for a prompt departure at 8:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "almuerzo",
+     "Box lunch",
+     "Purified agua"
+    ],
+    "en": [
+     "Lunch",
+     "Box lunch",
+     "Purified water"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": true,
+     "titulo": {
+      "es": "Depart from Rurrenabaque",
+      "en": "Depart from Rurrenabaque"
+     },
+     "detalle": {
+      "es": "Inicio ~8:30",
+      "en": "We depart from Rurrenabaque at 08:30 a.m. to travel motor boat taking the Beni River, for about one and a half hour. Where we will visit The Real Beni community. The inhabitants will welcome us and we will be able see and learn about their living, housing, and more."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": true,
+     "titulo": {
+      "es": "Trip to Beni Río",
+      "en": "Trip to Beni River"
+     },
+     "detalle": {
+      "es": "",
+      "en": "After that, we will continue our trip for the Beni River, to observe this time the bat’s cave, the cut stones, different kind of birds and amazing landscapes until we reach to our lodge."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": true,
+     "titulo": {
+      "es": "Lunch",
+      "en": "Lunch"
+     },
+     "detalle": {
+      "es": "1 h de marcha · incluye almuerzo",
+      "en": "Once we reach to our lodge while the cook prepare the lunch for us we will have a short hiking for about 1 hour an a half, for one of our trail in the Jungle , where we will be able to learn about medicinal, eatable and different kind of plants. We will come back to the lodge for lunch."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": true,
+     "titulo": {
+      "es": "Tuichi Río - Back to Rurrenabaque",
+      "en": "Tuichi River - Back to Rurrenabaque"
+     },
+     "detalle": {
+      "es": "2 h de marcha · incluye almuerzo",
+      "en": "After the lunch, we will get ready to go in motor boat from 10 to 15 minutes for the Tuichi River way to see the macaws, for that we will make a climb for 1/2 hour where we will be able to take some pictures of that singular landscapes that the jungle offers you around the Beni River. We will come b"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/jungle-tour",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "guanay-rurrenabaque",
+    "jungle-classic"
+   ]
+  },
+  {
+   "slug": "national-park-madidi",
+   "categoria": "Amazonia",
+   "precio": 490,
+   "dias": 7,
+   "nivel": 3,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Madidi — Jungle Trek 7 Días",
+    "en": "National Park Madidi / Jungle Trek"
+   },
+   "resumen": {
+    "es": "Siete días de expedición a pie por el corazón del Madidi.",
+    "en": "This is the most beautiful trek in the jungle where you begin your adventure in Tumupasa through virgin jungle, you will see animals like the Anta the Tapir and if we are lucky we will see a Jaguar."
+   },
+   "duracion": {
+    "es": "7 días",
+    "en": "7 days"
+   },
+   "nivelLabel": {
+    "es": "Exigente",
+    "en": "Demanding"
+   },
+   "temporada": {
+    "es": "May–Sep",
+    "en": "May–Sep"
+   },
+   "salida": {
+    "es": "Llegá 9:00 AM · salida 9:30 AM",
+    "en": "Please arrive by 9:00 AM for a prompt departure at 9:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 17:00 PM",
+    "en": "Approximately 17:00 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Rurrenabaque - Tumupasa",
+      "en": "Rurrenabaque - Tumupasa"
+     },
+     "detalle": {
+      "es": "Inicio ~9:30 · 3 h de marcha · noche en campamento",
+      "en": "We will leave at 09:30am. from Rurrenabaque, crossing the Beni River heading to San Buenaventura. Over there we will go to Tumupasa by jeep 4×4 for 3 hours trip aproximately, later on we will start hiking near Tumupasa and we will camp in tents."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Tumupasa – Selva",
+      "en": "Tumupasa – Jungle"
+     },
+     "detalle": {
+      "es": "incluye desayuno y almuerzo",
+      "en": "After breakfast we will start our adventure, getting inside of the jungle, we will have a beautiful hike for about five hours or more, we will have lunch in the way, we will be able to appreciate the wild nature, and we will learn all about medicinal and toxic plants. We will be able to see differen"
+     }
+    },
+    {
+     "dia": "3–4",
+     "lugar": false,
+     "titulo": {
+      "es": "Selva profunda",
+      "en": "Go to Deeper inside of the Jungle"
+     },
+     "detalle": {
+      "es": "incluye desayuno",
+      "en": "After the breakfast we will visit different places inside of the jungle, where we will see and learn a lot more of the jungle like the plant medicinal frutal trees. We will always carry our tents, and won’t stay at the same place; we will go deeper and deeper inside of the jungle, to see wild animal"
+     }
+    },
+    {
+     "dia": "7",
+     "lugar": false,
+     "titulo": {
+      "es": "Selva - Rurrenabaque",
+      "en": "Jungle - Rurrenabaque"
+     },
+     "detalle": {
+      "es": "Inicio ~17:00 · incluye desayuno",
+      "en": "After breakfast, we will go to the river to build our “Callapo” rustic canoe in the way the motor boat will wait for us to take us back to Rurrenabaque. Arriving to the town at 17:00 aproximately."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/national-park-madidi",
+    "anchos": [
+     480
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "guanay-rurrenabaque",
+    "jungle-classic"
+   ]
+  },
+  {
+   "slug": "national-park-madidi-2",
+   "categoria": "Amazonia",
+   "precio": 200,
+   "dias": 3,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Madidi — Jungle Tour 3 Días",
+    "en": "National Park Madidi / Jungle Tour"
+   },
+   "resumen": {
+    "es": "Tres días de selva profunda: caminatas, cabañas y noche de sonidos del monte.",
+    "en": "MAPAJO TRAIL We will leave around 09:30am."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": {
+    "es": "May–Sep",
+    "en": "May–Sep"
+   },
+   "salida": {
+    "es": "Llegá 9:00 AM · salida 9:30 AM",
+    "en": "Please arrive by 9:00 AM for a prompt departure at 9:30 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 17:00 PM",
+    "en": "Approximately 17:00 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Rurrenabaque - Lodge Tucan Nº1 - Mapajo Trail",
+      "en": "Rurrenabaque - Lodge Tucan Nº1 - Mapajo Trail"
+     },
+     "detalle": {
+      "es": "Inicio ~9:30",
+      "en": "We will leave around 09:30am. From Rurrenabaque where we will travel by canoe with engine taking the Beni River, connecting to the Tuichi River for about three hours approximately. We will be able to see cut stones at the Incas epoch, the bat’s cave, where you will be able to take pictures, and see "
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "Lodge Tucan Nº1 ILT - Barreno Grande Trail",
+      "en": "Lodge Tucan Nº1 ILT - Barreno Grande Trail"
+     },
+     "detalle": {
+      "es": "Inicio ~7:30 · 3 h de marcha · incluye desayuno",
+      "en": "We will have our breakfast around 07:30am. Afterwards we will have a special hiking for about three and a half hours where we will learn about each three, taking the Ambaybal Trail crossing the Mapajo Trail in a circular form heading to the Barreno Grande Trail for approximately 3 hours ½, and then "
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "Lodge Tucan Nº1 ILT - Rurrenabaque",
+      "en": "Lodge Tucan Nº1 ILT - Rurrenabaque"
+     },
+     "detalle": {
+      "es": "Inicio ~7:30 · incluye desayuno y almuerzo",
+      "en": "We will have our yummy breakfast around 07:30 approximately And then we will have an exiting hiking where we will see the wide trees during the morning, we will measure the time to go back to the lodge to have lunch, and then we will take our nap."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/national-park-madidi-2",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "guanay-rurrenabaque",
+    "jungle-classic"
+   ]
+  },
+  {
+   "slug": "pampas-private",
+   "categoria": "Amazonia",
+   "precio": 300,
+   "dias": 1,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Pampas Privado — Santa Rosa",
+    "en": "Pampas – Santa Rosa Park"
+   },
+   "resumen": {
+    "es": "La pampa de Santa Rosa en formato privado, a tu ritmo.",
+    "en": "Pampas is an option, for our clients who do not have much time and want to enjoy the beauty of nature."
+   },
+   "duracion": {
+    "es": "1 día",
+    "en": "1 day"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": {
+    "es": "May–Sep",
+    "en": "May–Sep"
+   },
+   "salida": {
+    "es": "Llegá 6:50 AM · salida 7:00 AM",
+    "en": "Please arrive by 6:50 AM for a prompt departure at 7:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 20:30 PM",
+    "en": "Approximately 20:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ],
+    "en": [
+     "Transporte en jeep y bote",
+     "Guía local (inglés y español)",
+     "Comidas y alojamiento en cabañas",
+     "Entrada al parque nacional"
+    ]
+   },
+   "noIncluye": {
+    "es": [],
+    "en": []
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": true,
+     "titulo": {
+      "es": "To the Town of Santa Rosa",
+      "en": "To the Town of Santa Rosa"
+     },
+     "detalle": {
+      "es": "Inicio ~7:00 · incluye desayuno",
+      "en": "We will leave Rurrenabaque at 7:00 a.m. we will go by jeep (4×4 wheel drive) from Rurrenabaque`s Agency to Santa Rosa, (almost three hours driving). Then we will have breakfast in the town of Santa Rosa."
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": true,
+     "titulo": {
+      "es": "Wild Animals",
+      "en": "Wild Animals"
+     },
+     "detalle": {
+      "es": "",
+      "en": "Afterwards we will go by canoe (Yacuma River) for about three hours, where you might see different kind of animals like: pink dolphins, alligators, monkeys, chichilos, maneches, capuchinos, parrots, and different kind of birds."
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": true,
+     "titulo": {
+      "es": "Lunch & hiking in pampas",
+      "en": "Lunch & hiking in pampas"
+     },
+     "detalle": {
+      "es": "incluye almuerzo",
+      "en": "As soon as we arrive to the lodge, we will have lunch, and then we will go hiking around the pampas, until we arrive at a special place, where we will swim with the pink dolphins."
+     }
+    },
+    {
+     "dia": "4",
+     "lugar": true,
+     "titulo": {
+      "es": "Regreso a Rurrenabaque",
+      "en": "Return to Rurrenabaque"
+     },
+     "detalle": {
+      "es": "Inicio ~20:30 · incluye cena",
+      "en": "Later on, we will leave the lodge, and go to Santa Rosa by canoe; we will have dinner in Sta. Rosa, and then go back to Rurrenabaque, where we will arrive around 8:30 pm."
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/pampas-private",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "guanay-rurrenabaque",
+    "jungle-classic"
+   ]
+  },
+  {
+   "slug": "pampas3d",
+   "categoria": "Amazonia",
+   "precio": 250,
+   "dias": 3,
+   "nivel": 2,
+   "altitud": null,
+   "minPersonas": 1,
+   "nombre": {
+    "es": "Pampas — 3 Días",
+    "en": "Pampas 3 Days"
+   },
+   "resumen": {
+    "es": "Tres días navegando el río Yacuma: caimanes, capibaras y delfines rosados.",
+    "en": "Our classic 3-day tour in La Pampa, a place rich in wildlife, Inca Land Tours offers an ecological option always respecting the environment and the natural area of this protected area."
+   },
+   "duracion": {
+    "es": "3 días",
+    "en": "3 days"
+   },
+   "nivelLabel": {
+    "es": "Moderado",
+    "en": "Moderate"
+   },
+   "temporada": null,
+   "salida": {
+    "es": "Llegá 7:45 AM · salida 8:00 AM",
+    "en": "Please arrive by 7:45 AM for a prompt departure at 8:00 AM."
+   },
+   "retorno": {
+    "es": "Aprox. 18:30 PM",
+    "en": "Approximately 18:30 PM."
+   },
+   "incluye": {
+    "es": [
+     "Transporte en jeep y bote a motor",
+     "Recojo del aeropuerto o de tu alojamiento",
+     "Guía (inglés y español)",
+     "Cocinero y comidas (opción vegetariana a pedido)",
+     "alojamiento in a dormitory or private cabins (single, double or triple) with private bathroom (depending on the options)",
+     "Mosquito nets, beds, bed sheet",
+     "Transfer to the airport if you have a late flight on the last day of the tour"
+    ],
+    "en": [
+     "Transportation by jeep and motorboat",
+     "Pick up at the airport and / or pick up your accommodation",
+     "Guide – English and Spanish",
+     "Cook and meals (vegetarian options available if requested in advance)",
+     "Accommodation in a dormitory or private cabins (single, double or triple) with private bathroom (depending on the options)",
+     "Mosquito nets, beds, bed sheet",
+     "Transfer to the airport if you have a late flight on the last day of the tour"
+    ]
+   },
+   "noIncluye": {
+    "es": [
+     "Income to the Protected parque of Santa Rosa – 150 Bs",
+     "Seguro de viaje (recomendado)",
+     "Additional beverages",
+     "desayuno on the first day, cena on the last day",
+     "Lentes de sol y protector solar",
+     "Insect repellent"
+    ],
+    "en": [
+     "Income to the Protected Park of Santa Rosa – 150 Bs",
+     "Travel insurance – recommended",
+     "Additional beverages",
+     "Breakfast on the first day, dinner on the last day",
+     "Sunglasses and sun cream",
+     "Insect repellent",
+     "Others not mentioned"
+    ]
+   },
+   "itinerario": [
+    {
+     "dia": "1",
+     "lugar": false,
+     "titulo": {
+      "es": "Rurrenabaque – Santa Rosa (Pampa)",
+      "en": "Rurrenabaque – Santa Rosa (Pampa)"
+     },
+     "detalle": {
+      "es": "3 h de marcha",
+      "en": "You will be picked up at the airport or from your accommodation and taken to the office (pick up from the airport is also included if arriving the day before). After a brief information session, we will leave on a mobility trip for approximately 3 hours until arriving at Santa Rosa where we will hav"
+     }
+    },
+    {
+     "dia": "2",
+     "lugar": false,
+     "titulo": {
+      "es": "La Pampa Hostel Inca Land Tours",
+      "en": "La Pampa Hostel Inca Land Tours"
+     },
+     "detalle": {
+      "es": "incluye desayuno",
+      "en": "We awaken early to the sounds of the Amazon and have breakfast at the lodge before going on an easy walk to look for Anacondas and other snakes – while some sort of snake is usually found to be a mixture of luck and the skill of its Guide that determine if you see an anaconda as these creatures move"
+     }
+    },
+    {
+     "dia": "3",
+     "lugar": false,
+     "titulo": {
+      "es": "La Pampa Hostel Inca Land Tour – Rurrenabaque",
+      "en": "La Pampa Hostel Inca Land Tour – Rurrenabaque"
+     },
+     "detalle": {
+      "es": "incluye almuerzo",
+      "en": "Today we wake up early to watch the sunrise from the boat and listen to the wake of the rainforest before taking another swim with the dolphins or try your hand at piranha fishing until lunchtime. After lunch at the hostel we depart on the return trip to Rurrenabaque – you will be dropped off at the"
+     }
+    }
+   ],
+   "imagen": {
+    "base": "public/imagenes/tours/pampas3d",
+    "anchos": [
+     480,
+     960,
+     1600
+    ]
+   },
+   "relacionados": [
+    "fishing-beni-river",
+    "guanay-rurrenabaque",
+    "jungle-classic"
+   ]
+  }
+ ]
+}

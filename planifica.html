@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planificá Tu Viaje — Inca Land Tours</title>
+  <meta name="description" content="Respondé 3 preguntas y encontrá los tours de aventura en Bolivia que mejor se adaptan a tu nivel y presupuesto. Inca Land Tours, La Paz." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { negro: '#000000', crema: '#F7F4EC', amarillo: '#FFD200', rojo: '#E5231B', grisc: '#6B6558' },
+          fontFamily: { display: ['Fraunces', 'Georgia', 'serif'], body: ['"Public Sans"', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { font-size: 17px; }
+    :focus-visible { outline: 2px solid #FFD200; outline-offset: 3px; border-radius: 2px; }
+    .ribete { height: 3px; background: linear-gradient(to bottom, #FFD200 0, #FFD200 2px, #E5231B 2px, #E5231B 3px); }
+    .foto { position: absolute; inset: 0; background-color: #0a0a0a; background-size: cover; background-position: center; }
+
+    .drop { visibility: hidden; opacity: 0; transform: translateY(8px); transition: visibility 0.2s, opacity 0.2s var(--ease-sitio, ease), transform 0.2s var(--ease-sitio, ease); }
+    .group:hover .drop,
+    .group:focus-within .drop { visibility: visible; opacity: 1; transform: translateY(0); }
+
+    #barra-util { height: 36px; overflow: hidden; transition: height 0.25s ease; }
+    header.compacto #barra-util { height: 0; }
+
+    .nivel-medidor { display: inline-flex; gap: 3px; align-items: flex-end; }
+    .nivel-medidor i { width: 9px; background: rgba(0,0,0,.15); display: inline-block; }
+    .nivel-medidor i:nth-child(1) { height: 7px; } .nivel-medidor i:nth-child(2) { height: 10px; }
+    .nivel-medidor i:nth-child(3) { height: 13px; } .nivel-medidor i:nth-child(4) { height: 16px; }
+    .nivel-medidor i:nth-child(5) { height: 19px; }
+    .nivel-medidor i.lleno { background: #FFD200; }
+    .nivel-medidor.extremo i.lleno { background: #E5231B; }
+
+    /* Wizard step transitions */
+    .paso { transition: opacity 0.4s ease, transform 0.4s ease; }
+    .paso.entrando-der { opacity: 0; transform: translateX(40px); }
+    .paso.entrando-izq { opacity: 0; transform: translateX(-40px); }
+    .paso.visible { opacity: 1; transform: translateX(0); }
+
+    /* Level bars */
+    .barra-nivel { display: flex; gap: 4px; align-items: center; }
+    .barra-nivel span { width: 40px; height: 8px; border-radius: 1px; background: rgba(0,0,0,.1); }
+    .barra-nivel span.llena { background: #FFD200; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .drop { transition: none; }
+      .paso { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-crema font-body text-negro antialiased">
+
+  <!-- ============ HEADER ============ -->
+  <header id="cabecera" class="fixed inset-x-0 top-0 z-50">
+    <div id="barra-util" class="bg-negro text-white/70">
+      <div class="mx-auto flex h-9 max-w-7xl items-center justify-between px-4 text-xs sm:px-6 lg:px-8">
+        <a href="tel:+59122316760" class="flex items-center gap-1.5 hover:text-amarillo">
+          <svg class="h-3 w-3" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.2 2.2Z"/></svg>
+          (591-2) 231-6760
+        </a>
+        <div class="flex items-center gap-5">
+          <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="flex items-center gap-1.5 hover:text-amarillo">
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a14 14 0 0 1-1.5-.5c-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
+            WhatsApp
+          </a>
+          <span data-selector-idioma></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="nav" class="border-b border-white/10 bg-negro transition-all duration-300">
+      <div class="mx-auto flex h-[88px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="flex shrink-0 items-center gap-3 text-white">
+          <img src="/public/imagenes/logo.jpeg" alt="Inca Land Tours" class="h-12 w-12 rounded-full ring-2 ring-amarillo/40 sm:h-20 sm:w-20" width="80" height="80" />
+          <span class="font-display text-lg font-semibold tracking-wide sm:text-3xl">INCA LAND TOURS</span>
+        </a>
+
+        <nav class="hidden items-center gap-2 lg:flex" aria-label="Principal">
+          <div class="group relative">
+            <button class="flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-white/90 hover:text-amarillo" aria-haspopup="true">
+              <span data-i18n="nav.tours">Tours</span>
+              <svg class="h-3 w-3 opacity-60" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </button>
+            <div class="drop absolute left-0 top-full w-[520px] border border-white/10 bg-negro p-3 shadow-2xl" data-menu-tours></div>
+          </div>
+          <a href="planifica.html" class="px-4 py-2 text-[15px] font-medium text-amarillo" data-i18n="nav.planifica">Planifica tu viaje</a>
+          <a href="nosotros.html" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.nosotros.link">Nosotros</a>
+          <a href="guia.html" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.guia">Guía Bolivia</a>
+          <a href="index.html#contacto" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.contacto">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-1">
+          <button id="btn-armador" class="relative p-2 text-white/90 hover:text-amarillo" data-i18n-aria="nav.miviaje" aria-label="Mi viaje">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V5a4 4 0 0 1 8 0v1"/><path d="M6 8a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Z"/><path d="M8 11v6M16 11v6M8 14h8"/></svg>
+            <span id="armador-badge" class="armador-badge">0</span>
+          </button>
+          <button id="btn-menu" class="p-2 text-white lg:hidden" data-i18n-aria="nav.menu.abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+            <svg id="ico-abrir" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            <svg id="ico-cerrar" class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="menu-mobile" class="hidden max-h-[75vh] overflow-y-auto border-t border-white/10 bg-negro lg:hidden">
+        <nav class="space-y-1 px-4 py-5" aria-label="Principal movil">
+          <div data-menu-tours-mobile></div>
+          <div class="my-3 border-t border-white/10"></div>
+          <a href="planifica.html" class="block px-3 py-2 text-base font-medium text-amarillo" data-i18n="nav.planifica">Planifica tu viaje</a>
+          <a href="nosotros.html" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.nosotros.link">Nosotros</a>
+          <a href="guia.html" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.guia">Guía Bolivia</a>
+          <a href="index.html#contacto" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.contacto">Contacto</a>
+          <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="mt-4 flex items-center justify-center gap-2 bg-amarillo px-5 py-3 text-sm font-bold text-negro transition hover:bg-white" data-i18n="nav.whatsapp.cta">Escribinos por WhatsApp</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO COMPACTO ============ -->
+  <section class="bg-negro pt-[108px] pb-16 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.35em] text-amarillo" data-i18n="planifica.eyebrow">Tu aventura a medida</p>
+      <h1 class="font-display text-5xl font-medium sm:text-6xl" data-i18n="planifica.titulo">Planifica Tu Viaje</h1>
+      <p class="mt-4 max-w-2xl text-base text-white/65" data-i18n="planifica.subtitulo"></p>
+    </div>
+  </section>
+  <div class="ribete"></div>
+
+  <!-- ============ WIZARD ============ -->
+  <section class="bg-crema py-12 sm:py-16">
+    <div class="mx-auto max-w-2xl px-4 sm:px-6">
+
+      <!-- Progress stepper -->
+      <div id="stepper" class="mb-10 flex items-center justify-center gap-0" aria-label="Progreso">
+        <div class="flex flex-col items-center">
+          <div id="step-circle-1" class="flex h-10 w-10 items-center justify-center rounded-full bg-amarillo text-sm font-bold text-negro sm:h-12 sm:w-12">1</div>
+          <span class="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-negro sm:text-[11px]" data-i18n="planifica.paso1">Viajeros</span>
+        </div>
+        <div id="step-line-1" class="mx-2 h-0.5 w-10 bg-negro/15 sm:mx-4 sm:w-16"></div>
+        <div class="flex flex-col items-center">
+          <div id="step-circle-2" class="flex h-10 w-10 items-center justify-center rounded-full border border-negro/20 text-sm font-bold text-negro/40 sm:h-12 sm:w-12">2</div>
+          <span class="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-grisc sm:text-[11px]" data-i18n="planifica.paso2">Nivel</span>
+        </div>
+        <div id="step-line-2" class="mx-2 h-0.5 w-10 bg-negro/15 sm:mx-4 sm:w-16"></div>
+        <div class="flex flex-col items-center">
+          <div id="step-circle-3" class="flex h-10 w-10 items-center justify-center rounded-full border border-negro/20 text-sm font-bold text-negro/40 sm:h-12 sm:w-12">3</div>
+          <span class="mt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-grisc sm:text-[11px]" data-i18n="planifica.paso3">Presupuesto</span>
+        </div>
+      </div>
+
+      <!-- STEP 1: Travellers -->
+      <div id="paso-1" class="paso visible">
+        <h2 class="text-center font-display text-3xl font-medium sm:text-4xl" data-i18n="planifica.paso1">¿Cuantos viajeros?</h2>
+        <p class="mt-2 text-center text-sm text-grisc" data-i18n="planifica.paso1.sub"></p>
+
+        <div class="mt-10 flex flex-col items-center gap-6">
+          <div class="flex items-center gap-6">
+            <button id="btn-menos" type="button" class="flex h-14 w-14 items-center justify-center rounded-full border-2 border-negro/20 text-2xl font-bold text-negro transition-colors hover:border-negro hover:bg-negro hover:text-amarillo disabled:opacity-30 disabled:pointer-events-none" aria-label="Menos viajeros">-</button>
+            <span id="viajeros-num" class="font-display text-7xl font-semibold tabular-nums sm:text-8xl">2</span>
+            <button id="btn-mas" type="button" class="flex h-14 w-14 items-center justify-center rounded-full border-2 border-negro/20 text-2xl font-bold text-negro transition-colors hover:border-negro hover:bg-negro hover:text-amarillo disabled:opacity-30 disabled:pointer-events-none" aria-label="Mas viajeros">+</button>
+          </div>
+          <p class="text-xs text-grisc" data-i18n="planifica.paso1.sub">Podes ajustar esto despues al armar tu paquete.</p>
+        </div>
+
+        <div class="mt-10 flex justify-center">
+          <button id="btn-sig-1" type="button" class="w-full bg-amarillo px-8 py-4 text-sm font-bold text-negro transition-colors hover:bg-negro hover:text-amarillo sm:w-auto">
+            <span data-i18n="estilos.siguiente">Siguiente</span> →
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 2: Mountain Experience -->
+      <div id="paso-2" class="paso hidden">
+        <h2 class="text-center font-display text-3xl font-medium sm:text-4xl" data-i18n="planifica.paso2">Tu experiencia en montana</h2>
+        <p class="mt-2 text-center text-sm text-grisc" data-i18n="planifica.paso2.sub"></p>
+
+        <div id="niveles" class="mt-8 space-y-3">
+          <!-- Level cards rendered by JS -->
+        </div>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-between">
+          <button id="btn-ant-2" type="button" class="order-2 w-full border border-negro/20 px-8 py-4 text-sm font-bold text-negro transition-colors hover:border-negro hover:bg-negro hover:text-amarillo sm:order-1 sm:w-auto">
+            ← <span data-i18n="estilos.anterior">Anterior</span>
+          </button>
+          <button id="btn-sig-2" type="button" class="order-1 w-full bg-amarillo px-8 py-4 text-sm font-bold text-negro transition-colors hover:bg-negro hover:text-amarillo disabled:opacity-30 disabled:pointer-events-none sm:order-2 sm:w-auto" disabled>
+            <span data-i18n="estilos.siguiente">Siguiente</span> →
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3: Budget -->
+      <div id="paso-3" class="paso hidden">
+        <h2 class="text-center font-display text-3xl font-medium sm:text-4xl" data-i18n="planifica.paso3">¿Cual es tu presupuesto por persona?</h2>
+        <p class="mt-2 text-center text-sm text-grisc" data-i18n="planifica.paso3.sub"></p>
+
+        <div id="presupuestos" class="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <!-- Budget cards rendered by JS -->
+        </div>
+
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-between">
+          <button id="btn-ant-3" type="button" class="order-2 w-full border border-negro/20 px-8 py-4 text-sm font-bold text-negro transition-colors hover:border-negro hover:bg-negro hover:text-amarillo sm:order-1 sm:w-auto">
+            ← <span data-i18n="estilos.anterior">Anterior</span>
+          </button>
+          <button id="btn-sig-3" type="button" class="order-1 w-full bg-amarillo px-8 py-4 text-sm font-bold text-negro transition-colors hover:bg-negro hover:text-amarillo disabled:opacity-30 disabled:pointer-events-none sm:order-2 sm:w-auto" disabled>
+            <span data-i18n="planifica.ver">Ver tours recomendados</span> →
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="resultados" class="hidden bg-crema pb-24">
+    <div class="ribete"></div>
+    <div class="mx-auto max-w-7xl px-4 pt-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc"><span class="text-amarillo">—</span> <span data-i18n="planifica.resultados">Tours para vos</span></p>
+        <h2 class="font-display text-5xl font-medium leading-[1.08] sm:text-6xl" data-i18n="planifica.resultados">Tours para vos</h2>
+        <p class="mt-4 text-sm text-grisc" data-i18n="planifica.resultados.sub"></p>
+      </div>
+
+      <div id="resultados-grid" class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+
+      <div id="resultados-vacio" class="hidden py-16 text-center">
+        <p class="font-display text-2xl font-medium text-grisc" data-i18n="planifica.sin.resultados"></p>
+      </div>
+
+      <!-- Callout -->
+      <div class="mt-12 border border-negro/15 bg-white p-8 sm:p-10">
+        <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-8">
+          <div class="flex-1">
+            <p class="font-display text-xl font-medium sm:text-2xl" data-i18n="planifica.presupuesto.cta">Nos ajustamos a tu presupuesto</p>
+            <p class="mt-2 text-sm text-grisc" data-i18n="planifica.paquete"></p>
+          </div>
+          <a href="catalogo.html" class="shrink-0 bg-negro px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-amarillo hover:text-negro" data-i18n="planifica.paquete.cta">Ver catalogo completo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <div class="ribete"></div>
+  <section class="relative overflow-hidden bg-negro py-24 text-white" data-img="/public/imagenes/hero-sajama-1600.webp">
+    <div class="foto opacity-40"></div>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-negro/60 via-transparent to-negro/60"></div>
+    <div class="relative z-10 mx-auto max-w-2xl px-4 text-center sm:px-6">
+      <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-amarillo" data-i18n="especialista.eyebrow">¿Listo para subir?</p>
+      <h2 class="font-display text-5xl font-medium leading-[1.08] sm:text-6xl" data-i18n="especialista.titulo">Habla con un Especialista</h2>
+      <p class="mx-auto mt-5 max-w-lg text-base text-white/75" data-i18n="especialista.texto"></p>
+      <div class="mt-8 flex flex-col items-center gap-3">
+        <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="bg-amarillo px-8 py-4 text-sm font-bold text-negro transition-colors hover:bg-white" data-i18n="especialista.contactar">Contactar</a>
+        <span class="flex items-center gap-2 text-xs text-white/50">
+          <svg class="h-3 w-3 text-green-400" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5"/></svg>
+          <span data-i18n="respuesta.badge">Respondemos en menos de 6 horas</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contacto" class="border-t border-white/10 bg-negro pt-16 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-12 pb-14 lg:grid-cols-[1.4fr_2fr_1.4fr]">
+        <div>
+          <a href="index.html" class="flex items-center gap-3">
+            <img src="/public/imagenes/logo.jpeg" alt="Inca Land Tours" class="h-16 w-16 rounded-full" width="64" height="64" loading="lazy" />
+            <span class="font-display text-2xl font-semibold">INCA LAND TOURS</span>
+          </a>
+          <address class="mt-6 space-y-2 text-sm not-italic leading-relaxed text-white/60">
+            <p data-i18n="footer.direccion">Sagarnaga Street #233, Office 3, La Paz — Bolivia</p>
+            <p><a href="tel:+59122316760" class="hover:text-amarillo">(591-2) 231-6760</a></p>
+            <p><a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="hover:text-amarillo">WhatsApp +591 77544481</a></p>
+            <p><a href="mailto:incalandbolivia@hotmail.com" class="hover:text-amarillo">incalandbolivia@hotmail.com</a></p>
+          </address>
+        </div>
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.empresa">Empresa</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="index.html#nosotros" class="hover:text-amarillo" data-i18n="footer.nosotros">Nosotros</a></li>
+              <li><a href="index.html#servicio" class="hover:text-amarillo" data-i18n="footer.equipo">Equipo</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.recursos">Recursos</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="#" class="hover:text-amarillo" data-i18n="footer.blog">Blog</a></li>
+              <li><a href="index.html#faqs" class="hover:text-amarillo" data-i18n="footer.faqs">Preguntas Frecuentes</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.tours">Tours</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="catalogo.html?cat=Trekking" class="hover:text-amarillo">Trekking</a></li>
+              <li><a href="catalogo.html?cat=Climbing" class="hover:text-amarillo">Climbing</a></li>
+              <li><a href="catalogo.html?cat=Adventure" class="hover:text-amarillo">Adventure</a></li>
+              <li><a href="catalogo.html?cat=Culture" class="hover:text-amarillo">Culture</a></li>
+              <li><a href="catalogo.html?cat=Amazonia" class="hover:text-amarillo">Amazonia</a></li>
+              <li><a href="catalogo.html" class="font-semibold text-amarillo hover:text-white" data-i18n="nav.catalogo">Ver catalogo completo</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.news">Newsletter</p>
+          <p class="mt-4 text-sm text-white/60" data-i18n="footer.news.texto"></p>
+          <form class="mt-5 space-y-3" action="#">
+            <label class="block"><span class="sr-only" data-i18n="footer.news.nombre">Nombre</span>
+              <input type="text" name="nombre" data-i18n-ph="footer.news.nombre" placeholder="Nombre" class="w-full border border-white/15 bg-transparent px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-amarillo" />
+            </label>
+            <label class="block"><span class="sr-only">Email</span>
+              <input type="email" name="email" placeholder="Email" required class="w-full border border-white/15 bg-transparent px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-amarillo" />
+            </label>
+            <button type="submit" class="w-full bg-amarillo px-6 py-3 text-sm font-bold text-negro transition-colors hover:bg-white" data-i18n="footer.news.boton">Suscribirse</button>
+          </form>
+        </div>
+      </div>
+      <div class="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row">
+        <p data-i18n="footer.legal"></p>
+        <p><a href="#" class="hover:text-amarillo" data-i18n="footer.terminos">Terminos</a> · <a href="#" class="hover:text-amarillo" data-i18n="footer.privacidad">Privacidad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/sitio.js?v=3" defer></script>
+  <script>
+    // Header
+    const cabecera = document.getElementById('cabecera');
+    const actualizarNav = () => cabecera.classList.toggle('compacto', window.scrollY > 60);
+    window.addEventListener('scroll', actualizarNav, { passive: true });
+    actualizarNav();
+    document.getElementById('btn-menu').addEventListener('click', () => {
+      const menu = document.getElementById('menu-mobile');
+      const abierto = menu.classList.toggle('hidden') === false;
+      document.getElementById('ico-abrir').classList.toggle('hidden', abierto);
+      document.getElementById('ico-cerrar').classList.toggle('hidden', !abierto);
+      document.getElementById('btn-menu').setAttribute('aria-expanded', String(abierto));
+    });
+
+    // Load CTA background
+    document.querySelectorAll('[data-img]').forEach(el => {
+      const src = el.dataset.img;
+      const img = new Image();
+      img.onload = () => { const f = el.querySelector('.foto'); if (f) f.style.backgroundImage = `url('${src}')`; };
+      img.src = src;
+    });
+
+    const fmt = n => '$' + n.toLocaleString('en-US');
+    const reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function medidor(nivel) {
+      const cls = nivel >= 5 ? 'extremo' : '';
+      return `<span class="nivel-medidor ${cls}" aria-hidden="true">${[1,2,3,4,5].map(i => `<i class="${i <= nivel ? 'lleno' : ''}"></i>`).join('')}</span>`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      window.Sitio.listo.then(() => {
+        const L = Sitio.lang, t = Sitio.t;
+        const tours = Sitio.tours;
+
+        let currentStep = 1;
+        let travelers = 2;
+        let level = null;
+        let budget = null;
+
+        // Restore from localStorage
+        try {
+          const saved = JSON.parse(localStorage.getItem('ilt_planifica'));
+          if (saved) {
+            if (saved.travelers >= 1 && saved.travelers <= 20) travelers = saved.travelers;
+            if (saved.level >= 1 && saved.level <= 5) level = saved.level;
+            if (saved.budget) budget = saved.budget;
+          }
+        } catch (e) {}
+
+        const viajNum = document.getElementById('viajeros-num');
+        const btnMenos = document.getElementById('btn-menos');
+        const btnMas = document.getElementById('btn-mas');
+
+        // ===== STEP 1: Travellers =====
+        function updateTravelers() {
+          viajNum.textContent = travelers;
+          btnMenos.disabled = travelers <= 1;
+          btnMas.disabled = travelers >= 20;
+          saveState();
+        }
+        btnMenos.addEventListener('click', () => { if (travelers > 1) { travelers--; updateTravelers(); } });
+        btnMas.addEventListener('click', () => { if (travelers < 20) { travelers++; updateTravelers(); } });
+        updateTravelers();
+
+        // ===== STEP 2: Level cards =====
+        const LEVELS = [
+          { n: 1, key: 'planifica.nivel.1', descKey: 'planifica.nivel.1.desc' },
+          { n: 2, key: 'planifica.nivel.2', descKey: 'planifica.nivel.2.desc' },
+          { n: 3, key: 'planifica.nivel.3', descKey: 'planifica.nivel.3.desc' },
+          { n: 4, key: 'planifica.nivel.4', descKey: 'planifica.nivel.4.desc' },
+          { n: 5, key: 'planifica.nivel.5', descKey: 'planifica.nivel.5.desc' },
+        ];
+
+        const nivelesContainer = document.getElementById('niveles');
+        nivelesContainer.innerHTML = LEVELS.map(lv => `
+          <button type="button" data-nivel="${lv.n}"
+            class="nivel-card group w-full cursor-pointer border p-5 text-left transition-all sm:p-6 ${level === lv.n ? 'border-2 border-amarillo bg-amarillo/5' : 'border-negro/10 bg-white hover:border-negro/30'}">
+            <div class="flex items-center gap-4">
+              <div class="barra-nivel shrink-0" aria-label="${t(lv.key)} - ${lv.n} de 5">
+                ${[1,2,3,4,5].map(i => `<span class="${i <= lv.n ? 'llena' : ''}"></span>`).join('')}
+              </div>
+              <div class="flex-1 min-w-0">
+                <p class="font-bold text-sm sm:text-base">${t(lv.key)}</p>
+                <p class="mt-1 text-xs text-grisc leading-relaxed sm:text-sm">${t(lv.descKey)}</p>
+              </div>
+            </div>
+          </button>
+        `).join('');
+
+        nivelesContainer.addEventListener('click', e => {
+          const card = e.target.closest('[data-nivel]');
+          if (!card) return;
+          level = Number(card.dataset.nivel);
+          saveState();
+          nivelesContainer.querySelectorAll('[data-nivel]').forEach(c => {
+            const isActive = Number(c.dataset.nivel) === level;
+            c.className = c.className
+              .replace(/border-2 border-amarillo bg-amarillo\/5/g, '')
+              .replace(/border-negro\/10 bg-white hover:border-negro\/30/g, '')
+              .trim();
+            c.classList.add(...(isActive
+              ? ['border-2', 'border-amarillo', 'bg-amarillo/5']
+              : ['border-negro/10', 'bg-white', 'hover:border-negro/30']));
+          });
+          document.getElementById('btn-sig-2').disabled = false;
+        });
+
+        if (level) document.getElementById('btn-sig-2').disabled = false;
+
+        // ===== STEP 3: Budget cards =====
+        const BUDGETS = [
+          { id: '0-100', label: L === 'es' ? 'Hasta $100' : 'Up to $100', desc: L === 'es' ? 'Tours de 1-2 dias' : '1-2 day tours' },
+          { id: '100-300', label: '$100 – $300', desc: L === 'es' ? 'Treks de varios dias' : 'Multi-day treks' },
+          { id: '300-600', label: '$300 – $600', desc: L === 'es' ? 'Expediciones' : 'Expeditions' },
+          { id: '600+', label: '$600+', desc: L === 'es' ? 'Expediciones premium' : 'Premium expeditions' },
+        ];
+
+        const presContainer = document.getElementById('presupuestos');
+        presContainer.innerHTML = BUDGETS.map(b => `
+          <button type="button" data-budget="${b.id}"
+            class="budget-card w-full cursor-pointer border p-5 text-left transition-all sm:p-6 ${budget === b.id ? 'border-2 border-amarillo bg-amarillo/5' : 'border-negro/10 bg-white hover:border-negro/30'}">
+            <p class="font-display text-2xl font-semibold">${b.label}</p>
+            <p class="mt-1 text-xs text-grisc sm:text-sm">${b.desc}</p>
+          </button>
+        `).join('');
+
+        presContainer.addEventListener('click', e => {
+          const card = e.target.closest('[data-budget]');
+          if (!card) return;
+          budget = card.dataset.budget;
+          saveState();
+          presContainer.querySelectorAll('[data-budget]').forEach(c => {
+            const isActive = c.dataset.budget === budget;
+            c.className = c.className
+              .replace(/border-2 border-amarillo bg-amarillo\/5/g, '')
+              .replace(/border-negro\/10 bg-white hover:border-negro\/30/g, '')
+              .trim();
+            c.classList.add(...(isActive
+              ? ['border-2', 'border-amarillo', 'bg-amarillo/5']
+              : ['border-negro/10', 'bg-white', 'hover:border-negro/30']));
+          });
+          document.getElementById('btn-sig-3').disabled = false;
+        });
+
+        if (budget) document.getElementById('btn-sig-3').disabled = false;
+
+        // ===== Step navigation =====
+        function showStep(step, direction) {
+          const prev = document.getElementById('paso-' + currentStep);
+          const next = document.getElementById('paso-' + step);
+          if (!prev || !next || step === currentStep) return;
+
+          const dir = direction || (step > currentStep ? 'forward' : 'back');
+
+          // Hide current
+          prev.classList.add(dir === 'forward' ? 'entrando-izq' : 'entrando-der');
+          setTimeout(() => {
+            prev.classList.add('hidden');
+            prev.classList.remove('visible', 'entrando-izq', 'entrando-der');
+          }, reducirMovimiento ? 0 : 400);
+
+          // Show next
+          setTimeout(() => {
+            next.classList.remove('hidden');
+            next.classList.add(dir === 'forward' ? 'entrando-der' : 'entrando-izq');
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => {
+                next.classList.remove('entrando-der', 'entrando-izq');
+                next.classList.add('visible');
+              });
+            });
+          }, reducirMovimiento ? 0 : 420);
+
+          currentStep = step;
+          updateStepper();
+        }
+
+        function updateStepper() {
+          for (let i = 1; i <= 3; i++) {
+            const circle = document.getElementById('step-circle-' + i);
+            if (i < currentStep) {
+              // Completed
+              circle.className = 'flex h-10 w-10 items-center justify-center rounded-full bg-amarillo text-sm font-bold text-negro sm:h-12 sm:w-12';
+              circle.innerHTML = '<svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>';
+            } else if (i === currentStep) {
+              // Active
+              circle.className = 'flex h-10 w-10 items-center justify-center rounded-full bg-amarillo text-sm font-bold text-negro sm:h-12 sm:w-12';
+              circle.textContent = i;
+            } else {
+              // Upcoming
+              circle.className = 'flex h-10 w-10 items-center justify-center rounded-full border border-negro/20 text-sm font-bold text-negro/40 sm:h-12 sm:w-12';
+              circle.textContent = i;
+            }
+          }
+          // Lines
+          const line1 = document.getElementById('step-line-1');
+          const line2 = document.getElementById('step-line-2');
+          if (line1) line1.className = 'mx-2 h-0.5 w-10 sm:mx-4 sm:w-16 ' + (currentStep > 1 ? 'bg-amarillo' : 'bg-negro/15');
+          if (line2) line2.className = 'mx-2 h-0.5 w-10 sm:mx-4 sm:w-16 ' + (currentStep > 2 ? 'bg-amarillo' : 'bg-negro/15');
+        }
+
+        // Nav buttons
+        document.getElementById('btn-sig-1').addEventListener('click', () => showStep(2, 'forward'));
+        document.getElementById('btn-ant-2').addEventListener('click', () => showStep(1, 'back'));
+        document.getElementById('btn-sig-2').addEventListener('click', () => { if (level) showStep(3, 'forward'); });
+        document.getElementById('btn-ant-3').addEventListener('click', () => showStep(2, 'back'));
+        document.getElementById('btn-sig-3').addEventListener('click', () => {
+          if (budget) {
+            showResults();
+          }
+        });
+
+        // ===== Save to localStorage =====
+        function saveState() {
+          try {
+            localStorage.setItem('ilt_planifica', JSON.stringify({ travelers, level, budget }));
+          } catch (e) {}
+        }
+
+        // ===== Show results =====
+        function showResults() {
+          saveState();
+
+          // Parse budget
+          let precioMin = 0, precioMax = Infinity;
+          if (budget === '0-100') { precioMin = 0; precioMax = 100; }
+          else if (budget === '100-300') { precioMin = 100; precioMax = 300; }
+          else if (budget === '300-600') { precioMin = 300; precioMax = 600; }
+          else if (budget === '600+') { precioMin = 600; precioMax = Infinity; }
+
+          // Filter tours: nivel <= selected level AND precio in budget range
+          const results = tours.filter(tr =>
+            tr.nivel <= level &&
+            tr.precio >= precioMin &&
+            tr.precio <= precioMax
+          );
+
+          const grid = document.getElementById('resultados-grid');
+          const vacio = document.getElementById('resultados-vacio');
+          const seccion = document.getElementById('resultados');
+
+          seccion.classList.remove('hidden');
+
+          if (!results.length) {
+            grid.innerHTML = '';
+            vacio.classList.remove('hidden');
+          } else {
+            vacio.classList.add('hidden');
+            grid.innerHTML = results.map(tr => {
+              const src = `${tr.imagen.base}-${Math.max(...tr.imagen.anchos)}.webp`;
+              const srcset = tr.imagen.anchos.map(a => `${tr.imagen.base}-${a}.webp ${a}w`).join(', ');
+              return `
+              <article data-reveal class="group flex flex-col bg-white shadow-sm transition-shadow hover:shadow-xl">
+                <a href="tour.html?t=${tr.slug}&lang=${L}" class="relative block aspect-[4/3] overflow-hidden bg-negro">
+                  <img src="${src}" srcset="${srcset}" sizes="(min-width: 1280px) 22vw, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 92vw"
+                       alt="${tr.nombre[L]}" loading="lazy"
+                       class="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  ${tr.altitud ? `<span class="absolute right-3 top-3 font-display text-2xl font-semibold text-amarillo drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">${tr.altitud.toLocaleString('en-US')} <span class="text-sm">m</span></span>` : ''}
+                </a>
+                <div class="flex flex-1 flex-col p-5">
+                  <div class="flex items-center gap-2">
+                    <span class="text-[10px] font-semibold uppercase tracking-[0.3em] text-grisc">${tr.categoria}</span>
+                    ${medidor(tr.nivel)}
+                  </div>
+                  <h3 class="mt-1.5 font-display text-xl font-medium leading-snug"><a href="tour.html?t=${tr.slug}&lang=${L}" class="hover:text-grisc">${tr.nombre[L]}</a></h3>
+                  <p class="mt-1 text-xs uppercase tracking-[0.15em] text-grisc">${tr.duracion[L]} · ${tr.nivelLabel[L]}</p>
+                  <div class="mt-auto flex items-end justify-between pt-4">
+                    <p class="text-sm text-grisc">${t('tours.desde')} <span class="font-display text-2xl font-semibold text-negro">${fmt(tr.precio)}</span></p>
+                    <a href="tour.html?t=${tr.slug}&lang=${L}" class="border border-negro/20 px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] transition-colors hover:border-negro hover:bg-negro hover:text-amarillo">${t('tours.ver')}</a>
+                  </div>
+                </div>
+              </article>`;
+            }).join('');
+          }
+
+          // Scroll to results
+          setTimeout(() => {
+            seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            Sitio.reveal();
+          }, 100);
+        }
+
+        // Initialize stepper
+        updateStepper();
+        Sitio.reveal();
+      });
+    });
+  </script>
+</body>
+</html>

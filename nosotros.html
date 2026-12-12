@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosotros — Inca Land Tours</title>
+  <meta name="description" content="Conoce la historia de Inca Land Tours. 30+ anos guiando aventuras en los Andes Bolivianos desde 1990. Guias certificados, turismo responsable y servicio de primer nivel." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { negro: '#000000', crema: '#F7F4EC', amarillo: '#FFD200', rojo: '#E5231B', grisc: '#6B6558' },
+          fontFamily: { display: ['Fraunces', 'Georgia', 'serif'], body: ['"Public Sans"', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { font-size: 17px; }
+    :focus-visible { outline: 2px solid #FFD200; outline-offset: 3px; border-radius: 2px; }
+    .ribete { height: 3px; background: linear-gradient(to bottom, #FFD200 0, #FFD200 2px, #E5231B 2px, #E5231B 3px); }
+    .foto { position: absolute; inset: 0; background-color: #0a0a0a; background-size: cover; background-position: center; }
+    .falta {
+      display: none; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      white-space: nowrap; font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase;
+      color: rgba(255,255,255,0.4); border: 1px solid rgba(255,255,255,0.15);
+      padding: 4px 12px; border-radius: 999px; z-index: 1;
+    }
+    .sin-foto .falta { display: block; }
+
+    .drop { visibility: hidden; opacity: 0; transform: translateY(8px); transition: visibility 0.2s, opacity 0.2s var(--ease-sitio, ease), transform 0.2s var(--ease-sitio, ease); }
+    .group:hover .drop,
+    .group:focus-within .drop { visibility: visible; opacity: 1; transform: translateY(0); }
+
+    #barra-util { height: 36px; overflow: hidden; transition: height 0.25s ease; }
+    header.compacto #barra-util { height: 0; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .drop { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-crema font-body text-negro antialiased">
+
+  <!-- ============ 1. BARRA UTILITARIA + 2. NAV ============ -->
+  <header id="cabecera" class="fixed inset-x-0 top-0 z-50">
+
+    <div id="barra-util" class="bg-negro text-white/70">
+      <div class="mx-auto flex h-9 max-w-7xl items-center justify-between px-4 text-xs sm:px-6 lg:px-8">
+        <a href="tel:+59122316760" class="flex items-center gap-1.5 hover:text-amarillo">
+          <svg class="h-3 w-3" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.2 2.2Z"/></svg>
+          (591-2) 231-6760
+        </a>
+        <div class="flex items-center gap-5">
+          <a href="index.html#faqs" class="hidden hover:text-amarillo sm:block" data-i18n="util.faqs">Preguntas Frecuentes</a>
+          <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="flex items-center gap-1.5 hover:text-amarillo">
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a14 14 0 0 1-1.5-.5c-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
+            WhatsApp
+          </a>
+          <span data-selector-idioma></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="nav" class="border-b border-white/10 bg-negro transition-all duration-300">
+      <div class="mx-auto flex h-[88px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+
+        <a href="index.html" class="flex shrink-0 items-center gap-3 text-white">
+          <img src="/public/imagenes/logo.jpeg" alt="Inca Land Tours" class="h-12 w-12 rounded-full ring-2 ring-amarillo/40 sm:h-20 sm:w-20" width="80" height="80" />
+          <span class="font-display text-lg font-semibold tracking-wide sm:text-3xl">INCA LAND TOURS</span>
+        </a>
+
+        <nav class="hidden items-center gap-2 lg:flex" aria-label="Principal">
+          <div class="group relative">
+            <button class="flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-white/90 hover:text-amarillo" aria-haspopup="true">
+              <span data-i18n="nav.tours">Tours</span>
+              <svg class="h-3 w-3 opacity-60" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </button>
+            <div class="drop absolute left-0 top-full w-[520px] border border-white/10 bg-negro p-3 shadow-2xl" data-menu-tours></div>
+          </div>
+          <a href="planifica.html" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.planifica">Planifica tu viaje</a>
+          <a href="nosotros.html" class="px-4 py-2 text-[15px] font-medium text-amarillo" data-i18n="nav.nosotros.link">Nosotros</a>
+          <a href="guia.html" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.guia">Guia de viaje</a>
+          <a href="#contacto" class="px-4 py-2 text-[15px] font-medium text-white/90 hover:text-amarillo" data-i18n="nav.contacto">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-1">
+          <button id="btn-armador" class="relative p-2 text-white/90 hover:text-amarillo" data-i18n-aria="nav.miviaje" aria-label="Mi viaje">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V5a4 4 0 0 1 8 0v1"/><path d="M6 8a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Z"/><path d="M8 11v6M16 11v6M8 14h8"/></svg>
+            <span id="armador-badge" class="armador-badge">0</span>
+          </button>
+
+          <a href="index.html#buscador" class="p-2 text-white/90 hover:text-amarillo" data-i18n-aria="nav.buscar" aria-label="Buscar tour">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </a>
+
+          <button id="btn-menu" class="p-2 text-white lg:hidden" data-i18n-aria="nav.menu.abrir" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+            <svg id="ico-abrir" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            <svg id="ico-cerrar" class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="menu-mobile" class="hidden max-h-[75vh] overflow-y-auto border-t border-white/10 bg-negro lg:hidden">
+        <nav class="space-y-1 px-4 py-5" aria-label="Principal movil">
+          <div data-menu-tours-mobile></div>
+          <div class="my-3 border-t border-white/10"></div>
+          <a href="planifica.html" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.planifica">Planifica tu viaje</a>
+          <a href="nosotros.html" class="block px-3 py-2 text-base font-medium text-amarillo" data-i18n="nav.nosotros.link">Nosotros</a>
+          <a href="guia.html" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.guia">Guia de viaje</a>
+          <a href="#contacto" class="block px-3 py-2 text-base font-medium text-white hover:text-amarillo" data-i18n="nav.contacto">Contacto</a>
+          <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="mt-4 flex items-center justify-center gap-2 bg-amarillo px-5 py-3 text-sm font-bold text-negro transition hover:bg-white" data-i18n="nav.whatsapp.cta">Escribinos por WhatsApp</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 3. HERO ============ -->
+  <section class="relative overflow-hidden bg-negro py-32 text-white" data-img="/public/imagenes/hero-cumbre-1600.webp">
+    <div class="foto opacity-40"></div>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-negro/70 via-negro/40 to-negro/75"></div>
+
+    <div class="relative z-10 mx-auto max-w-4xl px-4 pt-24 text-center sm:px-6">
+      <p class="mb-5 text-[11px] font-semibold uppercase tracking-[0.35em] text-amarillo sm:text-xs" data-i18n="nosotros.eyebrow">Desde 1990</p>
+      <h1 class="font-display text-5xl font-medium leading-[1.08] text-white sm:text-6xl lg:text-7xl" data-i18n="nosotros.titulo">Nuestra Historia</h1>
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-white/75 sm:text-xl" data-i18n="nosotros.subtitulo">Mas de tres decadas guiando aventuras autenticas en los Andes Bolivianos.</p>
+    </div>
+
+    <div class="ribete absolute inset-x-0 bottom-0 z-10"></div>
+  </section>
+
+  <!-- ============ 4. STATS ROW ============ -->
+  <section class="bg-crema">
+    <div class="mx-auto grid max-w-7xl grid-cols-2 divide-x divide-negro/10 px-4 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div class="flex flex-col items-center gap-1 px-4 py-10 text-center" data-reveal>
+        <span class="font-display text-4xl font-semibold sm:text-5xl"><span data-i18n="nosotros.stat.anios">30</span><span class="text-amarillo">+</span></span>
+        <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-grisc" data-i18n="nosotros.stat.anios.label">Anos de experiencia</span>
+      </div>
+      <div class="flex flex-col items-center gap-1 px-4 py-10 text-center" data-reveal>
+        <span class="font-display text-4xl font-semibold sm:text-5xl" data-i18n="nosotros.stat.tours">46</span>
+        <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-grisc" data-i18n="nosotros.stat.tours.label">Tours disponibles</span>
+      </div>
+      <div class="flex flex-col items-center gap-1 border-t border-negro/10 px-4 py-10 text-center lg:border-t-0" data-reveal>
+        <span class="font-display text-4xl font-semibold sm:text-5xl"><span data-i18n="nosotros.stat.viajeros">10,000</span><span class="text-amarillo">+</span></span>
+        <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-grisc" data-i18n="nosotros.stat.viajeros.label">Viajeros guiados</span>
+      </div>
+      <div class="flex flex-col items-center gap-1 border-t border-negro/10 px-4 py-10 text-center lg:border-t-0" data-reveal>
+        <span class="font-display text-4xl font-semibold sm:text-5xl" data-i18n="nosotros.stat.guias">15</span>
+        <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-grisc" data-i18n="nosotros.stat.guias.label">Guias certificados</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. HISTORIA ============ -->
+  <section class="bg-white py-24">
+    <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-8">
+      <div data-reveal>
+        <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc"><span class="text-amarillo">&mdash;</span> <span data-i18n="nosotros.historia.eyebrow">Nuestra historia</span></p>
+        <h2 class="font-display text-4xl font-medium leading-[1.08] sm:text-5xl" data-i18n="nosotros.historia.titulo">De La Paz al Mundo</h2>
+        <p class="mt-6 max-w-lg text-base leading-relaxed text-grisc" data-i18n="nosotros.historia.1">Fundada en 1990 en el corazon de La Paz, Inca Land Tours nacio de la pasion de un grupo de montanistas bolivianos por compartir la grandeza de los Andes con el mundo. Lo que comenzo como expediciones de alta montana se fue expandiendo hasta cubrir toda la diversidad que Bolivia ofrece: desde el Salar de Uyuni hasta la Amazonia, pasando por las ruinas de Tiwanaku y los senderos precolombinos.</p>
+        <p class="mt-4 max-w-lg text-base leading-relaxed text-grisc" data-i18n="nosotros.historia.2">Hoy, con mas de 30 anos de experiencia y 15 guias certificados, seguimos fieles a nuestra filosofia original: itinerarios a medida, grupos reducidos y un compromiso genuino con las comunidades locales y el medio ambiente. Cada tour es una oportunidad de conectar con la tierra, la cultura y las personas que hacen de Bolivia un destino unico.</p>
+      </div>
+
+      <div data-reveal class="relative aspect-[4/3] overflow-hidden" data-img="/public/imagenes/hero-uyuni-1600.webp">
+        <div class="foto"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 6. POR QUE INCA LAND ============ -->
+  <div class="ribete"></div>
+  <section class="bg-negro py-24 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-white/50"><span class="text-amarillo">&mdash;</span> <span data-i18n="nosotros.porque.eyebrow">Por que elegirnos</span></p>
+        <h2 class="font-display text-5xl font-medium leading-[1.08] sm:text-6xl" data-i18n="nosotros.porque.titulo">Por Que Inca Land?</h2>
+      </div>
+
+      <div class="mt-16 grid gap-6 sm:grid-cols-2">
+        <!-- Card 1: Safety -->
+        <article data-reveal class="border border-white/10 bg-white/5 p-8">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center border border-amarillo/30 text-amarillo">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+          </div>
+          <h3 class="font-display text-2xl font-medium" data-i18n="nosotros.porque.1.titulo">Seguridad Ante Todo</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/65" data-i18n="nosotros.porque.1.texto">Protocolos de seguridad certificados, equipamiento de primera linea y guias entrenados en primeros auxilios de alta montana. Tu bienestar es nuestra prioridad en cada expedicion.</p>
+        </article>
+
+        <!-- Card 2: Experience -->
+        <article data-reveal class="border border-white/10 bg-white/5 p-8">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center border border-amarillo/30 text-amarillo">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="font-display text-2xl font-medium" data-i18n="nosotros.porque.2.titulo">30+ Anos de Experiencia</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/65" data-i18n="nosotros.porque.2.texto">Tres decadas recorriendo los Andes nos dieron un conocimiento profundo del terreno, el clima y la cultura. Esa experiencia se traduce en itinerarios unicos que solo un operador local puede ofrecer.</p>
+        </article>
+
+        <!-- Card 3: Equipment -->
+        <article data-reveal class="border border-white/10 bg-white/5 p-8">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center border border-amarillo/30 text-amarillo">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+          </div>
+          <h3 class="font-display text-2xl font-medium" data-i18n="nosotros.porque.3.titulo">Equipamiento Profesional</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/65" data-i18n="nosotros.porque.3.texto">Equipos de montana actualizados cada temporada, vehiculos 4x4 con mantenimiento riguroso y carpas de expedicion probadas a mas de 6,000 metros. Nada se deja al azar.</p>
+        </article>
+
+        <!-- Card 4: Responsible -->
+        <article data-reveal class="border border-white/10 bg-white/5 p-8">
+          <div class="mb-5 flex h-12 w-12 items-center justify-center border border-amarillo/30 text-amarillo">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h3 class="font-display text-2xl font-medium" data-i18n="nosotros.porque.4.titulo">Turismo Responsable</h3>
+          <p class="mt-3 text-sm leading-relaxed text-white/65" data-i18n="nosotros.porque.4.texto">Trabajamos directamente con comunidades locales, minimizamos nuestra huella ambiental y contribuimos al desarrollo sostenible de las regiones que visitamos. Viaja con conciencia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <div class="ribete"></div>
+
+  <!-- ============ 7. REVIEWS VERIFICADAS ============ -->
+  <section id="reviews" class="bg-crema py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-grisc"><span class="text-amarillo">&mdash;</span> <span data-i18n="reviews.eyebrow">Resenas verificadas</span></p>
+        <h2 class="font-display text-5xl font-medium leading-[1.08] sm:text-6xl" data-i18n="reviews.titulo">Lo Que Dicen Nuestros Viajeros</h2>
+        <p class="mt-4 text-sm text-grisc" data-i18n="reviews.subtitulo"></p>
+      </div>
+      <div id="reviews-container" class="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <a href="https://www.google.com/maps" target="_blank" rel="noopener" class="flex items-center gap-2 border border-negro/15 px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-grisc transition-colors hover:border-negro hover:text-negro" data-i18n="reviews.ver.google">Ver en Google</a>
+        <a href="https://www.tripadvisor.com/" target="_blank" rel="noopener" class="flex items-center gap-2 border border-negro/15 px-6 py-3 text-xs font-bold uppercase tracking-[0.12em] text-grisc transition-colors hover:border-negro hover:text-negro" data-i18n="reviews.ver.tripadvisor">Ver en TripAdvisor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8. CTA ESPECIALISTA ============ -->
+  <div class="ribete"></div>
+  <section class="relative overflow-hidden bg-negro py-32 text-white" data-img="/public/imagenes/hero-sajama-1600.webp">
+    <div class="foto opacity-50"></div>
+    <span class="falta">falta: hero-sajama-1600.webp</span>
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-negro/60 via-transparent to-negro/60"></div>
+
+    <div class="relative z-10 mx-auto max-w-2xl px-4 text-center sm:px-6">
+      <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.35em] text-amarillo" data-i18n="nosotros.cta.eyebrow">Listo para la aventura?</p>
+      <h2 class="font-display text-5xl font-medium leading-[1.08] sm:text-6xl" data-i18n="nosotros.cta.titulo">Habla con un Especialista</h2>
+      <p class="mx-auto mt-5 max-w-lg text-base text-white/75" data-i18n="nosotros.cta.texto">Contanos que tipo de aventura buscas y te ayudamos a armar el itinerario perfecto.</p>
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="bg-amarillo px-8 py-4 text-sm font-bold text-negro transition-colors hover:bg-white" data-i18n="nosotros.cta">Contactar por WhatsApp</a>
+        <a href="catalogo.html" class="border border-white/30 px-8 py-4 text-sm font-bold text-white transition-colors hover:border-amarillo hover:text-amarillo" data-i18n="especialista.elegir">Elegir un Tour</a>
+      </div>
+      <span class="mt-4 inline-flex items-center gap-2 text-xs text-white/50">
+        <svg class="h-3 w-3 text-green-400" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="5"/></svg>
+        <span data-i18n="respuesta.badge">Respondemos en menos de 6 horas</span>
+      </span>
+    </div>
+  </section>
+
+  <!-- ============ 9. FOOTER ============ -->
+  <footer id="contacto" class="border-t border-white/10 bg-negro pt-16 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-12 pb-14 lg:grid-cols-[1.4fr_2fr_1.4fr]">
+        <div>
+          <a href="index.html" class="flex items-center gap-3">
+            <img src="/public/imagenes/logo.jpeg" alt="Inca Land Tours" class="h-12 w-12 rounded-full ring-2 ring-amarillo/40 sm:h-20 sm:w-20" width="80" height="80" loading="lazy" />
+            <span class="font-display text-lg font-semibold sm:text-3xl">INCA LAND TOURS</span>
+          </a>
+          <address class="mt-6 space-y-2 text-sm not-italic leading-relaxed text-white/60">
+            <p data-i18n="footer.direccion">Sagarnaga Street #233, Office 3, La Paz &mdash; Bolivia</p>
+            <p><a href="tel:+59122316760" class="hover:text-amarillo">(591-2) 231-6760</a></p>
+            <p><a href="https://wa.me/59177544481" target="_blank" rel="noopener" class="hover:text-amarillo">WhatsApp +591 77544481</a></p>
+            <p><a href="mailto:incalandbolivia@hotmail.com" class="hover:text-amarillo">incalandbolivia@hotmail.com</a></p>
+          </address>
+          <div class="mt-6 flex gap-4">
+            <a href="#" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/70 transition hover:border-amarillo hover:text-amarillo">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.4H7.8V13h2.7v8h3Z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/70 transition hover:border-amarillo hover:text-amarillo">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.tripadvisor.com/" target="_blank" rel="noopener" aria-label="TripAdvisor" class="flex h-10 w-10 items-center justify-center border border-white/15 text-white/70 transition hover:border-amarillo hover:text-amarillo">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7.5" cy="13" r="3"/><circle cx="16.5" cy="13" r="3"/><path d="M2 9c3-2 6.5-3 10-3s7 1 10 3M12 6l1.5 2M12 6l-1.5 2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.empresa">Empresa</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="nosotros.html" class="hover:text-amarillo" data-i18n="footer.nosotros">Nosotros</a></li>
+              <li><a href="guia.html" class="hover:text-amarillo" data-i18n="footer.guia">Guia de viaje</a></li>
+              <li><a href="index.html#servicio" class="hover:text-amarillo" data-i18n="footer.equipo">Equipo</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.recursos">Recursos</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="blog.html" class="hover:text-amarillo" data-i18n="footer.blog">Blog</a></li>
+              <li><a href="index.html#faqs" class="hover:text-amarillo" data-i18n="footer.faqs">Preguntas Frecuentes</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.tours">Tours</p>
+            <ul class="mt-4 space-y-2.5 text-sm text-white/70">
+              <li><a href="catalogo.html?cat=Trekking" class="hover:text-amarillo">Trekking</a></li>
+              <li><a href="catalogo.html?cat=Climbing" class="hover:text-amarillo">Climbing</a></li>
+              <li><a href="catalogo.html?cat=Adventure" class="hover:text-amarillo">Adventure</a></li>
+              <li><a href="catalogo.html?cat=Culture" class="hover:text-amarillo">Culture</a></li>
+              <li><a href="catalogo.html?cat=Amazonia" class="hover:text-amarillo">Amazonia</a></li>
+              <li><a href="catalogo.html" class="font-semibold text-amarillo hover:text-white" data-i18n="nav.catalogo">Ver catalogo completo</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.3em] text-amarillo" data-i18n="footer.news">Newsletter</p>
+          <p class="mt-4 text-sm text-white/60" data-i18n="footer.news.texto"></p>
+          <form class="mt-5 space-y-3" action="#">
+            <label class="block"><span class="sr-only" data-i18n="footer.news.nombre">Nombre</span>
+              <input type="text" name="nombre" data-i18n-ph="footer.news.nombre" placeholder="Nombre" class="w-full border border-white/15 bg-transparent px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-amarillo" />
+            </label>
+            <label class="block"><span class="sr-only">Email</span>
+              <input type="email" name="email" placeholder="Email" required class="w-full border border-white/15 bg-transparent px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-amarillo" />
+            </label>
+            <button type="submit" class="w-full bg-amarillo px-6 py-3 text-sm font-bold text-negro transition-colors hover:bg-white" data-i18n="footer.news.boton">Suscribirse</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row">
+        <p data-i18n="footer.legal">&copy; 2026 Inca Land Tours S.R.L. &mdash; La Paz, Bolivia.</p>
+        <p><a href="#" class="hover:text-amarillo" data-i18n="footer.terminos">Terminos</a> &middot; <a href="#" class="hover:text-amarillo" data-i18n="footer.privacidad">Privacidad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="reviews-config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/sitio.js?v=3" defer></script>
+  <script>
+    // ===== Header: colapsa barra utilitaria y solidifica nav =====
+    const cabecera = document.getElementById('cabecera');
+    const nav = document.getElementById('nav');
+    function actualizarNav() {
+      const abajo = window.scrollY > 60;
+      cabecera.classList.toggle('compacto', abajo);
+    }
+    window.addEventListener('scroll', actualizarNav, { passive: true });
+    actualizarNav();
+
+    // ===== Menu mobile =====
+    const btnMenu = document.getElementById('btn-menu');
+    const menuMobile = document.getElementById('menu-mobile');
+    btnMenu.addEventListener('click', () => {
+      const abierto = menuMobile.classList.toggle('hidden') === false;
+      document.getElementById('ico-abrir').classList.toggle('hidden', abierto);
+      document.getElementById('ico-cerrar').classList.toggle('hidden', !abierto);
+      btnMenu.setAttribute('aria-expanded', String(abierto));
+    });
+
+    // ===== Cargador de imagenes [data-img] =====
+    document.querySelectorAll('[data-img]').forEach(el => {
+      const src = el.dataset.img;
+      const img = new Image();
+      img.onload = () => {
+        const foto = el.querySelector('.foto');
+        if (foto) foto.style.backgroundImage = `url('${src}')`;
+        el.classList.remove('sin-foto');
+      };
+      img.onerror = () => el.classList.add('sin-foto');
+      img.src = src;
+    });
+
+    const reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // ===== Reviews + GSAP (after Sitio.listo) =====
+    window.addEventListener('DOMContentLoaded', () => {
+      window.Sitio.listo.then(() => {
+        const L = Sitio.lang, t = Sitio.t;
+
+        // ===== Reviews (solo reales de Google/TripAdvisor) =====
+        const cfg = window.REVIEWS_CONFIG;
+        if (cfg) {
+          const cont = document.getElementById('reviews-container');
+          let reviewsLoaded = false;
+
+          const renderGoogle = (data) => {
+            if (data.reviews && data.reviews.length) {
+              cont.innerHTML += data.reviews.slice(0, 6).map(r => `
+                <article data-reveal class="border border-negro/10 bg-white p-7">
+                  <div class="flex items-center gap-1 text-amarillo">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
+                  <p class="mt-3 text-sm leading-relaxed text-grisc">"${r.text.text}"</p>
+                  <footer class="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-grisc">${r.authorAttribution.displayName} · <span class="text-amarillo">Google</span></footer>
+                </article>`).join('');
+              reviewsLoaded = true;
+              Sitio.reveal();
+            }
+          };
+
+          const renderTripadvisor = (data) => {
+            if (data.reviews && data.reviews.length) {
+              cont.innerHTML += data.reviews.slice(0, 6).map(r => `
+                <article data-reveal class="border border-negro/10 bg-white p-7">
+                  <div class="flex items-center gap-1 text-amarillo">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
+                  <p class="mt-3 text-sm leading-relaxed text-grisc">"${r.text || r.title || ''}"</p>
+                  <footer class="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-grisc">${r.user ? r.user.username : ''} · <span class="text-amarillo">TripAdvisor</span></footer>
+                </article>`).join('');
+              reviewsLoaded = true;
+              Sitio.reveal();
+            }
+          };
+
+          const promises = [];
+          if (cfg.google && cfg.google.enabled && cfg.google.apiKey && cfg.google.placeId) {
+            promises.push(
+              fetch(`https://places.googleapis.com/v1/places/${cfg.google.placeId}?fields=reviews&key=${cfg.google.apiKey}`)
+                .then(r => r.json()).then(renderGoogle).catch(() => {})
+            );
+          }
+          if (cfg.tripadvisor && cfg.tripadvisor.enabled && cfg.tripadvisor.apiKey && cfg.tripadvisor.locationId) {
+            promises.push(
+              fetch(`https://api.content.tripadvisor.com/api/v1/location/${cfg.tripadvisor.locationId}/reviews?key=${cfg.tripadvisor.apiKey}&language=${L}`)
+                .then(r => r.json()).then(d => renderTripadvisor(d.data ? {reviews: d.data} : d)).catch(() => {})
+            );
+          }
+          Promise.all(promises).then(() => {
+            if (!reviewsLoaded) {
+              cont.innerHTML = `<div class="col-span-full text-center py-12">
+                <p class="text-grisc text-sm">${t('reviews.placeholder')}</p>
+              </div>`;
+            }
+          });
+        }
+
+        Sitio.reveal();
+
+        // ===== GSAP: reveal animations =====
+        if (window.gsap && window.ScrollTrigger && !reducirMovimiento) {
+          gsap.registerPlugin(ScrollTrigger);
+
+          // Hero intro
+          gsap.timeline({ defaults: { ease: 'power3.out' } })
+            .from('[data-i18n="nosotros.eyebrow"]', { y: 26, opacity: 0, duration: 0.8, delay: 0.15 })
+            .from('h1', { y: 44, opacity: 0, duration: 1.1 }, '-=0.5')
+            .from('[data-i18n="nosotros.subtitulo"]', { y: 30, opacity: 0, duration: 0.9 }, '-=0.7');
+
+          // Scroll-triggered reveals on data-reveal elements
+          document.querySelectorAll('[data-reveal]').forEach(el => {
+            gsap.from(el, {
+              y: 40, opacity: 0, duration: 0.9, ease: 'power3.out',
+              scrollTrigger: { trigger: el, start: 'top 85%', once: true }
+            });
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
